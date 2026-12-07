@@ -49,3 +49,5 @@ Galois supplies the human story and the distinction behind it. Over the rational
 ## Source trail
 
 The public entry points above let a reader inspect Mike’s own exposition and tools. Additional archive search titles are *Quintic Polynomial Solution Method*, *QuintixPax.jsx.js* (the interactive course), *Quintics as Harmonic Braid Scrolls – Modular-Galois Compression Framework*, and *Operator Geometry and Recursive Structures Universal Sieve Omnibus*. The dated experiments above come from the research conversation record. The factorization, prime-power lifts and December seed check were independently computed for this handoff.
+
+Continue with [What the Coefficients Remember](what-the-coefficients-remember.md) to recover the hidden cubic from three power sums and connect the calculation to Faulhaber braiding, de Moivre and Newton iteration.
