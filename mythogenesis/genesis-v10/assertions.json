@@ -85,7 +85,7 @@
     {
       "id": "S01",
       "domain": "snapshot",
-      "assertion": "Exact 183-coordinate schema in declared order; raw state retained; samples pre-decision on 5s grid and region-local; at most five.",
+      "assertion": "Exact 193-coordinate schema in declared order; raw state retained; samples pre-decision on 5s grid and region-local; at most five.",
       "status": "specified-not-executed"
     },
     {
