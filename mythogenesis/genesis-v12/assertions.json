@@ -1,0 +1,254 @@
+{
+  "spec": "GTCC-1.0",
+  "phase": 1,
+  "kind": "declarative-regression-contract",
+  "count": 41,
+  "assertions": [
+    {
+      "id": "J01",
+      "domain": "journal",
+      "assertion": "One deliberate enabled action/selection -> one entry; repeated presses distinct; synthetic adapter change does not double count.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "J02",
+      "domain": "journal",
+      "assertion": "Explicit read/open only; ticks, render, passive completion, autonomous research/assignment produce no player entries.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "J03",
+      "domain": "journal",
+      "assertion": "Accepted only after real engine success; held attempts carry real reason; staged/cancelled distinct.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "J04",
+      "domain": "journal",
+      "assertion": "Sanitize schema, max240 detail, max200 entries, monotonic seq, reload persistence and save-failure feedback; no raw archive data.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "J05",
+      "domain": "journal",
+      "assertion": "Confirmed reset/import/scenario advances run and retains learning history; cancellation/invalid import leaves run/state unchanged; raw engine export has no journal.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "J06",
+      "domain": "journal",
+      "assertion": "Clear learning history confirmed affects only local journal/tour, not engine.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "G01",
+      "domain": "guide",
+      "assertion": "Eligible-now exact G.candidates plus queue cap; order by explicit goal plan then recipe order; queued/held separate; complete unfinished list.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "G02",
+      "domain": "guide",
+      "assertion": "Missing named chain C.plan postorder, no duplicates, include role/support/resources/capacity; full seats prompt manual management; no manufactured remedy.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "G03",
+      "domain": "guide",
+      "assertion": "Guide read-only, focus links navigation only; no G.act/tick/auto advance; engine state/policy unchanged.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "T01",
+      "domain": "tour",
+      "assertion": "Nine steps exact order, named controls and reason, done only from matching deliberate journal evidence while active.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "T02",
+      "domain": "tour",
+      "assertion": "Scenarios/seed/autonomous events do not fulfill research/send/assign milestones; check alone not synthesis; real sampled quadrant read needed.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "T03",
+      "domain": "tour",
+      "assertion": "Skip distinguishes skipped/done; dismiss/resume/reload preserve step; bounded journal eviction does not erase completed milestone; restart UI only.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "T04",
+      "domain": "tour",
+      "assertion": "Archive warning read completes without destructive action; tour never invokes any engine action.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "E01",
+      "domain": "empty",
+      "assertion": "All councils paused explains no phase samples and optional enabling; geometry toggle alone insufficient; one sample/unknown angles clearly labeled.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "E02",
+      "domain": "empty",
+      "assertion": "Empty research/return/transfer/jobs/witness/boundary/log panels state actual reason and actionable navigation; no fake values.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "F01",
+      "domain": "feedback",
+      "assertion": "Check and Suggest repeat each press visibly increments own counter even unchanged values; true admissible name or actual held reason and all missing named prerequisites.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "F02",
+      "domain": "feedback",
+      "assertion": "All helpers stage/read only; no research/assignment/queue; keyboard/touch parity; stale submission revalidated.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "F03",
+      "domain": "feedback",
+      "assertion": "Player research/synthesis/comp/return/send/combo queue attempts explicit accepted/held status and due/duration; persists same-run reload and timer renders.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "N01",
+      "domain": "counts",
+      "assertion": "Fresh T7,D0; T14,D7; T16,D9; T17,D10; nonseed kinds included, queued excluded; all 5 epoch criteria equal engine definitions.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "N02",
+      "domain": "counts",
+      "assertion": "Actual 120s transfer at depart+1 displays scheduled120 remaining119, complete duration120; medium/exchange unchanged.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "N03",
+      "domain": "counts",
+      "assertion": "Global ordinal, unlocked slots, cards, assigned/featured/staff, journal retained and tour done/skipped independently labeled.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "S01",
+      "domain": "symbols",
+      "assertion": "31 unique semantic IDs and glyphs across specified domains, legend complete, labels adjacent, same ID consistently rendered.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "S02",
+      "domain": "symbols",
+      "assertion": "Inline SVG/glyph fallback and accessible names; no external assets, palette meaning preserved.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "A01",
+      "domain": "avatars",
+      "assertion": "18 stable distinct avatar IDs/marks, same face in assignment/guidance/log/cards/policy; no inferred historical doctrine, all labels present.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "C01",
+      "domain": "cards",
+      "assertion": "Seed ten regional cards; actual Nile Imhotep and river Enheduanna recruitment only; Indus ten; import/reset derives collection from validated roles, no duplicates/foreign cards.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "C02",
+      "domain": "cards",
+      "assertion": "Exactly three featured slots (vacancies allowed), distinct subset assigned; institution extra staff retain actual rates/eligibility and engine 3+B capacity.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "C03",
+      "domain": "cards",
+      "assertion": "Reconciliation metadata-only after ordinary council/manual assignment; persist valid slots, reject forged/foreign/unassigned IDs; reset/import derives defaults.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "C04",
+      "domain": "cards",
+      "assertion": "Feature assigned specialist swap emits zero engine events; explicit unassigned swap emits exactly ordinary assign false then assign true atomically; failure leaves state unchanged.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "C05",
+      "domain": "cards",
+      "assertion": "Vacant seat assignment existing engine cap; full capacity held; no implicit dismissals, jobs continue, autonomy settings unchanged.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "P01",
+      "domain": "pair",
+      "assertion": "Exact 21 table rows /30 expanded mappings, unordered two distinct featured assigned same-region cards; multiple matching routes offered; all unspecified pairs held.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "P02",
+      "domain": "pair",
+      "assertion": "Every lead matches actual G.OPS roles, preferred pair within bounds and operator invariants; partner cannot replace lead; no missing prerequisite bypass.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "P03",
+      "domain": "pair",
+      "assertion": "Deterministic preferred-first then numeric lexicographic bounded scan over sorted distinct local parents; result actual G.preview; fallback/empty reasons, no auto queue.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "P04",
+      "domain": "pair",
+      "assertion": "Merchant+Drummer actual 3:8 candidate fixture with valid engine prerequisites and exact 90/60/25 spend, 60s job, standard synthesis event, replay valid.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "P05",
+      "domain": "pair",
+      "assertion": "Stale/unseated/foreign/same-card/missing resources/duplicate/support/capacity rejected or valid fallback only at Check; Queue revalidates exact selection, never auto substitutes.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "P06",
+      "domain": "pair",
+      "assertion": "All seven operator mappings produce only existing checked witnesses; no discounts, new valence, resource, role power, card consumption or raw archive partner field; ordinary lab unaffected.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "U01",
+      "domain": "ui",
+      "assertion": "Lab op/role/parents and valid held 2/2 values restore per region; reset/import clears staging, scenario pressed Fresh Genesis after reset, cancel safe.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "U02",
+      "domain": "ui",
+      "assertion": "Six named textures visually distinct by actual screenshots plus computed styles; palette/readability/reduced motion preserved; no external assets.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "U03",
+      "domain": "ui",
+      "assertion": "Standalone 390/500/750/1200/1920 layouts, no overflow/midword wrapping; feedback and controls visible, keyboard and touch tested; console clear.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "H01",
+      "domain": "host",
+      "assertion": "Actual hosted <=500 Ask Argo does not cover/block mind, lab, transmit, compose or Change/Logic dials; 1920 remains safe; separate authorization or report unresolved.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "V01",
+      "domain": "regression",
+      "assertion": "519 inherited assertions unchanged and pass; math engine/council/geometry identity, ordinary authorized actions only, default-off and replay invariants unchanged.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "V02",
+      "domain": "review",
+      "assertion": "New guided-flow suite and real-browser/host outcomes independently reported; no implementation before Phase1 review/owner approval; no adoption.",
+      "status": "specified-not-executed"
+    }
+  ]
+}
