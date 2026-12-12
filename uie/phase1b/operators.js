@@ -20,4 +20,21 @@ const rows=[
 function getMatrix(){return {status:"proposed",roster:clone(roster),transforms:[...transforms],cells:clone(rows),legend:{A:"structural analogy",C:"governing constraint",G:"gap"},notes:["Ship: preserve or explicitly bifurcate identity under replacement; never infer sameness from a shared name.","Dangerous Road: record ordered route and evidence; bifurcation is a route analogy, not a generator equivalence.","Poisoned Cup: recognition guard/reclassification analogy; no Medea card substitution."]}}
 function contract(d){req(str(d.id)&&Number.isInteger(d.version)&&d.version>0&&Array.isArray(d.inputs)&&d.inputs.length>0&&d.inputs.every(str)&&str(d.output)&&Array.isArray(d.preconditions)&&d.preconditions.every(str)&&Array.isArray(d.invariants)&&d.invariants.length&&d.invariants.every(str)&&Array.isArray(d.residue)&&d.residue.every(str)&&["reversible","conditional","irreversible","unknown"].includes(d.reversibility)&&d.authority==="G2"&&str(d.provenance),"Invalid operator declaration");return clone(d)}
 function registry(){const m=new Map();return Object.freeze({register:d=>{const c=contract(d);req(!m.has(c.id),"Duplicate operator");m.set(c.id,c)},list:()=>[...m.values()].map(clone),get:id=>m.has(id)?clone(m.get(id)):null})}
-module.exports={getMatrix,contract,registry};
+const rules=[
+ ["A measure and an entity","Reject destructive normalization","Whether a metric is justified remains contextual"],
+ ["An ordered path and its recorded steps","Preserve path order and source references","A trace is not proof of an inverse"],
+ ["Reported state and observed state","Reject disagreement between report and state","Observation authenticity is external"],
+ ["Two boundary roles and their constraints","Preserve directed asymmetry","No assumed symmetric reversal"],
+ ["Capability and original holder","Preserve acquisition provenance; authority remains separate","Capture does not grant invocation rights"],
+ ["Stored resource and release direction","Account for resource before and after release","No asserted physical equivalence"],
+ ["Contest and governing rules","Identify and preserve declared contest domain","Fairness requires separate evaluation"],
+ ["Identity claim and recognition evidence","Hold unsupported reclassification","Recognition is not identity equivalence"],
+ ["Repeated transfer schedule and state","Preserve iteration and extraction record","No assumption of conservation without a resource model"],
+ ["Contained state and unresolved liability","Do not mark containment as resolution","Unresolved residue remains visible"],
+ ["Prior and subsequent states","Require explicit continuity evidence or distinct identity","No automatic identity judgment from replacement"],
+ ["Candidate routes and ordered evidence","Preserve route choices and outcomes","Choice of route does not prove general merit"]
+];
+function seedRegistry(){
+ const r=registry();roster.forEach(([figure,name],i)=>r.register({id:"theseus."+String(i+1).padStart(2,"0"),version:1,figure,name,inputs:["declared evidence bundle"],output:"review finding",preconditions:[rules[i][0]],invariants:[rules[i][1]],residue:[rules[i][2]],reversibility:"unknown",authority:"G2",provenance:"Jethro ACK 7642166686; contract semantics proposed",execution:"not implemented"}));return r
+}
+module.exports={getMatrix,contract,registry,seedRegistry};
