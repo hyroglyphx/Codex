@@ -1,7 +1,7 @@
 {
   "baseline": 50,
-  "additional": 61,
-  "total": 111,
+  "additional": 63,
+  "total": 113,
   "assertions": [
     "I-A 50 baseline retained",
     "enduring identity same across revisions",
@@ -54,6 +54,8 @@
     "no installation/deployment API",
     "ACK gap adapter version mismatch",
     "ACK gap wrong existing representation target",
+    "same native identity wrong snapshot denied",
+    "wrong parent observation denied",
     "ACK gap constructor key",
     "native prototype key retained",
     "replay catches modified output",
