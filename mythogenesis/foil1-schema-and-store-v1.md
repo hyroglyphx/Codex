@@ -257,6 +257,20 @@ Note: Thales's `abilities_snapshot` is empty — Long Bench cards have stats, no
 4. **Embercamp's gateway home:** its travelers/animals/items feed Expedition mode — but which gateway *owns* them? `monster-mash` (creation — they are creatures/characters) or `thinker-royale` (adventure — they are a road party)? Rule it; the adapter's `origin_gateway` depends on it.
 5. **Owner semantics for traded cards:** when a card is traded (Trading mode), does `owner` move on the entity, on the card, or both? Deferred to the Trading design unless ruled now.
 
+## 9. C-03 extension rulings (Dec 11, 2026)
+
+Authority: Mike delegated the C-03 call to Jethro, Dec 11, 2026, 20:17 CST. These are Jethro's rulings under that delegation, not Mike's own rulings; Mike can overturn any of them. They rule the C-03 extension proposal only. They adopt no content, change no canonical record, and do not close the five open rulings in §8 (rulings 1 and 5 are touched but remain open).
+
+1. **Extension namespace — APPROVED.** `settings.mythogenesis_first72` is the designated, separately versioned gameplay-extension namespace. v1 stays authoritative and unchanged. This approves the namespace and the principle only; no specific mapping or content is adopted.
+2. **Rarity — HOLD canonical projection.** No six→four projection. Uncommon and mythic are preserved exactly as game properties in the extension. A canonical card's rarity comes only from an authored manifest. (§8 ruling 1 stays open; uncommon/mythic have no treatment in it.)
+3. **Unscored cards — HOLD canonical stats.** Game stats (power/resilience/cunning/wonder/affinity, 1–10) are never multiplied, renamed, or mapped onto the canonical five. No canonical card is issued for an entity without authored canonical stats; game stats live only in the extension.
+4. **Class — require authored class.** Class stays required in v1. A null-class entity projected to canonical needs either an authored class or a formal nullable-class amendment. No silent placeholder.
+5. **Identity / ownership manifests — explicit manifests required; trading HELD.** A canonical entity ID is reused for a known identity only after collision review; card IDs come only from an approved set manifest, never from mutable array order. Owner: `world`→`null` is the approved default for projection; `player`→explicit player ID only if ruled (still held). Entity ownership does not imply ownership of every print; card membership needs an explicit card-ID manifest. Trading is held until §8 ruling 5 is made.
+6. **Stage-and-gate process — APPROVED.** Archive in a lossless review envelope; dry-run projection report (every record ready or held with reasons); separate canonical candidate; atomic commit after confirmation; pre-migration backups. No automatic conversion; no mutation of v1 entities on collision.
+7. **Next step approved for the steward to attempt:** a one-entity conversion fixture (Tesla), then a Long Bench character and Stormsmith, without lossy stat mapping, under rulings 1–6. An attempt is not an adoption; the fixture returns for review like any other contribution.
+
+Tier 2 governing check (Mike, Dec 11, 2026, 20:20 CST): "Tier 2 steps are recursively plugged back into the first principles to ensure appropriate divergence or bifurcation vs conflation or incompatibility." It applies to all extension work under these rulings; see Issue #13 comment 7642232524. A fixture that conflates is held; one that bifurcates cleanly proceeds to review.
+
 ## What this unblocks
 
 Audit steps 2 and 3 can now start: the Long Bench adapter (it has a target schema to map into) and the eight-transforms × twelve-Theseus-operators mapping (it has a `transforms[]` field to land in). Genesis (Phase I) builds on this store from its first entity.
