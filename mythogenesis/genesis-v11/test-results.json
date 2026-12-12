@@ -1,5 +1,5 @@
 {
-  "totalIsolatedAssertions": 510,
+  "totalIsolatedAssertions": 519,
   "v2": {
     "passed": 35,
     "checks": [
@@ -575,7 +575,7 @@
     }
   },
   "visual": {
-    "passed": 29,
+    "passed": 38,
     "checks": [
       "Observation gauge raw value, max and rate",
       "Insight gauge raw value, max and rate",
@@ -605,9 +605,20 @@
       "held suggestion states engine reason",
       "all manual selects and numbers inventoried",
       "palette constants exact",
-      "read only original seed"
+      "read only original seed",
+      "manual selects and numeric controls hidden only after button adapter created",
+      "preset changes only underlying value and emits change",
+      "increment steps update exact displayed value",
+      "bounded parameter clamp at upper bound",
+      "reserve presets preserve exact integer choice without policy mutation",
+      "operator choice uses ordinary change event, not engine action",
+      "repeated render retains control wrapper identity",
+      "light labels against slate exceed 4.5 contrast",
+      "lifted maroon outline against slate exceeds 3 contrast"
     ]
   },
   "identity": "Eight inherited modules exactly match v10 embedded sources (trimmed script whitespace).",
-  "browser": "pending: no actual integrated browser console or layout verification performed."
+  "browser": "Pending full browser rendering/console, 390/750/1200 widths, real pointer/keyboard interactions and downloads.",
+  "standalone": "ddf071aa9edd9a160b282757065543404d45cd3b",
+  "interactionScope": "isolated selection adapter mock; not real browser"
 }
