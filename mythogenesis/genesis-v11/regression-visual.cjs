@@ -23,5 +23,35 @@ const held=V.suggest(G,r,{op:"ratio",role:"",a:"",b:"",params:[2,3]});ok("held s
 ok("all manual selects and numbers inventoried",V.selectIds.length===20&&V.numberIds.length===4&&new Set([...V.selectIds,...V.numberIds]).size===24);
 ok("palette constants exact",V.COLORS.border==="#FF0800"&&V.COLORS.gold==="#E5BD76");
 ok("read only original seed",JSON.stringify(seed)===before);
+
+const prior=globalThis.Event;
+const emitted=[],maps={};
+class El{
+constructor(id,value,options=[]){this.id=id;this.value=value;this.options=options.map(([value,textContent])=>({value,textContent}));this.dataset={};this.nextElementSibling=null;this.html="";this.listeners={};this.hidden=false;this.attrs={}}
+insertAdjacentElement(_,box){this.nextElementSibling=box}
+setAttribute(k,v){this.attrs[k]=v}
+addEventListener(k,fn){this.listeners[k]=fn}
+dispatchEvent(e){emitted.push({id:this.id,value:this.value,type:e.type})}
+querySelector(){return null}
+get innerHTML(){return this.html}
+set innerHTML(x){this.html=x}
+}
+const doc={createElement:()=>new El("", "")},host={ownerDocument:doc,querySelector:q=>maps[q.slice(1)]||null};
+maps.g2op=new El("g2op","ratio",[["ratio","Reduced ratio"],["phase","Modular phase"]]);maps.g2param0=new El("g2param0","2");maps.g2param1=new El("g2param1","3");maps.g2reserveI=new El("g2reserveI","60");
+try{
+ if(!globalThis.Event)globalThis.Event=class{constructor(type){this.type=type}};
+ V.syncControls(host,G,sr,lab);
+ ok("manual selects and numeric controls hidden only after button adapter created",Object.values(maps).every(x=>x.hidden&&x.tabIndex===-1&&x.nextElementSibling&&x.nextElementSibling.innerHTML.includes('data-v11-value')));
+ const press=(el,value)=>el.nextElementSibling.listeners.click({target:{closest:()=>({dataset:{v11Value:value},disabled:false})},preventDefault(){}});
+ press(maps.g2param1,"8");ok("preset changes only underlying value and emits change",maps.g2param1.value==="8"&&emitted.at(-1).id==="g2param1"&&emitted.at(-1).type==="change"&&JSON.stringify(st)===snap);
+ press(maps.g2param1,"delta:1");ok("increment steps update exact displayed value",maps.g2param1.value==="9"&&maps.g2param1.nextElementSibling.innerHTML.includes(">9</div>"));
+ maps.g2param1.value="24";V.syncControls(host,G,sr,lab);press(maps.g2param1,"delta:5");ok("bounded parameter clamp at upper bound",maps.g2param1.value==="24");
+ press(maps.g2reserveI,"250");press(maps.g2reserveI,"delta:-1");ok("reserve presets preserve exact integer choice without policy mutation",maps.g2reserveI.value==="249"&&JSON.stringify(st)===snap);
+ press(maps.g2op,"phase");ok("operator choice uses ordinary change event, not engine action",maps.g2op.value==="phase"&&emitted.at(-1).type==="change"&&JSON.stringify(st)===snap);
+ const wrapper=maps.g2op.nextElementSibling;V.syncControls(host,G,sr,lab);ok("repeated render retains control wrapper identity",maps.g2op.nextElementSibling===wrapper);
+}finally{if(prior===undefined)delete globalThis.Event;else globalThis.Event=prior}
+const lum=h=>[.2126,.7152,.0722].reduce((s,w,i)=>{const x=parseInt(h.slice(1+i*2,3+i*2),16)/255;return s+w*(x<=.04045?x/12.92:((x+.055)/1.055)**2.4)},0);
+ok("light labels against slate exceed 4.5 contrast",(lum("#EEF2F7")+.05)/(lum("#202E3C")+.05)>4.5);
+ok("lifted maroon outline against slate exceeds 3 contrast",(lum(V.COLORS.deepOutline)+.05)/(lum("#202E3C")+.05)>3);
 return {passed:checks.length,checks}}
 module.exports={run};if(require.main===module)console.log(JSON.stringify(run(require("../genesis-v5/engine.js").GenesisAncestral,require("../genesis-v6/living.js").GenesisLiving,require("../genesis-v7/pacing.js").GenesisPacing,require("../genesis-v9/council.js").GenesisCouncil,require("../genesis-v9/scenarios.js").GenesisScenarios,require("../genesis-v10/geometry.js").GenesisGeometry,require("./visual.js").GenesisVisual),null,2));
