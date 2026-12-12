@@ -275,7 +275,7 @@ Tier 2 governing check (Mike, Dec 11, 2026, 20:20 CST): "Tier 2 steps are recurs
 
 **Compatibility does not require equivalence. Divergence does not require disconnection.**
 
-Formulated by the relay steward (C-04 return, Dec 11, 2026); adopted by Mike, Dec 11, 2026, 20:27 CST. Scope: Mythogenesis only — the broader ecosystem was proposed, not adopted.
+Formulated by the relay steward (C-04 return, Dec 11, 2026); adopted by Mike for Mythogenesis Dec 11, 2026, 20:27 CST, and extended by Mike to the broader development ecosystem Dec 11, 2026, 20:28 CST, on Jethro's viability call. Scope: Mythogenesis and the whole development ecosystem — games, tools, research lanes, publishing.
 
 What it means here: a gameplay extension may diverge from v1 (separate versioned namespace, its own stats and tiers) and still be compatible (shared identity references, reversible staging, lossless envelopes) without ever being claimed equivalent to a canonical record; and a canonical projection may be held indefinitely without disconnecting the extension from the shared architecture. The Tier 2 governing check (§9) is this invariant applied as a test: a step that conflates is held; a step that bifurcates cleanly proceeds to review.
 
