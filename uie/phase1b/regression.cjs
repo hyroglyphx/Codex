@@ -83,6 +83,8 @@ function run(html,spec){
  check("no installation/deployment API",!k.installCanonical&&!k.deploy&&!k.commit);
  const corrupt=clone(t.graph);corrupt.nodes.find(n=>n.ref.domain===M.REVIEW).provenance.version=2;rejects("ACK gap adapter version mismatch",()=>k.inspect(corrupt),"version");
  const fake=clone(g2);fake.edges.find(e=>e.kind==="representation-of"&&key(e.from)===key(ti[1])).to=er("ent_phoenix","before");rejects("ACK gap wrong existing representation target",()=>k.validate(fake),"Graph guard");
+ const wrongState=clone(g2);wrongState.edges.find(e=>e.kind==="representation-of"&&key(e.from)===key(ti[1])).to=er("ent_tesla","after");rejects("same native identity wrong snapshot denied",()=>k.validate(wrongState),"Graph guard");
+ const wrongParentState=clone(g2);wrongParentState.edges.find(e=>e.kind==="derived-from"&&e.to.id==="ent_tesla").to=er("ent_tesla","before");rejects("wrong parent observation denied",()=>k.validate(wrongParentState),"Graph guard");
  rejects("ACK gap constructor key",()=>I.stable(JSON.parse('{"constructor":{}}')),"Unsafe key");
  check("native prototype key retained",JSON.parse(I.stable(pre)).prototype.version===pre.prototype.version);
  const altered=clone(t.graph);altered.nodes.find(n=>n.ref.domain===M.REVIEW).payload.extension.game_stats.power=9;rejects("replay catches modified output",()=>k.validate(altered),"replay mismatch");
