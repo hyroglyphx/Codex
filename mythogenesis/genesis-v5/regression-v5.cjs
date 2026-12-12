@@ -1,0 +1,37 @@
+"use strict";
+function run(G){
+ const checks=[],ok=(n,b)=>{if(!b)throw Error(n);checks.push(n)},reject=(n,f)=>{let e;try{f()}catch(x){e=x}ok(n,!!e)};
+ let s=G.seed();const r=(id="river")=>s.regions.find(x=>x.id===id),act=e=>{s=G.act(s,e)},tick=n=>act({type:"tick",seconds:n}),get=(n,region="river")=>r(region).nodes.find(x=>x.name===n),role=(id,region="river")=>{if(!r(region).assigned.includes(id)){if(r(region).assigned.length>=3+r(region).buildings.length)act({type:"assign",region,role:r(region).assigned[0],active:false});act({type:"assign",region,role:id,active:true})}};
+ function develop(region){tick(1000);let p=true;while(p){p=false;for(const q of G.RECIPES){if(get(q[0],region))continue;role(q[3],region);if(G.candidates(r(region)).some(c=>c[0]===q[0])){act({type:"research",region,name:q[0]});tick(q[5]);p=true}}}ok(region+" all authored",G.RECIPES.every(q=>get(q[0],region)))}
+ function synth(i,params,region="river"){const o=G.OPS[i];role(o.roles[0],region);const e={type:"synthesis",region,op:o.id,role:o.roles[0],parents:o.inputs.map(a=>get(a[0],region).id),params},p=G.preview(r(region),e);if(p.status!=="admissible")throw Error(p.reason);act(e);tick(60);return get(p.name,region)}
+ function compEvent(i,a,b,valence=3,region="river"){const o=G.COMPS[i];role(o.roles[0],region);return {type:"compose",region,op:o.id,role:o.roles[0],parents:[a.id,b.id],valence}}
+ function comp(i,a,b,valence=3,region="river"){const e=compEvent(i,a,b,valence,region),p=G.compPreview(r(region),e);if(p.status!=="admissible")throw Error(e.op+": "+p.reason);act(e);tick(90);return get(p.name,region)}
+ function returnEvent(i,n,region="river"){const o=G.RETURNS[i];role(o.roles[0],region);return {type:"return",region,op:o.id,role:o.roles[0],parent:n.id}}
+ function back(i,n){const e=returnEvent(i,n),p=G.returnPreview(r(),e);if(p.status!=="admissible")throw Error(e.op+": "+p.reason);ok(e.op+" inward preview",p.route==="inward"&&p.valence<n.valence&&Object.values(p.checks).every(Boolean));act(e);ok(e.op+" slot reserved before completion",G.capacity(r(),p.reg,p.valence)===4&&!get(p.name));reject(e.op+" double queue",()=>G.act(s,e));tick(45);const t=get(p.name);ok(e.op+" later ordinal and generation",t.ordinal>n.ordinal&&t.generation===n.generation+1&&t.parents[0]===n.id);ok(e.op+" exact typed payload",JSON.stringify(G.typed(t))===JSON.stringify(p.output));return t}
+ ok("shell initially locked",G.capacity(r(),0,4)===0);reject("premature expansion denied",()=>act({type:"expand",region:"river",reg:0}));
+ develop("river");const a=synth(0,[2,3]),b=synth(0,[5,7]),c=synth(1,[2,2]),p=synth(2,[72,27]),seq=synth(3,[8,3]),code=synth(4,[7,5]),mix=synth(5,[3,5]),rh=synth(6,[6,9]);
+ const prod=comp(0,a,b),encoded=comp(4,seq,code);
+ let re=returnEvent(0,prod);ok("wrong regional parent held",G.returnPreview(r(),{...re,parent:r("nile").nodes[0].id}).status==="held");ok("wrong type held",G.returnPreview(r(),{...re,parent:c.id}).status==="held");
+ const ret=back(0,prod);ok("reciprocal 21/10",JSON.stringify(G.typed(ret).data)==="[21,10]");
+ const scale=back(1,c);ok("area scale 8",JSON.stringify(G.typed(scale).data)==="[8,1]");
+ const divisor=back(2,p);ok("phase gcd 9",G.typed(divisor).data===9);
+ const word=back(3,seq);ok("finite word period 3",G.typed(word).data===3);
+ const codec=back(4,encoded);ok("codec recovery 7,3",JSON.stringify(G.typed(codec).data)==="[7,3]");
+ const share=back(5,mix);ok("component fraction 3/8",JSON.stringify(G.typed(share).data)==="[3,8]");
+ const pulse=back(6,rh);ok("common pulse 3",G.typed(pulse).data===3);
+ ok("V0 return has four slots",G.capacity(r(),2,0)===4&&r().nodes.filter(n=>n.reg===2&&n.valence===0).length===4);ok("all original authored remain",G.RECIPES.every(q=>get(q[0])));
+ const prod2=comp(0,ret,a);ok("lower-return payload used upward",JSON.stringify(G.typed(prod2).data)==="[7,5]"&&prod2.parents.includes(ret.id));
+ ok("expansion blocked without institutions",G.expandPreview(r(),0).status==="held");let ee=compEvent(0,prod,prod2,4);ok("frontier held before gate",G.compPreview(r(),ee).status==="held");
+ act({type:"build",region:"river",building:"circle"});act({type:"build",region:"river",building:"observatory"});tick(60);
+ ok("expansion ready",G.expandPreview(r(),0).status==="admissible");const funds=r().resources.Insight;act({type:"expand",region:"river",reg:0});ok("expansion consumes resources",r().resources.Insight===funds-250);ok("only earned register opens",G.capacity(r(),0,4)===3&&G.capacity(r(),1,4)===0);reject("repeat expansion denied",()=>act({type:"expand",region:"river",reg:0}));
+ const frontier=comp(0,prod,a,4);ok("frontier ratio 20/63",JSON.stringify(G.typed(frontier).data)==="[20,63]"&&frontier.valence===4);ok("cannot place V4 parent in V3 composition",G.compPreview(r(),compEvent(0,frontier,b,3)).status==="held");
+ const next=comp(0,frontier,b,4);ok("V4 recursive 100/441",JSON.stringify(G.typed(next).data)==="[100,441]");ok("V4 lateral",next.composition.route==="lateral");
+ ok("redundant 9/3 alignment held",G.compPreview(r(),compEvent(2,divisor,pulse)).status==="held");
+ const phase=comp(2,word,p);ok("lower-return cross domain period 24",G.typed(phase).data===24);
+ ok("all occupied cells within capacity",r().nodes.every(n=>r().nodes.filter(x=>x.reg===n.reg&&x.valence===n.valence).length<=G.capacity(r(),n.reg,n.valence)));
+ reject("V4 transfer to locked region",()=>act({type:"send",region:"river",to:"nile",node:frontier.id,medium:"oral"}));
+ act({type:"send",region:"river",to:"nile",node:ret.id,medium:"oral"});reject("queued return transfer duplicate",()=>act({type:"send",region:"river",to:"nile",node:ret.id,medium:"oral"}));tick(120);const moved=get(ret.name,"nile");ok("return transfer exact witness",moved.kind==="diffused"&&JSON.stringify(moved.backfill)===JSON.stringify(ret.backfill)&&moved.parents[0]===ret.id);ok("diffused return alone insufficient",G.expandPreview(r("nile"),0).status==="held");develop("nile");ok("incoming lower return leaves authored slots intact",r("nile").nodes.filter(n=>n.reg===0&&n.valence===1).length===4);
+ const n1=synth(0,[3,5],"nile"),n2=synth(0,[4,7],"nile"),n3=comp(0,n1,n2,3,"nile");comp(0,n3,n1,3,"nile");act({type:"build",region:"nile",building:"circle"});act({type:"build",region:"nile",building:"observatory"});tick(60);ok("imported return plus local compositions qualifies",G.expandPreview(r("nile"),0).status==="admissible");act({type:"expand",region:"nile",reg:0});act({type:"send",region:"river",to:"nile",node:frontier.id,medium:"oral"});tick(120);ok("unlocked frontier transfer",get(frontier.name,"nile").kind==="diffused");
+ ok("full replay",G.validate(s));const bad=JSON.parse(JSON.stringify(s));bad.regions[0].expanded.push(1);reject("forged expansion rejected",()=>G.validate(bad));const bad2=JSON.parse(JSON.stringify(s));bad2.regions[0].nodes.find(n=>n.backfill).backfill.output.data=[1,1];reject("forged return rejected",()=>G.validate(bad2));
+ return {passed:checks.length,checks,returnOperators:G.RETURNS.length,maxValence:G.MAXV,scope:"isolated JS, separate returned payload and earned shell; no browser execution"}}
+module.exports={run};if(require.main===module)console.log(JSON.stringify(run(require("./engine.js").GenesisAncestral),null,2));
