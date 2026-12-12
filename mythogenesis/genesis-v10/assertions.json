@@ -1,0 +1,212 @@
+{
+  "spec": "EM-1.0",
+  "phase": 1,
+  "kind": "declarative-regression-contract",
+  "count": 34,
+  "assertions": [
+    {
+      "id": "E01",
+      "domain": "embedding",
+      "assertion": "Every candidate retains exact recipe identity, role, parents, register, valence, costs and duration; no assignments embedded.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "E02",
+      "domain": "embedding",
+      "assertion": "Compute u_k only for unfinished unqueued recipes with missing named prerequisite set exactly {c}; verify cross-register fixture.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "E03",
+      "domain": "embedding",
+      "assertion": "V0 cost (10,10), V1 (30,10), V2 (80,45); real part in [0,2], imaginary in [-1,0], block norm <= sqrt(5).",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "E04",
+      "domain": "admission",
+      "assertion": "Every nonhold A point has actual detached G.act queue plus exact-duration tick completion witness; held candidates excluded; original state byte-identical.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "E05",
+      "domain": "admission",
+      "assertion": "Empty F yields tagged zero singleton, not a research action; goal-complete, pause, reserve, job limits preserved.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "J01",
+      "domain": "rotation",
+      "assertion": "J([3,4])=[-4,3], J²=[-3,-4], J³=[4,-3], J⁴=[3,4]; exact sign/swap all seven blocks.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "J02",
+      "domain": "rotation",
+      "assertion": "Norm, distance, common inner product, linearity and orientation preserved; real dot(z,Jz)=0; normalize negative zero.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "J03",
+      "domain": "semantics",
+      "assertion": "90° yields cross-register unfinished dependency paths with fork eligibility; nonempty when fixture has cross-register edge; no automatic actions.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "J04",
+      "domain": "semantics",
+      "assertion": "180° queue-fork opportunity-loss set exactly F_before minus F_after excluding c; actual cost/queue deltas; no negative fictitious state.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "J05",
+      "domain": "semantics",
+      "assertion": "270° traverse only valid completed parent IDs, mark foreign edges, returnPreview witnesses only, no return action; J³ not scalar reciprocal.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "K01",
+      "domain": "compactification",
+      "assertion": "K(0)=0, K(3+4i)=(0.5,2/3), inverse recovers within 1e-10; K(Jz)=J K(z).",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "K02",
+      "domain": "compactification",
+      "assertion": "Monotone radius; candidate block bound sqrt(5)/(1+sqrt(5)), state bound 47/48, no finite boundary point; reject inverse at radius>=1.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "K03",
+      "domain": "compactification",
+      "assertion": "K nonlinear; radial/tangential derivative scales differ at r=1 (1/4 vs 1/2), no conformality claim.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "S01",
+      "domain": "snapshot",
+      "assertion": "Exact 183-coordinate schema in declared order; raw state retained; samples pre-decision on 5s grid and region-local; at most five.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "S02",
+      "domain": "snapshot",
+      "assertion": "For scalar X=0,10,30 at t=0,5,10: backward velocity 4 at t10 and acceleration 0.4; unknown first rates remain null.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "S03",
+      "domain": "snapshot",
+      "assertion": "Occupancy counts 1,2,4 at t=0,5,10 give O increments 2/16, D increment 1/16; θ=atan2(1,2); stationary undefined flag.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "S04",
+      "domain": "snapshot",
+      "assertion": "No fake samples offline, missing interval starts new segment; reset/import/reload/epoch/policy change clear compatible window; no post-decision overwrite.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "S05",
+      "domain": "classification",
+      "assertion": "Counts 1,1,1 with unused slots stagnant; full capacity and two flat intervals finite saturation; 1,2,4 accelerating; 1,3,4,7 rate-acceleration reversal; specialization exact share comparison.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "S06",
+      "domain": "classification",
+      "assertion": "Finite saturation never implies rho=1; unknown when insufficient consecutive history; placeholders excluded from coherence.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "M01",
+      "domain": "Minkowski",
+      "assertion": "n=1..4 weights [1], [2/3,1/3], [4/7,2/7,1/7], [8/15,4/15,2/15,1/15]; exact recurrence sum1.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "M02",
+      "domain": "Minkowski",
+      "assertion": "A={(1,0),(0,1)}, B={(0,0),(1,0)}: (2/3)A+(1/3)JB has points (2/3,0),(2/3,1/3),(0,2/3),(0,1); generic Minkowski fixture not engine candidate domain.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "M03",
+      "domain": "Minkowski",
+      "assertion": "Support identity h_M(u)=Σw h_A((J^k)^T u); compare brute small Cartesian fixture; common J rotates support/mean; age reorder generally differs.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "M04",
+      "domain": "Minkowski",
+      "assertion": "Every block <=b, global norm <=sqrt(7)b; nonempty compact finite set, not generally convex; mean in convex hull not necessarily support.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "P01",
+      "domain": "probability",
+      "assertion": "Rank masses m=3: [1/2,1/3,1/6]; duplicate coordinate candidates retain identity weights; hold mass1.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "P02",
+      "domain": "probability",
+      "assertion": "Two distinct couplings with same marginals yield same weighted rotated mean, possibly different support/covariance; do not multiply probabilities by default.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "D01",
+      "domain": "decision",
+      "assertion": "Default geometry off, insufficient history/degenerate mean fallback exactly v9; goal complete/paused/queue full holds.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "D02",
+      "domain": "decision",
+      "assertion": "Current goal-path admissible candidates preferred; alignment max with quantized deterministic ties direct score then index; no random action.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "D03",
+      "domain": "decision",
+      "assertion": "Stale selection revalidated and held if invalid; reserve/job caps and assignment fallback unchanged; no disallowed action kinds.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "D04",
+      "domain": "decision",
+      "assertion": "Short contiguous live partition yields same sample/decision sequence; region isolation; max 40 council log entries; no history fabricated after offline.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "B01",
+      "domain": "boundary",
+      "assertion": "Two local composed V3 plus completed return and seed imply M>=10, rho>=10/11; queued/nonlocal V3 do not qualify.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "B02",
+      "domain": "boundary",
+      "assertion": "Readiness deficit zero iff structural gate conditions met; resource or already-expanded block still held; explicit existing expand cost exactly 250/180/100, only chosen register opens.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "B03",
+      "domain": "boundary",
+      "assertion": "Geometric flags do not change engine admission, capacity, operator sets, or initiate expansion; preserve original Logic limitation.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "V01",
+      "domain": "regression",
+      "assertion": "All 369 v9 assertions unchanged and pass; no engine state mutation except ordinary authorized G.act research/assign.",
+      "status": "specified-not-executed"
+    },
+    {
+      "id": "V02",
+      "domain": "browser",
+      "assertion": "Independent real-browser checks for live sampling, opt-in, pause, alternative/held labels, composite bounds, history gaps, console and no page errors; no claim until executed.",
+      "status": "specified-not-executed"
+    }
+  ]
+}
