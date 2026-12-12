@@ -37,6 +37,8 @@ function cleanLog(a){return Array.isArray(a)?a.filter(x=>x&&Number.isSafeInteger
 function record(log,time,notice){if(!notice||log.at(-1)?.text===notice)return log;return cleanLog([...log,{time,text:notice}])}
 function exportArchive(state,doc=document){const blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=doc.createElement("a");a.href=url;a.download="genesis-illuminated-save.json";doc.body.append(a);try{a.click()}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}return blob.size}
 function toggleMotion(root,button,on){root.dataset.motion=on?"on":"off";button.textContent=on?"Pause ambient motion":"Resume ambient motion";button.setAttribute("aria-pressed",String(!on));return on}
+function integer(x){return /^[+-]?\d+$/.test(String(x).trim())?Number(String(x).trim()):null}
+function queueSynthesis(G,s,ev){const r=s.regions.find(x=>x.id===ev.region),p=G.preview(r,ev);if(p.status!=="admissible")throw Error(p.reason);const state=G.act(s,ev);return {state,message:"Queued: "+p.name+" · "+p.duration+" simulation seconds"}}
 function formatProof(x){return JSON.stringify(x,null,2)}
-root.GenesisRefinement=Object.freeze({syncLab,guidance,cleanLog,record,exportArchive,toggleMotion,formatProof});
+root.GenesisRefinement=Object.freeze({syncLab,guidance,cleanLog,record,exportArchive,toggleMotion,formatProof,integer,queueSynthesis});
 })(typeof module!=="undefined"&&module.exports?module.exports:globalThis);
