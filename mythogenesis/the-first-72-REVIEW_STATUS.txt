@@ -1,0 +1,5 @@
+Contribution candidate — received, partially verified, not adopted.
+No schema amendments or gameplay rules are authorized by this package.
+Suggested relay destination: mythogenesis/Mythogenesis_Enhanced.html
+Reference: Codex Issue #13; baseline reported as 40ad5a11.
+Browser-native persistence and hosting remain unverified.
