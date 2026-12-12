@@ -1,0 +1,109 @@
+{
+  "passed": 50,
+  "assertions": [
+    "source seed valid",
+    "native prototype field retained",
+    "source entity exact",
+    "source card exact",
+    "ingest immutable",
+    "idempotent ingestion",
+    "Tesla staged",
+    "Tesla native stats",
+    "Tesla rarity retained",
+    "canonical held",
+    "unbound references",
+    "ownership game-only",
+    "approved namespace",
+    "independent extension version",
+    "stage immutable",
+    "idempotent adapter",
+    "unknown capability held",
+    "unresolved input held",
+    "wrong input type held",
+    "duplicate input held",
+    "source ID conflict",
+    "unknown type version",
+    "dangling relation",
+    "forced equivalence",
+    "derived-as-source injection",
+    "replay detects altered game stat",
+    "canonical issuance rejected",
+    "stat conflation rejected",
+    "missing adaptation provenance",
+    "missing source association",
+    "unknown graph version",
+    "unsafe JSON key",
+    "Tesla exact graph round trip",
+    "Thales document reviewed",
+    "Thales stats preserved",
+    "Thales no invented abilities",
+    "Thales placeholder art held",
+    "source domains distinct",
+    "actual Stormsmith generated",
+    "Stormsmith staged",
+    "Stormsmith native stats",
+    "Stormsmith mythic not downcast",
+    "both parents retained",
+    "native timestamps retained",
+    "missing parent rejected",
+    "cycle rejected",
+    "missing native lineage edge rejected",
+    "Stormsmith graph round trip",
+    "capability registry exposes two contracts",
+    "no installation API"
+  ],
+  "tesla": {
+    "stats": {
+      "affinity": 7,
+      "cunning": 9,
+      "power": 8,
+      "resilience": 5,
+      "wonder": 10
+    },
+    "rarity": "legendary",
+    "canonical": null
+  },
+  "thales": {
+    "stats": {
+      "chaos": 35,
+      "endurance": 55,
+      "insight": 78,
+      "pwr": 62,
+      "reach": 62,
+      "rigor": 62
+    },
+    "canonical": null,
+    "source": "document-example-only"
+  },
+  "stormsmith": {
+    "name": "Immortal Stormsmith",
+    "stats": {
+      "affinity": 5,
+      "cunning": 8,
+      "power": 8,
+      "resilience": 7,
+      "wonder": 9
+    },
+    "rarity": "mythic",
+    "parents": [
+      "ent_tesla",
+      "ent_phoenix"
+    ],
+    "canonical": null
+  },
+  "graph_counts": {
+    "tesla_thales": {
+      "nodes": 5,
+      "edges": 4
+    },
+    "stormsmith": {
+      "nodes": 7,
+      "edges": 7
+    }
+  },
+  "scope": "Steward executed isolated JS regression against pinned GitHub artifacts; no browser/live storage. Source lineage timestamps vary on rerun.",
+  "source_commits": {
+    "engine": "07dac71982e5218e35ef45b3bf40cee409fd2a7b",
+    "schema": "e703327d1955422689262ddd5f3316ac4750f45d"
+  }
+}
