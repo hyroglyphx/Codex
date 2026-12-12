@@ -1,0 +1,56 @@
+{
+  "status": "tentative—not published",
+  "title": "Mythogenesis: The First 72",
+  "subtitle": "One universe. Four gateways.",
+  "short_description": "Forge new beings, create monsters, duel champions and explore four gateways.",
+  "description": "One universe. Four gateways. Endless combinations to explore.\n\nEnter Mythogenesis: The First 72, a fantasy discovery sandbox where what you create becomes part of your living collection. Start with a world of 72 foundational entities inspired by mythology, history and imagination. Combine familiar beings into unexpected forms, then carry your creations from one gateway to the next.\n\n• Genesis — combine entities with eight transformation operators and uncover new forms.\n• Monster Mash — customize creatures with different bodies, heads, elements and temperaments.\n• Pantheon Wars — choose a champion and master three-action tactical duels.\n• Thinker Royale — explore four expedition routes and earn new companions.\n\nBuild a shared collection, inspect your discoveries and their lineage, and return to your universe through local saves. Each discovery opens new possibilities.\n\nThe First 72 is an early playable sandbox demo. Free to play, with no in-game advertising or purchases.",
+  "category": "Games / Adventure, Strategy, Sandbox",
+  "release_type": "free playable demo / early access prototype",
+  "pricing": {
+    "base_price_usd": 0,
+    "in_game_purchases": false,
+    "subscriptions": false,
+    "paid_random_rewards": false,
+    "future_monetization": "Separate approval; optional one-time full-edition purchase or expansion packs may be considered, not committed."
+  },
+  "advertising": {
+    "in_game_ads": false,
+    "ad_sdk": false,
+    "rewarded_ads": false,
+    "ad_tracking": false,
+    "host_site_widgets": "Separate from game; check host before distribution."
+  },
+  "candidate": {
+    "commit": "db38c0187f5e7bedafa6595c74a762a2b4f586e9",
+    "path": "mythogenesis/Mythogenesis_First72_Gateway_Candidate.html",
+    "status": "Verified standalone; corrective revision requested, hosted release not approved."
+  },
+  "icons": [
+    {
+      "file": "mythogenesis-icon-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 1785274,
+      "sha256": "b58641fa875278c603e3b14efc0f74718c730a452658e1affdddb9b63071ccde"
+    },
+    {
+      "file": "mythogenesis-icon-512.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "bytes": 503948,
+      "sha256": "2f18d623d44c6c9f58f8a0e14d3c571e632ee3937b2aefafeb049d46658650aa"
+    },
+    {
+      "file": "mythogenesis-icon-original.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2597429,
+      "sha256": "7259f7fa23616519e41e601ef0d7628c4d5910e9d06654e93d5a270b78cc3687"
+    }
+  ],
+  "icon_transfer": "PNG files prepared in user's downloadable Mythogenesis_Store_Submission_Draft.zip; binary not deposited in GitHub because available connector cannot access local file bytes. Upload exact files to this directory and validate SHA-256 before linking favicon/store packaging.",
+  "platform": "Not selected; storefront-specific checks pending."
+}
