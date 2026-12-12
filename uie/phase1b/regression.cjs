@@ -1,0 +1,105 @@
+/* Node 18+; trusted local pinned sources only. No network or live writes.
+ * Run from repo root: node uie/phase1b/regression.cjs <First72 HTML> <Foil1 spec>
+ */
+"use strict";
+const I=require("./identity.js"),{createAuthority}=require("./authority.js"),{createKernel}=require("./kernel.js"),O=require("./operators.js"),{reviewBinding}=require("./manifest.js"),M=require("./mythogenesis-bridge.js");
+const {UIE:Old}=require("../phase1/kernel.js"),{UIEMythogenesis:OldM}=require("../phase1/mythogenesis-adapters.js"),{runUIETests}=require("../phase1/regression.cjs");
+function run(html,spec){
+ const baseline=runUIETests(Old,OldM,html,spec),assertions=[];
+ function check(n,x){if(!x)throw Error(n);assertions.push(n)}
+ function rejects(n,f,reason){let err;try{f()}catch(e){err=e}check(n,!!err&&(!reason||String(err.message).includes(reason)))}
+ const k0=html.indexOf("const GW=['genesis'");if(k0<0)throw Error("Engine anchor missing");
+ const w={};new Function("window",html.slice(html.lastIndexOf("<script>",k0)+8,html.indexOf("</script>",k0)))(w);const E=w.MythEngine;
+ const pre=E.seed(),post=E.clone(pre),made=E.applyTransform(post,"ent_tesla","ent_phoenix","amplification","genesis"),child=made.entities[0];E.validate(pre);E.validate(post);
+ const {ref,key,typeKey,identityKey,clone,same}=I;
+ const prov={kind:"source",artifact:"mythogenesis/Mythogenesis_First72_Polish_Candidate.html",revision:"07dac71982e5218e35ef45b3bf40cee409fd2a7b",scope:"fresh seed"};
+ const p0=M.batch(pre,["ent_tesla","ent_phoenix"],prov,"before"),p1=M.batch(post,["ent_tesla","ent_phoenix",child.id],{...prov,scope:"same run after amplification"},"after");
+ const revisions=p1.nodes.filter(n=>p0.nodes.some(q=>identityKey(q.ref)===identityKey(n.ref))).map(n=>({kind:"revision-of",from:n.ref,to:p0.nodes.find(q=>identityKey(q.ref)===identityKey(n.ref)).ref,evidence:{basis:"same native record in one controlled before/after engine run; snapshot label not schema version"}}));
+ const tr=ref(M.REVIEW,"game-extension","tesla-review",1,"r0"),sr=ref(M.REVIEW,"game-extension","stormsmith-review",1,"r0");
+ const er=(id,state)=>ref(M.GAME,"entity",id,1,state),cr=(id,state)=>ref(M.GAME,"card",id,1,state);
+ const ti=[er("ent_tesla","before"),cr(pre.entities.ent_tesla.card_id,"before")],si=[er(child.id,"after"),cr(child.card_id,"after")];
+ const ix=spec.indexOf("### Long Bench — Thales"),marker="```",js=spec.indexOf(marker+"json",ix)+7,je=spec.indexOf(marker,js),th=JSON.parse(spec.slice(js,je).trim());
+ const thRef=ref(M.DOC,"card",th.card_id,1,"document"),br=ref(M.REVIEW,"canonical-source-review","thales-review",1,"r0");
+ const thNode={ref:thRef,payload:th,provenance:{kind:"source",artifact:"mythogenesis/foil1-schema-and-store-v1.md",revision:"e703327d1955422689262ddd5f3316ac4750f45d",scope:"document example only"}};
+ const preRefs=p0.nodes.map(n=>n.ref),allRefs=[...preRefs,...p1.nodes.map(n=>n.ref)],r1=[...allRefs,tr],r2=[...r1,sr],r3=[...r2,thRef],r4=[...r3,br];
+ const principal="test-only-steward",build="I-B-test-fixture",expires=1000;
+ const grant=(action,capability,version,refs)=>({gate:"G2",principal,build,action,capability,version,refs:refs.map(key),effect:"review-only",expires});
+ const grants=[...r4.map(r=>grant("type-check",typeKey(r),r.version,[r])),...[[],preRefs,allRefs,r1,r2,r3,r4].map(rs=>grant("graph-guard","first72.source-relationships",1,rs))];
+ for(const [id,inputs,out] of [["first72.stage-extension",ti,tr],["first72.stage-extension",si,sr],["foil1.review-document-example",[thRef],br]])for(const action of ["convert","replay"])grants.push(grant(action,id,1,[...inputs,out]));
+ const authority=gs=>createAuthority({principal,build,grants:gs,clock:()=>10});
+ const setup=a=>{const k=createKernel(a);M.install(k);k.seal();return k};
+ const k=setup(authority(grants)),g0=k.empty(),g1=k.ingest(g0,p0.nodes,p0.edges),g2=k.ingest(g1,p1.nodes,[...p1.edges,...revisions]);
+ check("I-A 50 baseline retained",baseline.passed===50);
+ check("enduring identity same across revisions",identityKey(ti[0])===identityKey(er("ent_tesla","after")));
+ check("state keys differ",key(ti[0])!==key(er("ent_tesla","after")));
+ check("schema version separate",ti[0].version===er("ent_tesla","after").version);
+ check("same identity distinct state payloads",!same(g2.nodes.find(n=>key(n.ref)===key(ti[0])).payload,g2.nodes.find(n=>key(n.ref)===key(er("ent_tesla","after"))).payload));
+ check("before preserved exactly",same(g2.nodes.find(n=>key(n.ref)===key(ti[0])).payload.record,pre.entities.ent_tesla));
+ check("after preserved exactly",same(g2.nodes.find(n=>key(n.ref)===key(er("ent_tesla","after"))).payload.record,post.entities.ent_tesla));
+ check("four revision links",revisions.length===4&&g2.edges.filter(e=>e.kind==="revision-of").length===4);
+ check("no mutation of earlier graph",g1.nodes.length===4&&g0.nodes.length===0);
+ check("idempotent revision ingest",same(g2,k.ingest(g2,p1.nodes,[...p1.edges,...revisions])));
+ rejects("disconnected same identity revisions",()=>k.ingest(g1,p1.nodes,p1.edges),"Disconnected");
+ const conflict=clone(p0.nodes);conflict[0].payload.record.name="Changed";rejects("same state conflict",()=>k.ingest(g1,conflict,[]),"Immutable state conflict");
+ const wrongIdentity=clone(g2);wrongIdentity.edges.find(e=>e.kind==="revision-of").to=er("ent_phoenix","before");rejects("cross identity continuity denied",()=>k.inspect(wrongIdentity),"Invalid continuity");
+ const cyclic=clone(g2);cyclic.edges.push({kind:"revision-of",from:ti[0],to:er("ent_tesla","after"),evidence:{basis:"invalid cycle"}});rejects("state cycle denied",()=>k.inspect(cyclic),"cycle");
+ const multi=clone(g2);const rev=multi.edges.find(e=>e.kind==="revision-of");const newRef={...rev.from,state:"other"};const original=multi.nodes.find(n=>key(n.ref)===key(rev.from));multi.nodes.push({...clone(original),ref:newRef});multi.edges.push({kind:"revision-of",from:newRef,to:rev.to,evidence:{basis:"alternate"}},{kind:"revision-of",from:rev.from,to:newRef,evidence:{basis:"merge"}});rejects("multiple predecessor merge held",()=>k.inspect(multi),"Revision merges");
+ check("schema version not a state revision",identityKey({...ti[0],version:2})===identityKey(ti[0])&&typeKey({...ti[0],version:2})!==typeKey(ti[0]));
+ check("structural inspect labelled",k.inspect(g2).status==="structural-only");
+ const t=k.stage(g2,"first72.stage-extension",ti,tr);check("Tesla staged with scoped grant",t.status==="review-candidate");
+ check("Tesla stats exact",same(t.output.payload.extension.game_stats,{power:8,resilience:5,cunning:9,wonder:10,affinity:7}));
+ check("Tesla canonical null",t.output.payload.canonical===null);
+ const st=k.stage(t.graph,"first72.stage-extension",si,sr);check("Stormsmith staged",st.status==="review-candidate");
+ check("Stormsmith mythic preserved",st.output.payload.extension.game_rarity==="mythic"&&st.output.payload.canonical===null);
+ const parents=st.graph.edges.filter(e=>e.kind==="derived-from"&&e.from.id===child.id);
+ check("two exact native lineage edges",parents.length===2&&parents.every(e=>post.lineage.some(l=>same(l,e.evidence))));
+ check("generative child distinct identity",parents.every(e=>identityKey(e.to)!==identityKey(e.from)));
+ const doc=k.ingest(st.graph,[thNode]),b=k.stage(doc,"foil1.review-document-example",[thRef],br);
+ check("Thales documented stats unchanged",b.status==="review-candidate"&&same(b.output.payload.documented_stats,th.attributes_snapshot));
+ check("Thales no raw source claim",b.output.payload.source_status==="document-example-only"&&b.output.payload.canonical===null);
+ check("all three canonical projections held",b.graph.nodes.filter(n=>n.ref.domain===M.REVIEW).every(n=>n.payload.canonical===null));
+ check("complete graph round trip",same(b.graph,k.importGraph(k.exportGraph(b.graph))));
+ const no=setup(authority([]));check("registration not authority",no.capabilities().length===2&&no.stage(g2,"first72.stage-extension",ti,tr).status==="held");
+ check("inspect no G2 needed",no.inspect(b.graph).status==="structural-only");
+ rejects("validation without grant denied",()=>no.validate(b.graph),"Authority denied");
+ rejects("import without grant denied",()=>no.importGraph(JSON.stringify(b.graph)),"Authority denied");
+ const replayDenied=setup(authority(grants.filter(g=>g.action!=="replay")));rejects("replay specifically requires grant",()=>replayDenied.validate(t.graph),"replay");
+ const convertDenied=setup(authority(grants.filter(g=>g.action!=="convert")));check("convert specifically requires grant",convertDenied.stage(g2,"first72.stage-extension",ti,tr).reason.includes("convert"));
+ check("out-of-scope output denied",k.stage(g2,"first72.stage-extension",ti,{...tr,id:"ungranted"}).reason.includes("convert"));
+ const one=grant("convert","first72.stage-extension",1,[...ti,tr]),a=authority([one]),request={gate:"G2",action:"convert",capability:one.capability,version:1,refs:one.refs,effect:"review-only"};
+ check("exact ordered grant allowed",a.authorize(request));
+ check("ordered inputs cannot be swapped",!a.authorize({...request,refs:[one.refs[1],one.refs[0],one.refs[2]]}));
+ check("adapter version scope denied",!a.authorize({...request,version:2}));
+ check("G3 not inherited",!a.authorize({...request,gate:"G3"}));
+ check("G4 not inherited",!a.authorize({...request,gate:"G4"}));
+ check("effect scope denied",!a.authorize({...request,effect:"production"}));
+ check("capability scope denied",!a.authorize({...request,capability:"another"}));
+ a.revoke();check("revocation",!a.authorize(request));
+ check("expired grant denied",!createAuthority({principal,build,grants:[one],clock:()=>1000}).authorize(request));
+ rejects("wrong principal grant rejected",()=>createAuthority({principal:"other",build,grants:[one]}),"Invalid scoped");
+ rejects("wrong build grant rejected",()=>createAuthority({principal,build:"other",grants:[one]}),"Invalid scoped");
+ rejects("G3 grant cannot be installed",()=>authority([{...one,gate:"G3"}]),"Invalid scoped");
+ rejects("registry sealed against late additions",()=>k.registerGraphGuard("late",()=>true),"Registry sealed");
+ check("no installation/deployment API",!k.installCanonical&&!k.deploy&&!k.commit);
+ const corrupt=clone(t.graph);corrupt.nodes.find(n=>n.ref.domain===M.REVIEW).provenance.version=2;rejects("ACK gap adapter version mismatch",()=>k.inspect(corrupt),"version");
+ const fake=clone(g2);fake.edges.find(e=>e.kind==="representation-of"&&key(e.from)===key(ti[1])).to=er("ent_phoenix","before");rejects("ACK gap wrong existing representation target",()=>k.validate(fake),"Graph guard");
+ rejects("ACK gap constructor key",()=>I.stable(JSON.parse('{"constructor":{}}')),"Unsafe key");
+ check("native prototype key retained",JSON.parse(I.stable(pre)).prototype.version===pre.prototype.version);
+ const altered=clone(t.graph);altered.nodes.find(n=>n.ref.domain===M.REVIEW).payload.extension.game_stats.power=9;rejects("replay catches modified output",()=>k.validate(altered),"replay mismatch");
+ const matrix=O.getMatrix(),reg=O.seedRegistry();
+ check("corrected 8x12 matrix",matrix.cells.length===8&&matrix.cells.every(row=>row.length===12&&row.every(x=>["A","C","G"].includes(x))));
+ check("corrected card identities",matrix.roster[7][0]==="The Poisoned Cup"&&matrix.roster[10][0]==="The Ship of Theseus"&&matrix.roster[11][0]==="The Dangerous Road");
+ check("twelve declarations no execution claim",reg.list().length===12&&reg.list().every(x=>x.execution==="not implemented"));
+ rejects("operator authority cannot elevate",()=>O.contract({...reg.list()[0],authority:"G4"}),"Invalid operator");
+ const m=reviewBinding(b.graph,{source:ti[0],target:thRef,relation:"capability-bridge",evidence:"TEST-ONLY cross-domain review example, not identity",reviewer:"test"});
+ check("manifest only held proposal",m.status==="held-for-approval"&&m.equivalence===false&&!m.installed);
+ check("missing binding target held",reviewBinding(b.graph,{source:ti[0],target:{...thRef,id:"absent"},relation:"identity-candidate",evidence:"test",reviewer:"test"}).status==="held");
+ // Prove the converter callback itself is not reached on denied invocation.
+ let calls=0;const src=ref("test","input","x"),dst=ref("test","output","y"),toyGrant=[grant("type-check",typeKey(src),1,[src])];
+ const toy=createKernel(authority(toyGrant));toy.registerType({domain:"test",kind:"input",version:1,role:"source"},()=>true);toy.registerType({domain:"test",kind:"output",version:1,role:"derived"},()=>true);toy.registerAdapter({id:"toy",version:1,purpose:"counter",inputs:[src],output:dst},()=>{calls++;return {}},()=>true);toy.seal();
+ const tg=toy.ingest(toy.empty(),[{ref:src,payload:{},provenance:{kind:"source",artifact:"test",revision:"test",scope:"test"}}]);
+ check("denied callback not executed",toy.stage(tg,"toy",[src],dst).status==="held"&&calls===0);
+ return {baseline:baseline.passed,additional:assertions.length,total:baseline.passed+assertions.length,assertions,graph:{nodes:b.graph.nodes.length,edges:b.graph.edges.length,revision_edges:revisions.length,stormsmith_parents:parents.map(e=>e.to.id),canonical_issued:0},operator_contracts:reg.list().length,scope:"isolated JS; trusted pinned artifacts; synthetic G2 grants only; no live execution or adoption"};
+}
+module.exports={run};
+if(require.main===module){const fs=require("node:fs");console.log(JSON.stringify(run(fs.readFileSync(process.argv[2],"utf8"),fs.readFileSync(process.argv[3],"utf8")),null,2))}
