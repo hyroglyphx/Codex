@@ -27,6 +27,8 @@ with tempfile.TemporaryDirectory() as td, sync_playwright() as pw:
     def serve(route):
         if route.request.url == origin:
             route.fulfill(status=200, content_type="text/html; charset=utf-8", body=html)
+        elif route.request.url == origin + "favicon.ico":
+            route.fulfill(status=204, body="")
         else:
             route.abort()
     context.route("**/*", serve)
