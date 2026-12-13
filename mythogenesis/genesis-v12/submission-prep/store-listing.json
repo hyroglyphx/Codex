@@ -1,0 +1,56 @@
+{
+  "status": "draft — not published; owner decisions pending",
+  "title": null,
+  "subtitle": null,
+  "short_description": null,
+  "description": null,
+  "category": null,
+  "release_type": null,
+  "pricing": {
+    "base_price_usd": null,
+    "in_game_purchases": null,
+    "subscriptions": null,
+    "paid_random_rewards": null,
+    "future_monetization": null
+  },
+  "advertising": {
+    "in_game_ads": null,
+    "ad_sdk": null,
+    "rewarded_ads": null,
+    "ad_tracking": null,
+    "host_site_widgets": null
+  },
+  "candidate": {
+    "commit": null,
+    "path": null,
+    "status": "Unadopted; pin only the owner-adopted and independently verified release candidate."
+  },
+  "icons": [
+    {
+      "file": "genesis-icon-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "file": "genesis-icon-512.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "file": "genesis-icon-original.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": null,
+      "sha256": null
+    }
+  ],
+  "icon_transfer": "Pending Genesis-specific approved source artwork and binary upload; verify exact repository bytes before wiring.",
+  "platform": null
+}
