@@ -1,0 +1,12 @@
+/* Pure task-first presentation helpers; no engine action authority. */
+(function(root){"use strict";
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const labs=["synthesis","composition","return"],names={res:"Resources",reg:"Registers",op:"Operations",doc:"Doctrines",phase:"Orientations"};
+function chosen(rows,value){return rows.some(x=>x[0]===value)?value:rows[0]?.[0]||""}
+function choices(el,rows){const value=chosen(rows,el.value),key=JSON.stringify(rows);if(el.dataset.gtChoices!==key){el.innerHTML=rows.map(([id,label])=>'<option value="'+esc(id)+'">'+esc(label)+'</option>').join("");el.dataset.gtChoices=key}if(el.value!==value)el.value=value;el.disabled=!rows.length;return value}
+function phase(model,intent,enabled){if(!enabled)return {ready:false,text:"Councils paused. Enable and apply a council only if you want live observations."};if(!model?.latest)return {ready:false,text:intent?"Orientation selected. Waiting for the next live five-second sample.":"Select an orientation now; live observations arrive on five-second boundaries."};if(!intent)return {ready:false,text:"Sample available. Choose a perspective to read it."};return {ready:true,text:"Sample "+model.latest.time+"s ready. Read the selected perspective."}}
+function preview(G,P,r,event){const p=G.preview(r,event),o=G.OPS.find(x=>x.id===event.op);return {status:p.status,text:p.status==="admissible"?"Admissible: "+p.name+" · "+p.route+"\n"+JSON.stringify(p.witness.values,null,2)+"\n"+JSON.stringify(p.witness.checks,null,2):"Held: "+p.reason+"\n"+(o?P.guide(G,r,o,"synthesis").join("\n"):"Unknown operator")}}
+function policyStatus(p,d){const changed=["enabled","doctrine","goal","reserveInsight","reserveRigor","limit","fillVacancies"].some(k=>p[k]!==d[k]);return {changed,text:"Applied: "+(p.enabled?"Enabled":"Paused")+" · "+p.doctrine+(p.goal?" · "+p.goal:"")+(changed?" · Unapplied edits — Apply to commit.":" · Draft matches applied policy.")}}
+function labRoom(id){return labs.includes(id)?id:"synthesis"}
+root.GenesisWorkspaces=Object.freeze({labs,names,choices,chosen,phase,preview,policyStatus,labRoom});
+})(typeof module!=="undefined"&&module.exports?module.exports:globalThis);
