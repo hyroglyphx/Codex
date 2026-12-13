@@ -21,9 +21,9 @@
     "host_site_widgets": null
   },
   "candidate": {
-    "commit": null,
-    "path": null,
-    "status": "Unadopted; pin only the owner-adopted and independently verified release candidate."
+    "commit": "3f919c4ce3a3a4727a04a67bc0563ff6531de1ec",
+    "path": "mythogenesis/genesis-v12/fix2/Genesis_Purpose_Workspaces_v12_Fix2.html",
+    "status": "Owner-adopted frozen submission candidate (G3), Issue #13 comment 7668069657; G2 PASS WITH LIMITS, hosted playtest 14 PASS / 2 MIXED / 0 FAIL. Packaging and final submission authorization pending."
   },
   "icons": [
     {
