@@ -1,0 +1,8 @@
+"use strict";
+function run(M,inspect){const checks=[],ok=(n,b)=>{if(!b)throw Error(n);checks.push(n)},copy=()=>JSON.parse(JSON.stringify(M));let x=inspect(M);
+ok("empty draft valid schema",x.errors.length===0);ok("draft pending terms",x.pending.includes("pricing.base_price_usd")&&x.pending.includes("advertising.in_game_ads"));ok("draft pending assets and pin",x.pending.includes("candidate.commit")&&x.pending.includes("icon 1024 sha256"));ok("cannot authorize release",!x.releaseAuthorized&&!x.assetBytesVerified&&!x.metadataComplete);
+let y=copy();y.pricing.base_price_usd=-1;ok("negative price rejected",inspect(y).errors.includes("pricing.base_price_usd"));y=copy();y.pricing.base_price_usd=0;ok("explicit zero distinct from unanswered",!inspect(y).pending.includes("pricing.base_price_usd"));
+y=copy();y.advertising.in_game_ads=false;y.advertising.rewarded_ads=true;ok("contradictory ad terms rejected",inspect(y).errors.length>0);y=copy();y.icons[0].sha256="invented";ok("invalid digest rejected",inspect(y).errors.includes("icon 1024 sha256"));y=copy();y.icons[1].width=511;ok("wrong dimensions rejected",inspect(y).errors.includes("icon geometry 512"));y=copy();y.candidate.commit="db38c018";ok("short pin rejected",inspect(y).errors.includes("candidate.commit"));
+ok("draft contains no First72 copy terms artwork or candidate",M.title===null&&M.description===null&&M.pricing.base_price_usd===null&&Object.values(M.advertising).every(v=>v===null)&&M.candidate.commit===null&&M.icons.every(v=>v.sha256===null&&v.bytes===null));
+return {passed:checks.length,checks,pending:x.pending}}
+module.exports={run};
