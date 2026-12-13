@@ -1,11 +1,11 @@
 {
   "status": "draft — not published; owner decisions pending",
-  "title": null,
-  "subtitle": null,
-  "short_description": null,
-  "description": null,
-  "category": null,
-  "release_type": null,
+  "title": "Mythogenesis: Genesis",
+  "subtitle": "From counting to writing.",
+  "short_description": "Guide a civilization from first counting to written knowledge. Research, synthesize, and transmit ideas across three ancient river valleys — a slow civilization simulation where knowledge is the game.",
+  "description": "One civilization. Three river valleys. Every idea you discover belongs to all of them. Mythogenesis: Genesis is a slow civilization simulation about knowledge itself. Begin in Mesopotamia, the Nile Valley, and the Indus Valley with nothing but counting. Twelve minds — Storykeeper, Drummer, Surveyor, Astronomer, Scribe, Merchant, Architect, Metallurgist, Navigator, Healer, and the epoch minds Imhotep and Enheduanna — each carry one of seven registers. Research forty-two discovery pathways, combine what you find in the lab, and transmit what you learn from one region to another until your people reach writing. A nine-step guided tour walks you through your first research, your first synthesis, and your first transmission. A play journal remembers what you did. Ten counselor cards take three featured seats per region, and two seated counselors can be combined in the lab for a new synthesis. Councils of six doctrines can run the work for you, or you can direct every step yourself. No ads. No purchases. No timers pressuring you. The game runs offline and saves locally.",
+  "category": "Games (Apple first; Strategy/Simulation descriptive fit)",
+  "release_type": "Full release of the adopted v12 Fix 2 build.",
   "pricing": {
     "base_price_usd": null,
     "in_game_purchases": null,
