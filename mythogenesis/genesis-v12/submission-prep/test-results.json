@@ -1,0 +1,49 @@
+{
+  "schemaShapeMatchesFirst72": true,
+  "metadataChecks": {
+    "passed": 11,
+    "checks": [
+      "empty draft valid schema",
+      "draft pending terms",
+      "draft pending assets and pin",
+      "cannot authorize release",
+      "negative price rejected",
+      "explicit zero distinct from unanswered",
+      "contradictory ad terms rejected",
+      "invalid digest rejected",
+      "wrong dimensions rejected",
+      "short pin rejected",
+      "draft contains no First72 copy terms artwork or candidate"
+    ],
+    "pending": [
+      "title",
+      "subtitle",
+      "short_description",
+      "description",
+      "category",
+      "release_type",
+      "platform",
+      "pricing.base_price_usd",
+      "pricing.in_game_purchases",
+      "pricing.subscriptions",
+      "pricing.paid_random_rewards",
+      "pricing.future_monetization",
+      "advertising.in_game_ads",
+      "advertising.ad_sdk",
+      "advertising.rewarded_ads",
+      "advertising.ad_tracking",
+      "advertising.host_site_widgets",
+      "candidate.commit",
+      "candidate.path",
+      "icon 1024 bytes",
+      "icon 1024 sha256",
+      "icon 512 bytes",
+      "icon 512 sha256",
+      "icon 1254 bytes",
+      "icon 1254 sha256"
+    ]
+  },
+  "iconPipeline": "provided, not executed; no approved source artwork",
+  "binaryVerification": "pending",
+  "releaseAuthorized": false
+}
