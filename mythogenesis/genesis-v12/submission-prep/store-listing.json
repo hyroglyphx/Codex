@@ -1,5 +1,5 @@
 {
-  "status": "draft — not published; owner decisions pending",
+  "status": "draft — not published; commercial terms decided by owner Dec 13, 2026 (Issue #13 comment 7685269318); icon artwork and final submission authorization pending",
   "title": "Mythogenesis: Genesis",
   "subtitle": "From counting to writing.",
   "short_description": "Guide a civilization from first counting to written knowledge. Research, synthesize, and transmit ideas across three ancient river valleys — a slow civilization simulation where knowledge is the game.",
@@ -7,18 +7,18 @@
   "category": "Games (Apple first; Strategy/Simulation descriptive fit)",
   "release_type": "Full release of the adopted v12 Fix 2 build.",
   "pricing": {
-    "base_price_usd": null,
-    "in_game_purchases": null,
-    "subscriptions": null,
-    "paid_random_rewards": null,
-    "future_monetization": null
+    "base_price_usd": 0,
+    "in_game_purchases": false,
+    "subscriptions": false,
+    "paid_random_rewards": false,
+    "future_monetization": "none"
   },
   "advertising": {
-    "in_game_ads": null,
-    "ad_sdk": null,
-    "rewarded_ads": null,
-    "ad_tracking": null,
-    "host_site_widgets": null
+    "in_game_ads": false,
+    "ad_sdk": false,
+    "rewarded_ads": false,
+    "ad_tracking": false,
+    "host_site_widgets": false
   },
   "candidate": {
     "commit": "3f919c4ce3a3a4727a04a67bc0563ff6531de1ec",
@@ -52,5 +52,5 @@
     }
   ],
   "icon_transfer": "Pending Genesis-specific approved source artwork and binary upload; verify exact repository bytes before wiring.",
-  "platform": null
+  "platform": "Apple first (App Store, WebView shell, fully offline); other platforms after Apple release"
 }
