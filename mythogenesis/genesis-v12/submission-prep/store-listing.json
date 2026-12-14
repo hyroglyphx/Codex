@@ -18,7 +18,7 @@
     "ad_sdk": false,
     "rewarded_ads": false,
     "ad_tracking": false,
-    "host_site_widgets": false
+    "host_site_widgets": "None in the Apple store build."
   },
   "candidate": {
     "commit": "3f919c4ce3a3a4727a04a67bc0563ff6531de1ec",
