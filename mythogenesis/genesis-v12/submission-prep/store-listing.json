@@ -1,5 +1,5 @@
 {
-  "status": "draft — not published; commercial terms decided by owner Dec 13, 2026 (Issue #13 comment 7685269318); icon artwork and final submission authorization pending",
+  "status": "draft — not published; commercial terms decided by owner Dec 13, 2026 (7685269318); icon artwork approved Dec 14, 2026; final submission authorization pending",
   "title": "Mythogenesis: Genesis",
   "subtitle": "From counting to writing.",
   "short_description": "Guide a civilization from first counting to written knowledge. Research, synthesize, and transmit ideas across three ancient river valleys — a slow civilization simulation where knowledge is the game.",
@@ -31,26 +31,26 @@
       "width": 1024,
       "height": 1024,
       "mode": "RGB",
-      "bytes": null,
-      "sha256": null
+      "bytes": 1852874,
+      "sha256": "9b7da3feba4945ee717f0aa3bd406e76cd06bb38c5d8fbf70e92c15a30f8fc13"
     },
     {
       "file": "genesis-icon-512.png",
       "width": 512,
       "height": 512,
       "mode": "RGB",
-      "bytes": null,
-      "sha256": null
+      "bytes": 546928,
+      "sha256": "d718fc05fdf5372f254123e2244af48c52a860201f2d30889bbac6a85ec5459b"
     },
     {
       "file": "genesis-icon-original.png",
       "width": 1254,
       "height": 1254,
       "mode": "RGB",
-      "bytes": null,
-      "sha256": null
+      "bytes": 2606034,
+      "sha256": "cf107023cb782983111ba68afcfbfa33536f19010606ec5c00865dac5d14277c"
     }
   ],
-  "icon_transfer": "Pending Genesis-specific approved source artwork and binary upload; verify exact repository bytes before wiring.",
+  "icon_transfer": "Approved artwork candidate 7 (owner pick Dec 14, 2026); derivatives cut from 1600x1600 RGB source; bytes/SHA-256 verified locally before wiring.",
   "platform": "Apple first (App Store, WebView shell, fully offline); other platforms after Apple release"
 }
