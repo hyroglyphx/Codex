@@ -117,3 +117,25 @@ In [Genesis 7:1](https://www.sefaria.org/Genesis.7.1), Noah and ביתך enter t
 - In [Daniel 7:9–14](https://www.sefaria.org/Daniel.7.9-14), the Ancient of Days sits. A figure who approaches him receives dominion. [Theodotion’s Greek](https://thekoinebible.com/text/rahlfs/daniel-theodotion/07.html) preserves the shift from thrones to kingship.
 
 For each new passage record who sits, who places or removes the seat, who grants authority, who receives it, and how long it lasts. Leave roles open when the text does.
+
+## Crown and kingship
+
+[Source records and grammar test](../data/calibration/crown-kingship-v0.1.yaml) · [Throne comparison](../data/calibration/seat-throne-v0.1.yaml)
+
+### One spelling, two readings on the Rosetta Stone
+
+| Passage | Greek | Grammatical clue | Egyptian check |
+|---|---|---|---|
+| [HDG 40](https://ugarit.ialigner.com/text.php?id=25724) | χρυσᾶς βασιλείας δέκα | Accusative plural. Ten golden objects go on the shrine. | Demotic *sḥn*, crowns |
+| Same section | βασιλεία Ψχέντ | A named crown occupies the middle. | Hieroglyphic *sḫm.tj*, Demotic *pꜣ sḫnt*, the Double Crown |
+| [HDG 41](https://ugarit.ialigner.com/text.php?id=25725) | τῆς βασιλείας | Genitive singular. The wearer assumes kingship at Memphis. | Hieroglyphic *jꜣw.t=f wr.t*, his supreme office |
+
+Mask the Egyptian column. In the first and last rows the written word βασιλείας is identical. Number, agreement and the governing action distinguish an object that can be counted from an office that can be assumed. Unmask Egyptian to check each prediction. The difference matters when tracing βασιλεία back from [Psalm 145](../data/calibration/psalm-145-kingdom-v0.1.yaml).
+
+### A Hebrew phrase and its later uses
+
+[Esther 2:17](https://www.sefaria.org/Esther.2.17) places *keter malkhut*, a royal crown, on Esther’s head. [Greek Esther](https://www.thekoinebible.com/text/rahlfs/esther-greek/02.html) uses *diadēma*. In [Esther 8:15](https://www.sefaria.org/Esther.8.15) the gold *ʿaṭarah* corresponds to [Greek *stephanos*](https://thekoinebible.com/text/rahlfs/esther-greek/08.html). The second scene contains *diadēma* too, for a separate linen item. Align the materials before assigning the nouns.
+
+[Pirkei Avot 4:13](https://www.sefaria.org/Pirkei_Avot.4.13) compares the crown of kingship with those of Torah and priesthood, ranking a good name above them. [Solomon ibn Gabirol](https://www.posenlibrary.com/entry/kingly-crown-praise-god) uses *Keter Malkhut* as a devotional title. In the [sefirotic sequence](https://www.sefaria.org/topics/Nefesh) the words name the first and last positions. These are distinct uses. Their chronology alone cannot establish a line of transmission.
+
+For a separate lexical parallel, [an ORACC entry](https://oracc.museum.upenn.edu/epsd2/sux/o0037222) pairs Sumerian *saŋ ⸢aga⸣* with Akkadian *a-gu-u₂*. The damaged sign and the surrounding expression belong in the record.

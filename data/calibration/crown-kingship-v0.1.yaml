@@ -1,0 +1,71 @@
+dataset: crown-kingship
+updated: 2026-12-19
+registry: registries/translation-transposition-bridges.yaml
+parents:
+  - data/calibration/seat-throne-v0.1.yaml
+  - data/calibration/egyptian-king-kingship-v0.1.yaml
+  - data/calibration/psalm-145-kingdom-v0.1.yaml
+scope: "Separate lexical equation, aligned passages and later uses. Greek accents normalized, Egyptian word spacing simplified, Hebrew unpointed."
+mesopotamia:
+  edge: E001
+  locator: "ORACC ePSD2, agû under saŋ + aga, Oriento 23/2, 1–19 o ii 7"
+  sumerian: "saŋ ⸢aga⸣"
+  akkadian: a-gu-u₂
+  lemma: agû
+  source: https://oracc.museum.upenn.edu/epsd2/sux/o0037222
+  control: https://oracc.museum.upenn.edu/cams/akno/cbd/akk/x000001990.html
+  limit: Damaged Sumerian crown sign in a phrase. No derivation of Hebrew keter from this pair.
+rosetta:
+  edge: E028
+  edition: Digital Rosetta Stone synoptic version II, HDG 40–41, Greek lines 43–45
+  lexicon: https://bible.by/strong/greek/932/dict/liddell-scott-jones/
+  rows:
+    - id: gold
+      source: https://ugarit.ialigner.com/text.php?id=25724
+      greek: "χρυσᾶς βασιλείας δέκα"
+      target: βασιλείας
+      parse: accusative_plural
+      sense: crowns
+      demotic: "sḥn (n) nb 10 n Pr-ꜥꜣ"
+      cue: ten items made of gold on the shrine
+    - id: double
+      source: https://ugarit.ialigner.com/text.php?id=25724
+      greek: "βασιλεία Ψχέντ"
+      target: βασιλεία
+      parse: nominative_singular
+      sense: double_crown
+      hieroglyphic: sḫm.tj
+      demotic: pꜣ sḫnt
+      cue: central position among the crowns
+    - id: office
+      source: https://ugarit.ialigner.com/text.php?id=25725
+      greek: "τῆς βασιλείας"
+      target: βασιλείας
+      parse: genitive_singular
+      sense: kingship
+      hieroglyphic: jꜣw.t=f wr.t
+      demotic: "tꜣ iꜣw.t (n) Ḥri"
+      cue: assumption of office at Memphis
+  test: "Mask Egyptian first. Predict sense from Greek agreement, number and action, then compare Egyptian. Worked example, not a blind result."
+esther:
+  edge: E010
+  edition: Hebrew and Rahlfs Greek Esther, passage comparison
+  rows:
+    - locus: "2:17"
+      source: https://www.sefaria.org/Esther.2.17
+      translation: https://www.thekoinebible.com/text/rahlfs/esther-greek/02.html
+      hebrew: כתר מלכות
+      greek: τὸ διάδημα τὸ γυναικεῖον
+      event: king places diadem on Esther
+    - locus: "8:15"
+      source: https://www.sefaria.org/Esther.8.15
+      translation: https://thekoinebible.com/text/rahlfs/esther-greek/08.html
+      hebrew: עטרת זהב
+      greek: στέφανον ἔχων χρυσοῦν
+      event: Mordecai appears in royal dress
+      control: "The same verse uses διάδημα for a separate purple linen item alongside Hebrew תכריך. Avoid a fixed one-to-one gloss."
+reception:
+  - {locus: "Pirkei Avot 4:13", function: royal dignity compared with Torah and priesthood, source: "https://www.sefaria.org/Pirkei_Avot.4.13"}
+  - {locus: "Ibn Gabirol, Keter Malkhut, mid-11th century", function: devotional title, source: "https://www.posenlibrary.com/entry/kingly-crown-praise-god"}
+  - {locus: "Sefirotic terminology", function: first and last in the sequence, source: "https://www.sefaria.org/topics/Nefesh"}
+limit: "Shared words and similar functions do not establish a historical transmission from Ptolemaic regalia or Esther to the sefirotic system."
