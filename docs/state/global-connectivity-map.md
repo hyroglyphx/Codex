@@ -228,3 +228,23 @@ MISSING
 but it must say which one.
 
 That gives us one continuous research manifold without erasing the very discontinuities—loss, suppression, translation, recomposition, creolization, migration, and script change—that make the history informative.
+
+## Aramaic crossings · 19 December 2026
+
+[Evidence, readings and document references](../../data/calibration/aramaic-crossings-v0.1.yaml) supplement the September inventory above.
+
+| Comparison | What can be checked | What remains open |
+|---|---|---|
+| Assur N27 and Guzana (E311–312) | Who recurs across scripts in separate transactions | Individual tablet readings and phonetic rules |
+| [Tell Fekheriye](ancient-script-lattice-material-change-2026-09-25.md) | Bilingual sections on one statue | Local direction of translation |
+| [Behistun](../../data/calibration/behistun-first-alignment.yaml) and E027 | Three monumental versions and a separate Aramaic transmission | Which details survive in each copy |
+| [Letoon](https://www.cabinet.ox.ac.uk/xanthos-trilingual-337-bc) (E031) | Appointment and cult funding | Administrative adaptations |
+| Kandahar (E313) | Greek and Aramaic on one edict | Alignment with separate Prakrit traditions |
+
+The [Susa statue](https://www.cabinet.ox.ac.uk/statue-darius-susa) provides a negative control. The Egyptian base carries a different text from the three versions on the robe. Shared ruler and object alone cannot establish a parallel passage.
+
+### Test identity and role separately
+
+Mask the role of Aššur-šallim-aḫḫē in N27(15). A reader who assigns “lender” from the three Aramaic dockets gets this case wrong. Check the debtor against note 67 in the linked study, then check the silver transactions against notes 68–69. Record a correct identity with an incorrect role as two separate results.
+
+For a future blind comparison, reserve a fresh household before fitting rules. Both archives shown here have already informed the examples. Check alternative participants against the same records and allow an unresolved result when witnesses or dates are missing.

@@ -1,0 +1,61 @@
+dataset: aramaic-crossings
+version: 0.1.0
+updated: 2026-12-19
+status: published_identifications_pending_tablet_collation
+registry: registries/translation-transposition-bridges.yaml
+sources:
+  FRPA:
+    work: Fales, Radner, Pappi and Attardo, The Assyrian and Aramaic Texts from Tell Shiukh Fawqani
+    url: https://epub.ub.uni-muenchen.de/25037/1/oa_25037.pdf#page=18
+    locator: "Printed p. 606, Assur [3] and Guzana (g), notes 63–75. These are comparative archives outside Tell Shiukh Fawqani."
+  ASOKA:
+    url: https://www.iranicaonline.org/articles/epigraphy-ii/
+    locator: "Arachosia (a), two edicts from Qandahār"
+policy:
+  direction: Source and target index the comparison only. Translation direction is unresolved.
+  names: Selected published readings with normalized aleph and ayin. No independent sign collation.
+  unknowns: Loss and additions remain unassigned until individual witnesses are aligned.
+  independence: Count archives separately. Repeated participants within a household are dependent observations.
+crossings:
+  - edge: E311
+    hubs: [H01, H02]
+    object: Assur N27 private house archive
+    source: FRPA
+    locator: "p. 606, notes 63–70"
+    tablets: 22
+    aramaic_tablets: 3
+    preserved: Participant identity across separate business records
+    changed: Name spelling, transaction and legal role
+    participants:
+      - {akkadian: Aššur-šallim-aḫḫē, aramaic: "(ʾ)srlšmḫ", role: contracting_party}
+      - {akkadian: Šepa-Aššur, aramaic: sbʿsr, role: witness}
+      - {akkadian: Bēl-iddina, aramaic: bldn, role: witness}
+      - {akkadian: Dada/i-bini, aramaic: ddbn, role: witness}
+    role_controls:
+      - {locator: "Fales 1986, 46:1–2, 47:1–2, 48:1–2", role: barley_lender, language: Aramaic}
+      - {locator: "N27(15)", role: barley_borrower, language: Akkadian}
+      - {locator: "N27(8)", role: silver_lender, language: Akkadian}
+      - {locator: "N27(11), N27(19)", role: silver_guarantor, language: Akkadian}
+    caution: "Note 66 flags a reversed debtor attribution for VA 7499. Never infer the role from the name."
+  - edge: E312
+    hubs: [H01, H02]
+    object: Guzana / Tell Halaf, El-manani household archive
+    source: FRPA
+    locator: "p. 606, section g. Note 71 identifies TH 101–106 and Friedrich 1–5."
+    tablets: 10
+    aramaic_tablets: 5
+    preserved: Recurring household and witnesses
+    changed: Cuneiform versus alphabetic representation and document format
+    participants:
+      - {akkadian: El-manani, aramaic: ʾlmnny, role: principal}
+      - {akkadian: Zirʾa-el, aramaic: zrʾl, role: witness}
+      - {akkadian: Riḫi-Dadi, aramaic: rḫdd, role: witness}
+    caution: Lost originals. One Aramaic text is reported illegible. Counts describe holdings, not readable pairs.
+  - edge: E313
+    hubs: [H02, H07, H09]
+    object: Kandahar Greek and Aramaic bilingual of Ashoka
+    source: ASOKA
+    preserved: Royal ethical instruction
+    changed: Language and script
+    caution: The Greek fragments of Prakrit edicts XII and XIII belong to a separate inscription. No three-way word alignment.
+    next: Collate both sides of the bilingual by clause before comparing moral vocabulary.
