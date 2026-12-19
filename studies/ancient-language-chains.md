@@ -179,3 +179,23 @@ In [Genesis 49](https://www.mechon-mamre.org/p/pt/pt0149.htm), follow Judah (v. 
 ### When should the words circulate?
 
 [Daniel 12:4](https://thekoinebible.com/text/rahlfs/daniel-theodotion/12.html) commands sealing until the end. [Revelation 5](https://www.newadvent.org/bible/rev005.htm) asks who is worthy to open the scroll. [Revelation 22:10](https://www.newadvent.org/bible/rev022.htm) forbids sealing the prophecy because the time is near. Distinguish the stated time, the authorized reader and the particular text at issue.
+
+
+## Who may put whose name where?
+
+[Name comparisons and source texts](../data/calibration/name-authority-v0.1.yaml)
+
+The sharpest distinction at [Tell Fekheriye](https://carlylcrouch.net/wp-content/uploads/2025/12/hutton_crouch_hebai_vol7_no2_201-252.pdf) is one of possession. Read A:18c–19c twice, following “my name” and then “his name.” The donor expects a later hand to renew the statue and put the donor’s name on it. When the later hand substitutes its own name, the donor calls on Hadad to oppose the offender. A new inscription can preserve an old claim.
+
+| Case | Whose name? | What settles the question? |
+|---|---|---|
+| Ugarit, KTU 3.2 | Yaqaru on the seal, ʿAmmiṯtamru in the grant | The grant identifies the acting king. The impression alone cannot tell us who rolled the seal. |
+| Esther 8:8 | The king’s name in a document others write | The king expressly delegates writing and sealing. Greek “my” and Hebrew “the king’s” identify the same speaker. |
+| Numbers 17:17–25 | Aaron on Levi’s staff | Before flowering, each name identifies a candidate. After flowering, the preserved staff records the choice. |
+| Rosetta decree, HDG36 | A title for the royal image | The decree prescribes what the image will be called. Greek carries the naming in a verb. |
+
+### When the name moves onto people
+
+In Numbers 6 the priests place the divine name on Israel. Align the words before looking up the verse number. The Hebrew clause follows the blessing at 6:27 and the linked Greek text places it before the blessing at 6:23. Neither specifies a forehead. Revelation 7 and 14 supply an internal comparison where the location and the number of people recur. Only the latter passage identifies the written names.
+
+A useful next question comes from [1 Kings 8:29](https://www.mechon-mamre.org/p/pt/pt09a08.htm). If the name is at the house, where is the prayer heard? Track the location of the name, the direction of prayer and the place of hearing separately in verses 27–30.

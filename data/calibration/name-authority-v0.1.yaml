@@ -1,0 +1,76 @@
+dataset: name-authority
+updated: 2026-12-19
+registry: registries/translation-transposition-bridges.yaml
+parents:
+  - data/calibration/seal-authority-v0.1.yaml
+  - data/calibration/rod-staff-v0.1.yaml
+  - data/calibration/tell-fekheriye-first-alignment.yaml
+scope: "Distinguish word, bearer, writer, surface and effect. Comparisons across episodes imply neither direct descent nor mutual intelligibility."
+lexical_controls:
+  - language: Sumerian
+    form: mu
+    gloss: name
+    source: https://oracc.museum.upenn.edu/armep/cbd/sux/x000052760.html
+  - language: Akkadian
+    form: šumu
+    test: "MU-ka and šu-um-ka represent šumka, your name. A logogram alone cannot establish pronunciation."
+    source: https://oracc.museum.upenn.edu/cams/akno/cbd/akk-x-stdbab/x000004510.html
+alignments:
+  - id: NA01
+    edge: E325
+    parent: TF06
+    witness: "Tell Fekheriye, KAI 309, Hutton and Crouch Appendix A, A:18c–19c"
+    source: https://carlylcrouch.net/wp-content/uploads/2025/12/hutton_crouch_hebai_vol7_no2_201-252.pdf
+    direction: unresolved
+    akkadian: "Front 16–18, šumī / šumšu"
+    old_aramaic: "Back 11–12, שמי / שמה (šmy / šmh)"
+    alignment: "A:18c set my name on the renewed object. A:19a–b change or remove my name and put his own. A:19c invokes Hadad against that person."
+    limit: "Compare possessors and consequences. Altering and removing need separate verbal glosses."
+  - id: NA02
+    edge: E028
+    witness: "Digital Rosetta Stone HDG36, row 71, title of the royal image"
+    source: https://ugarit.ialigner.com/text.php?id=25720
+    hieroglyphic: "kꜣ.tw rn=f"
+    demotic: "mtw=w ḏd n=f"
+    greek: "ἣ προσονομασθήσεται"
+    alignment: "The decree assigns the statue a title identifying Ptolemy as Egypt’s defender. Align the naming clause. Egyptian rn has no separate Greek noun here."
+  - id: NA03
+    edge: E010
+    witness: Numbers 17:17–18, 23–25
+    hebrew: https://www.mechon-mamre.org/p/pt/pt0417.htm
+    greek: https://thekoinebible.com/text/rahlfs/numbers/17.html
+    alignment: "שם אהרן / τὸ ὄνομα Ααρων, מטה לוי / ῥάβδου Λευι. Moses writes Aaron’s name on Levi’s staff. The flowering identifies the choice. The staff is then kept as a sign."
+    difference: "In 17:18 Hebrew counts by head of an ancestral house. Greek explicitly uses φυλή for the group."
+  - id: NA04
+    edge: E010
+    witness: Esther 8:8
+    hebrew: https://www.mechon-mamre.org/p/pt/pt3308.htm
+    greek: https://thekoinebible.com/text/rahlfs/esther-greek/08.html
+    alignment: "Hebrew בשם המלך, in the king’s name. Greek ἐκ τοῦ ὀνόματός μου, in my name. The speaker authorizes others to write and seal."
+  - id: NA05
+    edge: E010
+    witness: "Numbers 6:27 Hebrew / 6:23 Greek in the linked Rahlfs text"
+    hebrew: https://www.mechon-mamre.org/p/pt/pt0406.htm
+    greek: https://thekoinebible.com/text/rahlfs/numbers/06.html
+    alignment: "ושמו את שמי / ἐπιθήσουσιν τὸ ὄνομά μου. Priests place the divine name on Israel and God blesses."
+    difference: "Follows the blessing in Hebrew and precedes it in Greek. No written surface specified."
+comparisons:
+  - id: NA06
+    witness: "Ugaritic KTU 1.2 IV 11–13"
+    source: https://e-learning.tsu.ge/pluginfile.php/5816/mod_resource/content/0/Sivan_AGrammarOfTheUgariticLanguage.pdf#page=285
+    action: "šm, name. Kothar names the club Yagrush and commands it to drive Yam from his throne. Spoken naming, no inscription specified."
+  - id: NA07
+    witness: "Ugarit KTU 3.2, P520902"
+    source: https://oracc.museum.upenn.edu/aemw/ugarit/P520902
+    context: https://www.ub.edu/ipoa/wp-content/uploads/2021/08/20132AuOrMarquez.pdf#page=4
+    action: "ʿAmmiṯtamru grants the house. The seal names Yaqaru. The hand applying it remains unidentified."
+  - id: NA08
+    witness: "Arabic, Quran 96:1"
+    source: https://corpus.quran.com/wordbyword.jsp?chapter=96
+    action: "bi-ismi, in the name of. The command links recitation or reading to the Lord. No legal delegation inferred."
+  - id: NA09
+    witness: "Revelation 7:3–4 and 14:1"
+    sources:
+      - https://www.newadvent.org/bible/rev007.htm
+      - https://www.newadvent.org/bible/rev014.htm
+    action: "Compare the 144,000 and the forehead in both scenes. Chapter 7 describes sealing. Chapter 14 specifies written names of the Lamb and his Father. Chapter 7 alone gives no lettering."
