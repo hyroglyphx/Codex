@@ -157,3 +157,25 @@ In [Numbers 17](https://www.mechon-mamre.org/p/pt/pt0417.htm) each staff links a
 In [Genesis 49](https://www.mechon-mamre.org/p/pt/pt0149.htm), follow Judah (v. 10), Dan (v. 16) and the twelve (v. 28). The [Greek](https://thekoinebible.com/text/rahlfs/genesis/49.html) moves from ruler to tribe to sons of Jacob. Try both readings of *šēveṭ* in [Ezekiel 19:11](https://www.mechon-mamre.org/p/pt/pt1219.htm) before opening the [Greek](https://thekoinebible.com/text/rahlfs/ezekiel/19.html). Its “tribe of leaders” preserves a different interpretation from the Hebrew edition’s “sceptres for them that bore rule.” The surviving texts alone do not settle why.
 
 [Assyrian investiture](https://oracc.museum.upenn.edu/riao/Q004610) puts regalia into a ruler’s hands. [Esther 5:2](https://www.mechon-mamre.org/p/pt/pt3305.htm) describes contact with the king’s scepter while he retains it. [Greek Esther](https://thekoinebible.com/text/rahlfs/esther-greek/05.html) changes who initiates contact. Track the holder, recipient, action and consequence separately.
+
+## Whose seal, whose act?
+
+[Evidence for seals and authority](../data/calibration/seal-authority-v0.1.yaml) extends the [staff and pledge comparison](../data/calibration/rod-staff-v0.1.yaml). Record the tool, the impression, the authority named, the hand that used it and the permission given. A record may establish only some of these.
+
+### Read the house grant twice
+
+[KTU 3.2](https://oracc.museum.upenn.edu/aemw/ugarit/P520902) names ʿAmmiṯtamru in the grant and Yaqaru in the cylinder seal legend. [Ignacio Márquez Rowe](https://www.ub.edu/ipoa/wp-content/uploads/2021/08/20132AuOrMarquez.pdf#page=4) documents the dynastic seal or its replica across seven reigns. Reading the legend alone would assign the property grant to the wrong king. The person who rolled the cylinder remains unknown.
+
+### Compare actions
+
+| Witness | Question answered |
+|---|---|
+| [Tamar’s pledge](https://www.mechon-mamre.org/p/pt/pt0138.htm) | Whose belongings does Judah recognize? |
+| [Jezebel’s letters](https://www.mechon-mamre.org/p/pt/pt09a21.htm) and [Esther’s decree](https://www.mechon-mamre.org/p/pt/pt3308.htm) | Both involve another person using the royal seal. Where does the king explicitly authorize that use? |
+| [Kanesh loan case](https://www.metmuseum.org/art/collection/search/328900) and [Jeremiah’s deed](https://www.mechon-mamre.org/p/pt/pt1132.htm) | What can someone consult without opening the protected record? The case repeats the text externally. Jeremiah distinguishes sealed and open records. |
+| [Egyptian sealing](https://www.metmuseum.org/art/collection/search/546814) | How much can an impression reveal about a missing tool? The museum identifies a probable scarab. |
+| [Jeremiah 22:24](https://www.mechon-mamre.org/p/pt/pt1122.htm) and [Haggai 2:23](https://www.mechon-mamre.org/p/pt/pt2202.htm) | What happens when a ruler is himself the signet? Removal and selection reverse the force of the same image. |
+
+### When should the words circulate?
+
+[Daniel 12:4](https://thekoinebible.com/text/rahlfs/daniel-theodotion/12.html) commands sealing until the end. [Revelation 5](https://www.newadvent.org/bible/rev005.htm) asks who is worthy to open the scroll. [Revelation 22:10](https://www.newadvent.org/bible/rev022.htm) forbids sealing the prophecy because the time is near. Distinguish the stated time, the authorized reader and the particular text at issue.

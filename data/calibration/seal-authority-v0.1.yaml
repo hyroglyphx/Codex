@@ -1,0 +1,53 @@
+dataset: seal-authority
+updated: 2026-12-19
+registry: registries/translation-transposition-bridges.yaml
+parents:
+  - data/calibration/house-palace-v0.1.yaml
+  - data/calibration/rod-staff-v0.1.yaml
+  - data/calibration/seat-throne-v0.1.yaml
+scope: "Published records and narrative comparisons. Separate tool, impression, named authority, physical user and permission. Null means unestablished."
+lexical:
+  source: https://oracc.museum.upenn.edu/dcclt/cbd/sux/K.html
+  locator: "kišib [SEAL], lexical association with Akkadian kunukku"
+  limit: No direction of borrowing inferred.
+objects:
+  - id: Kanesh
+    source: https://www.metmuseum.org/art/collection/search/328900
+    accession: 66.245.18b
+    object: Old Assyrian clay case with three cylinder seal designs for a copper loan discharge
+    observation: The exterior repeats the transaction so it can be checked while the inner record stays enclosed.
+    limit: Seal count alone cannot establish the number or roles of signatories.
+  - id: Egypt
+    source: https://www.metmuseum.org/art/collection/search/546814
+    accession: 22.1.120
+    object: Late Middle Kingdom sealing
+    observation: The impression probably came from a scarab. A scroll motif surrounds ankh and nefer signs.
+    limit: Neither the specific sealed contents nor a named author follow from this design.
+  - id: Ugarit
+    source: https://oracc.museum.upenn.edu/aemw/ugarit/P520902
+    locator: "KTU 3.2, RS 15.0111, obverse 1–5 and reverse 9 with seal legend"
+    object: royal house grant
+    grantor: ʿAmmiṯtamru
+    seal_name: Yaqaru
+    physical_user: null
+    context: https://www.ub.edu/ipoa/wp-content/uploads/2021/08/20132AuOrMarquez.pdf#page=4
+    observation: Márquez Rowe documents use of the dynastic seal or its replica across seven successive reigns.
+    limit: Portions of the docket and legend are restored. Which implement and hand made this impression are left open.
+alignments:
+  - {"locus":"Genesis 38:18","edge":"E010","source":"https://www.mechon-mamre.org/p/pt/pt0138.htm","translation":"https://thekoinebible.com/text/rahlfs/genesis/38.html","hebrew":"חתמך","greek":"δακτύλιόν σου","note":"Judah hands over an identifying pledge with the cord and staff. Greek specifies a ring."}
+  - {"locus":"1 Kings 21:8 / Greek 20:8","edge":"E010","source":"https://www.mechon-mamre.org/p/pt/pt09a21.htm","translation":"https://thekoinebible.com/text/rahlfs/1-kings/20.html","hebrew":"ותחתם בחתמו","greek":"ἐσφραγίσατο τῇ σφραγῖδι αὐτοῦ","note":"Jezebel writes in Ahab’s name and seals with his seal. No explicit instruction to seal is recorded here."}
+  - {"locus":"Esther 8:8","edge":"E010","source":"https://www.mechon-mamre.org/p/pt/pt3308.htm","translation":"https://thekoinebible.com/text/rahlfs/esther-greek/08.html","hebrew":"וחתמו, בטבעת המלך","greek":"σφραγίσατε τῷ δακτυλίῳ μου","note":"The king expressly permits writing and sealing in his name. Compare the transfer to Mordecai in 8:2."}
+  - {"locus":"Jeremiah 32:11 / Greek 39:11","edge":"E010","source":"https://www.mechon-mamre.org/p/pt/pt1132.htm","translation":"https://thekoinebible.com/text/rahlfs/jeremiah/39.html","hebrew":"החתום","greek":"τὸ ἐσφραγισμένον","note":"The counterpart is open in Hebrew and described as read in Greek. See witnesses and storage in Hebrew 32:10–14."}
+  - {"locus":"Jeremiah 22:24","edge":"E010","source":"https://www.mechon-mamre.org/p/pt/pt1122.htm","translation":"https://thekoinebible.com/text/rahlfs/jeremiah/22.html","hebrew":"חותם","greek":"ἀποσφράγισμα","note":"Even a signet on the right hand could be pulled off. The comparison concerns Coniah."}
+  - {"locus":"Haggai 2:23","edge":"E010","source":"https://www.mechon-mamre.org/p/pt/pt2202.htm","translation":"https://thekoinebible.com/text/rahlfs/haggai/02.html","hebrew":"כחותם","greek":"ὡς σφραγῖδα","note":"Zerubbabel is likened to a signet because he has been chosen."}
+  - {"locus":"Daniel 12:4","edge":"E324","source":"https://www.mechon-mamre.org/p/pt/pt3412.htm","translation":"https://thekoinebible.com/text/rahlfs/daniel-theodotion/12.html","hebrew":"וחתם הספר","greek":"σφράγισον τὸ βιβλίον","note":"Seal the book until the appointed end. Hebrew Daniel here, unlike the Aramaic of chapter 7."}
+greek_comparisons:
+  - locus: "Revelation 5:1–7"
+    source: https://www.newadvent.org/bible/rev005.htm
+    phrase: σφραγῖσιν ἑπτά
+    observation: The narrative asks who is worthy to open the scroll. The elder announces the lion of Judah and the root of David. The Lamb takes the scroll.
+  - locus: "Revelation 22:10"
+    source: https://www.newadvent.org/bible/rev022.htm
+    phrase: μὴ σφραγίσῃς
+    observation: The prohibition concerns the words of this prophecy because the time is near.
+    limit: A contrast with Daniel 12:4, not a translation of Daniel or an identification of the two books.
