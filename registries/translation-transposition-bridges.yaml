@@ -284,6 +284,7 @@ edges:
   - {id: E320, source: Sumerian, target: Akkadian, type: B6, class: C1, status: connected, nexus: House-Palace, note: "É.GAL to ēkallu"}
   - {id: E321, source: Akkadian, target: Ugaritic, type: B6, class: C1, status: connected, nexus: House-Palace, note: "ēkallu family and hkl. Direct donor unresolved."}
   - {id: E322, source: Akkadian, target: Hebrew, type: B6, class: C1, status: connected, nexus: House-Palace, note: "ēkallu family and hēkāl. Direct donor unresolved."}
+  - {id: E323, source: Biblical-Aramaic, target: Theodotion-Greek, type: B1, class: C0, status: connected, nexus: Daniel-7-9-14, note: "Thrones and grant of kingship. See data/calibration/seat-throne-v0.1.yaml"}
 
   - {node: Old-North-Arabian, target_bridge: "Aramaic/Nabataean + Arabian epigraphy", preferred_types: [B2,B6,B10], status: connected_needs_witness_pack}
   - {node: Ancient-South-Arabian, target_bridge: "Northwest-Semitic/Ethiosemitic/Red-Sea trade", preferred_types: [B6,B10], status: connected_needs_witness_pack}

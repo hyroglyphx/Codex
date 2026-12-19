@@ -97,3 +97,23 @@ In [KTU 1.4 VI 36–38](https://www.academia.edu/98294099/The_Ugaritic_Baal_Cycl
 In [Genesis 7:1](https://www.sefaria.org/Genesis.7.1), Noah and ביתך enter the ark. In Psalm 5:8 the speaker enters ביתך. The first occupies the role of a participant, the second a destination. This distinguishes household from sanctuary even before consulting the gloss.
 
 [2 Samuel 7](https://www.sefaria.org/II_Samuel.7) changes the builder and beneficiary. David lives in a cedar residence (v. 2). God promises a house to David through his offspring (vv. 11–12). The offspring builds a house for the divine name (v. 13). Track the giver, beneficiary and succession clause to recover the change from residence to dynasty to temple.
+
+## The seat and the office
+
+[Seven source records and a translation test](../data/calibration/seat-throne-v0.1.yaml) connect the house of David with kingship. Start with [2 Samuel 7:16](https://www.sefaria.org/II_Samuel.7.16). A single promise names the house, the kingdom and the throne. The [Greek edition](https://www.thekoinebible.com/text/rahlfs/2-samuel/07.html) keeps all three in order but shifts the possessor from “your” to “his.” Hebrew *mamlakhah* here and *malkhut* in Psalm 145 both correspond to Greek *basileia*. A reverse lookup therefore needs the passage.
+
+### Hold the noun constant
+
+| Setting | Hebrew | Greek | What the surrounding words establish |
+|---|---|---|---|
+| [Elisha’s room](https://www.sefaria.org/II_Kings.4.10) | כסא | [δίφρον](https://www.thekoinebible.com/text/rahlfs/2-kings/04.html) | The seat belongs with a bed, table and lamp. |
+| [Solomon’s court](https://www.sefaria.org/I_Kings.2.19) | כסאו and כסא | [θρόνου and θρόνος](https://www.thekoinebible.com/text/rahlfs/1-kings/02.html) | A second throne is placed for the king’s mother. Her position at his right matters even though the nouns match. |
+| [David’s dynasty](https://www.sefaria.org/II_Samuel.7.16) | כסאך | θρόνος | The promise extends beyond the lifetime of the occupant. |
+
+### Compare the actions
+
+- [Emar](https://oracc.museum.upenn.edu/dcclt/signlists/cbd/sux/N.html) pairs Sumerian *gu-za* with an Akkadian form of *kussû* in an assembly context. [An Assyrian royal inscription](https://oracc.museum.upenn.edu/riao/Q004621) places GIŠ.GU.ZA at the start of a reign. The [borrowing direction remains disputed](https://sahd-online.com/words/kisse2/).
+- In [KTU 1.2 IV 11–13](https://www.sbl-site.org/wp-content/uploads/2024/11/StarbuckOracles.pdf#page=166), Yam is to be driven from his throne. The command makes loss of rule visible as removal from a seat.
+- In [Daniel 7:9–14](https://www.sefaria.org/Daniel.7.9-14), the Ancient of Days sits. A figure who approaches him receives dominion. [Theodotion’s Greek](https://thekoinebible.com/text/rahlfs/daniel-theodotion/07.html) preserves the shift from thrones to kingship.
+
+For each new passage record who sits, who places or removes the seat, who grants authority, who receives it, and how long it lasts. Leave roles open when the text does.

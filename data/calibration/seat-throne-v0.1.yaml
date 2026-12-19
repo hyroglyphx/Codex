@@ -1,0 +1,80 @@
+dataset: seat-throne
+updated: 2026-12-19
+registry: registries/translation-transposition-bridges.yaml
+parents:
+  - data/calibration/house-palace-v0.1.yaml
+  - data/calibration/ugarit-king-lord-v0.1.yaml
+  - data/calibration/psalm-145-kingdom-v0.1.yaml
+scope: "Compare seat, rank, succession and rule. Forms are selected excerpts with normalized Hebrew and Aramaic consonants."
+etymology:
+  source: https://sahd-online.com/words/kisse2/
+  locator: "Semantics of Ancient Hebrew Database, kissēʾ, etymology A.1–2 and B.1"
+  hypothesis: "Sumerian gu-za via Akkadian kussû to Hebrew kissēʾ"
+  status: disputed
+  alternatives: "Reverse borrowing in Mesopotamia or another source. No Ugaritic intermediary assumed."
+witnesses:
+  - id: emar
+    edge: E001
+    locator: "ORACC DCCLT, unkin assembly, Emar example under kussû + puhru"
+    source: https://oracc.museum.upenn.edu/dcclt/signlists/cbd/sux/N.html
+    sumerian: "ᵍⁱšgu-za niŋ₂ unkin-na"
+    akkadian: "ku-us-sa pu-⸢uḫ⸣-[ri]"
+    sense: assembly_seat
+    limit: The alignment supports a reading in a phrase. The last word is damaged.
+  - id: accession
+    locator: "RIAO Q004621 line 6"
+    source: https://oracc.museum.upenn.edu/riao/Q004621
+    akkadian_logography: GIŠ.GU.ZA LUGAL-ti
+    sense: royal_throne
+    limit: The sitting verb is editorially restored.
+  - id: yam
+    locator: "KTU 1.2 IV 11–13, spelling after Starbuck, Court Oracles in the Psalms, p. 146"
+    source: https://www.sbl-site.org/wp-content/uploads/2024/11/StarbuckOracles.pdf#page=166
+    ugaritic: "grš ym .l ksih"
+    sense: expulsion_from_throne
+    limit: Literary comparison. No textual descent to Samuel or Daniel inferred.
+  - id: guest
+    edge: E010
+    locator: "2 Kings 4:10"
+    source: https://www.sefaria.org/II_Kings.4.10
+    translation: https://www.thekoinebible.com/text/rahlfs/2-kings/04.html
+    hebrew: כסא
+    greek: δίφρον
+    cue: bed, table and lamp
+    sense: guest_furniture
+  - id: court
+    edge: E010
+    locator: "1 Kings 2:19"
+    source: https://www.sefaria.org/I_Kings.2.19
+    translation: https://www.thekoinebible.com/text/rahlfs/1-kings/02.html
+    hebrew: [כסאו, כסא]
+    greek: [θρόνου, θρόνος]
+    cue: Solomon sits and Bathsheba receives a place at his right
+    sense: royal_seating
+    limit: Same seat term does not establish equal powers.
+  - id: dynasty
+    edge: E010
+    locator: "2 Samuel 7:16"
+    source: https://www.sefaria.org/II_Samuel.7.16
+    translation: https://www.thekoinebible.com/text/rahlfs/2-samuel/07.html
+    slots: [house, kingdom, throne]
+    hebrew: [ביתך, וממלכתך, כסאך]
+    greek: [οἶκος, βασιλεία, θρόνος]
+    possessors: {hebrew: second_person, greek: third_person}
+    sense: dynastic_continuity
+    limit: "Greek entries are heads only. This edition has αὐτοῦ for all three. Hebrew uses mamlakhah here, distinct from malkhut in Psalm 145."
+  - id: court_vision
+    edge: E323
+    locator: "Daniel 7:9, 14"
+    source: https://www.sefaria.org/Daniel.7.9
+    continuation: https://www.sefaria.org/Daniel.7.14
+    translation: https://thekoinebible.com/text/rahlfs/daniel-theodotion/07.html
+    aramaic: [כרסון, כרסיה, מלכו]
+    greek: [θρόνοι, θρόνος, βασιλεία]
+    sense: heavenly_court_and_grant
+    limit: "Theodotion text. In v. 9 the Ancient of Days sits. In vv. 13–14 the approaching figure receives authority. No seating of that recipient is asserted here."
+test:
+  type: worked_contrast
+  hold_constant: כסא
+  compare: [guest, court]
+  question: Which surroundings predict the Greek choice of seat noun?
