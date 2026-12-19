@@ -280,6 +280,11 @@ edges:
   - {id: E318, source: Greek, target: Arabic, type: B2, class: C0, status: connected_same_object_parallel, nexus: Harran-568}
   - {id: E319, source: Septuagint-Greek, target: Coptic, type: B1, class: C0, status: connected, nexus: Psalm-144-13, note: "Greek Psalter tradition and Coptic text. See data/calibration/psalm-145-kingdom-v0.1.yaml"}
 
+  # Palace vocabulary. See data/calibration/house-palace-v0.1.yaml
+  - {id: E320, source: Sumerian, target: Akkadian, type: B6, class: C1, status: connected, nexus: House-Palace, note: "É.GAL to ēkallu"}
+  - {id: E321, source: Akkadian, target: Ugaritic, type: B6, class: C1, status: connected, nexus: House-Palace, note: "ēkallu family and hkl. Direct donor unresolved."}
+  - {id: E322, source: Akkadian, target: Hebrew, type: B6, class: C1, status: connected, nexus: House-Palace, note: "ēkallu family and hēkāl. Direct donor unresolved."}
+
   - {node: Old-North-Arabian, target_bridge: "Aramaic/Nabataean + Arabian epigraphy", preferred_types: [B2,B6,B10], status: connected_needs_witness_pack}
   - {node: Ancient-South-Arabian, target_bridge: "Northwest-Semitic/Ethiosemitic/Red-Sea trade", preferred_types: [B6,B10], status: connected_needs_witness_pack}
   - {node: Palaic, target_bridge: "Hittite/Luwian Anatolian comparison", preferred_types: [B10], status: connected_needs_morphology_pack}

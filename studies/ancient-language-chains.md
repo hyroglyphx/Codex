@@ -77,3 +77,23 @@ The Egyptian expression *pr-ꜥꜣ*, Great House, came to designate the ruler th
 Hyphens show analysis. The psalm switches possessor as well as noun. Remove the possessives before comparing ⲟⲩⲣⲟ and ⲙⲉⲧⲟⲩⲣⲟ. The Sahidic pair is ⲣⲣⲟ and ⲙⲛⲧⲣⲣⲟ.
 
 Two checks prevent overextension. In [HDG 36](https://ugarit.ialigner.com/text.php?id=25720) the hieroglyphic title *nsw-bjtj* stands alongside Demotic *Pr-ꜥꜣ* for the same king. In a [text about Horus](https://thesaurus-linguae-aegyptiae.de/sentence/token/ICIBdWALMhTZF0kBnyB5ky5NELM), *nsw.yt* denotes the kingship of Shu that Horus continues. The latter is evidence for an office that outlasts its holder. Its function invites comparison with *malkhut*, while its word history remains separate.
+
+## The house that enters and the house you enter
+
+[Five-language evidence table](../data/calibration/house-palace-v0.1.yaml) · [Ugarit title comparison](../data/calibration/ugarit-king-lord-v0.1.yaml)
+
+Two routes meet in Northwest Semitic poetry.
+
+| Route | Evidence | Limit |
+|---|---|---|
+| House | [RS 20.123+, obverse i 6′](https://oracc.museum.upenn.edu/dcclt/P332950) pairs damaged Sumerian É with Akkadian *bi-tum*. Akkadian *bītu*, Ugaritic *bt* and Hebrew *bayit* are related Semitic words. | The last two cells are lost. [KTU 3.2:5](https://oracc.museum.upenn.edu/aemw/ugarit/P520902) supplies *bt* separately in a property grant. |
+| Palace | [Sumerian É.GAL](https://oracc.museum.upenn.edu/saao/aebp/downloads/finkel_reade_za86_1996.pdf#page=16), literally Great House, passed into Akkadian as *ēkallu*. Ugaritic *hkl* and Hebrew *hēkāl* belong to the western loan tradition. | The order of the western attestations does not establish a direct Ugaritic-to-Hebrew transfer. |
+| Egyptian comparison | Egyptian *pr-ꜥꜣ* also means Great House. The title came to designate the ruler. [Demotic pr-pr-ꜥꜣ](https://thesaurus-linguae-aegyptiae.de/lemma/d2028) names the ruler’s palace. | This parallel in word formation supplies no proof of contact by itself. |
+
+In [KTU 1.4 VI 36–38](https://www.academia.edu/98294099/The_Ugaritic_Baal_Cycle), silver and gold accompany the paired descriptions of Baal’s house and palace. In [Psalm 5:8](https://www.sefaria.org/Psalms.5.8), the speaker enters the divine house and bows toward the holy sanctuary. The comparison concerns paired vocabulary. Neither passage serves as a translation of the other.
+
+### A test with the spelling held constant
+
+In [Genesis 7:1](https://www.sefaria.org/Genesis.7.1), Noah and ביתך enter the ark. In Psalm 5:8 the speaker enters ביתך. The first occupies the role of a participant, the second a destination. This distinguishes household from sanctuary even before consulting the gloss.
+
+[2 Samuel 7](https://www.sefaria.org/II_Samuel.7) changes the builder and beneficiary. David lives in a cedar residence (v. 2). God promises a house to David through his offspring (vv. 11–12). The offspring builds a house for the divine name (v. 13). Track the giver, beneficiary and succession clause to recover the change from residence to dynasty to temple.

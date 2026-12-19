@@ -1,0 +1,50 @@
+dataset: house-palace
+updated: 2026-12-19
+registry: registries/translation-transposition-bridges.yaml
+parents:
+  - data/calibration/ugarit-king-lord-v0.1.yaml
+  - data/calibration/egyptian-king-kingship-v0.1.yaml
+scope: Selected contexts in five languages. Each relation has its own evidentiary basis.
+relations:
+  readout:
+    edge: E001
+    locator: "Ugaritica V 137, RS 20.123+, P332950, obverse i 6′"
+    source: https://oracc.museum.upenn.edu/dcclt/P332950
+    columns: [Sumerian, Akkadian, Hurrian, Ugaritic]
+    preserved: ["⸢E₂⸣", bi-tum, null, null]
+    limit: Damage affects the first sign. Neither missing column supplies a reading.
+  cognates:
+    forms: {Akkadian: bītu, Ugaritic: bt, Hebrew: בית}
+    source: https://azahari.blog/wp-content/uploads/2025/01/lexical-study-of-quranic-arabic.pdf#page=119
+    limit: No arrow of borrowing inferred among the three.
+  loan:
+    edge: E320
+    source: https://oracc.museum.upenn.edu/saao/aebp/downloads/finkel_reade_za86_1996.pdf#page=16
+    forms: [É.GAL, ēkallu]
+    gloss: Great House, palace
+  western_forms:
+    edges: [E321, E322]
+    source: https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Cuneiform/Sumerian%20Grammar%20%28Edzard%29.pdf#page=38
+    locator: D. O. Edzard, Sumerian Grammar, discussion of é-gal
+    forms: {Ugaritic: hkl, Hebrew: היכל}
+    limit: Branches of the Mesopotamian loan tradition. Intermediate stages and direct donors remain open.
+  parallel:
+    forms: {Egyptian: pr-ꜥꜣ, Sumerian: É.GAL}
+    source: https://www.metmuseum.org/essays/kings-and-queens-of-egypt
+    limit: Shared compound meaning alone cannot establish borrowing.
+contexts:
+  - {language: Sumerian, locator: "e [HOUSE], e₂", sense: [house, temple], source: "https://oracc.museum.upenn.edu/blms/cbd/sux/summaries.html"}
+  - {language: Demotic, locator: "TLA d2028 and constituent entries", form: pr-pr-ꜥꜣ, sense: palace, source: "https://thesaurus-linguae-aegyptiae.de/lemma/d2028"}
+  - {language: Akkadian, locator: "Ugarit bītu, sense 2", sense: household, source: "https://oracc.museum.upenn.edu/aemw/ugarit/cbd/akk-x-mbperi/x000000730.html"}
+  - {language: Ugaritic, locator: "KTU 3.2 obverse 4–5", form: bt, cue: royal grant of named property, sense: house, source: "https://oracc.museum.upenn.edu/aemw/ugarit/P520902"}
+  - {language: Ugaritic, locator: "KTU 1.4 VI 36–38", cue: silver and gold paired in the building boast, sense: divine_residence, source: "https://www.academia.edu/98294099/The_Ugaritic_Baal_Cycle"}
+  - {language: Hebrew, locator: "Genesis 7:1", form: ביתך, cue: enters ark with Noah, sense: household, source: "https://www.sefaria.org/Genesis.7.1"}
+  - {language: Hebrew, locator: "Psalm 5:8 (Hebrew numbering)", form: ביתך, cue: speaker enters and bows toward holy sanctuary, sense: sanctuary, source: "https://www.sefaria.org/Psalms.5.8"}
+  - {language: Hebrew, locator: "2 Samuel 7:2", cue: David lives in cedar house, sense: residence, source: "https://www.sefaria.org/II_Samuel.7.2"}
+  - {language: Hebrew, locator: "2 Samuel 7:11–12", cue: God establishes house for David and raises offspring, sense: dynasty, source: "https://www.sefaria.org/II_Samuel.7.11"}
+  - {language: Hebrew, locator: "2 Samuel 7:13", cue: offspring builds for divine name, sense: temple, source: "https://www.sefaria.org/II_Samuel.7.13"}
+  - {language: Hebrew, locator: "2 Kings 20:18", form: היכל, cue: Babylonian king, sense: palace, source: "https://www.sefaria.org/II_Kings.20.18"}
+test:
+  prompt: "Mask the gloss of ביתך. Who enters what?"
+  expected: {"Genesis 7:1": household, "Psalm 5:8 (Hebrew numbering)": sanctuary}
+  status: worked_example
