@@ -1,0 +1,108 @@
+dataset: ancient-language-chains
+updated: 2026-12-19
+registry: registries/translation-transposition-bridges.yaml
+policy:
+  direction: Translation arrows describe textual production. Comparison can run either way.
+  scope: A new witness requires fresh alignment. Family or period joins never authorize lexical substitution.
+  intelligibility: No population-level mutual intelligibility inferred.
+  readings: Normalized excerpts from published editions, not diplomatic transcriptions.
+links:
+  water:
+    edge: E001
+    pair: [Sumerian, Akkadian]
+    kind: logogram_readout
+    locator: Middle Assyrian Text Corpus, logogram A
+    match: [A, mû, water]
+    source: https://oracc.museum.upenn.edu/tcma/signs/logograms/index.html
+  statue:
+    edge: E314
+    pair: [Akkadian, Aramaic]
+    kind: parallel
+    locator: KAI 309, RN03 TF01 dedication
+    match: Dedicator and storm god. Direction unresolved by section.
+    source: data/calibration/tell-fekheriye-first-alignment.yaml
+    limit: Use existing summary only. Require edition and face-specific lines before deriving new lexical links.
+  heap:
+    edge: E315
+    pair: [Aramaic, Hebrew]
+    kind: narrative_double_naming
+    locator: Genesis 31.47–48, Laban then Jacob
+    match: [יגר שהדותא, גלעד, heap of witness]
+    source: https://www.sefaria.org/Genesis.31.47
+  onkelos:
+    edge: E011
+    pair: [Hebrew, Aramaic]
+    kind: translation
+    locator: Genesis 1.3, command in Onkelos
+    match: [יהי אור, יהי נהורא]
+    source: https://www.sefaria.org/Onkelos_Genesis.1.3
+  septuagint:
+    edge: E010
+    pair: [Hebrew, Greek]
+    kind: translation
+    locator: Genesis 1.3, command in the Septuagint
+    match: [יהי אור, Γενηθήτω φῶς]
+    source: https://tanakh.info/gn1-3
+  old_latin:
+    edge: E316
+    pair: [Greek, Latin]
+    kind: translation
+    locator: Genesis 1.3, Old Latin command
+    match: [Γενηθήτω φῶς, Fiat lux]
+    source: https://tanakh.info/gn1-3
+    tradition: https://itseeweb.cal.bham.ac.uk/vetuslatina/
+    limit: Tradition-level alignment. No specific surviving Greek exemplar assigned.
+  rosetta:
+    edge: E028
+    pair: [Egyptian, Greek]
+    kind: parallel
+    locator: Memphis decree, 196 BCE, Ptolemy V
+    match: Egyptian in hieroglyphic and Demotic writing alongside Greek
+    source: data/calibration/rosetta-memphis-first-alignment.yaml
+  ancyra:
+    edge: E317
+    pair: [Latin, Greek]
+    kind: translation
+    locator: Res Gestae 1.1, Ancyra
+    match: [annos undeviginti natus, ἐτῶν δεκαεννέα ὢν, aged nineteen]
+    source: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/1%2A.html
+  harran:
+    edge: E318
+    pair: [Greek, Arabic]
+    kind: parallel
+    locator: Ḥarrān dedication, year 463 of local era, 568 CE
+    match: Sharahil son of Talimu, construction of a martyrium, local year 463
+    difference: Greek names John and remembers the writer. Arabic adds a relative date referring to Khaybar in the cited reading.
+    source: https://www.islamic-awareness.org/history/islam/inscriptions/harran
+  kandahar:
+    edge: E313
+    pair: [Greek, Aramaic]
+    kind: parallel
+    locator: Kandahar bilingual, ethical instruction
+    source: data/calibration/aramaic-crossings-v0.1.yaml
+routes:
+  - id: light
+    languages: [Aramaic, Hebrew, Greek, Latin]
+    steps: [onkelos, septuagint, old_latin]
+    scope: same_passage
+    joins: [shared_hebrew_passage, greek_tradition]
+  - id: east
+    languages: [Sumerian, Akkadian, Aramaic, Hebrew, Greek, Arabic]
+    steps: [water, statue, heap, septuagint, harran]
+    scope: distinct_witnesses
+    joins: [different_akkadian_periods, different_aramaic_contexts, different_genesis_passages, different_greek_periods]
+  - id: nile
+    languages: [Egyptian, Greek, Latin]
+    steps: [rosetta, ancyra]
+    scope: distinct_witnesses
+    joins: [different_greek_decrees_or_inscriptions]
+  - id: arabia
+    languages: [Aramaic, Greek, Arabic]
+    steps: [kandahar, harran]
+    scope: distinct_witnesses
+    joins: [different_greek_periods]
+controls:
+  - locator: 2 Kings 18.26–28
+    source: https://www.sefaria.org/II_Kings.18.26
+    observation: Officials report understanding Aramaic and request a change of language in front of the wall audience.
+    limit: Reported comprehension by particular speakers. No reverse test or evidence of acquisition history.

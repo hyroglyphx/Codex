@@ -272,6 +272,13 @@ edges:
   - {id: E312, source: Akkadian, target: Aramaic, type: B15, class: C1, status: connected_name_orbit, nexus: Guzana-El-manani}
   - {id: E313, source: Greek, target: Aramaic, type: B2, class: C0, status: connected_same_object_parallel, nexus: Kandahar-Ashoka}
 
+  # Ancient language chains in data/calibration/ancient-language-chains-v0.1.yaml
+  - {id: E314, source: Akkadian, target: Old-Aramaic, type: B2, class: C0, status: connected, nexus: RN03, note: "TF01 only. Local direction unresolved."}
+  - {id: E315, source: Aramaic, target: Hebrew, type: B15, class: C1, status: connected_name_orbit, nexus: Genesis-31-47, note: "Two literary names for one heap."}
+  - {id: E316, source: Septuagint-Greek, target: Old-Latin, type: B1, class: C0, status: connected, nexus: Genesis-1-3}
+  - {id: E317, source: Latin, target: Greek, type: B1, class: C0, status: connected, nexus: Ancyra-Res-Gestae-1-1}
+  - {id: E318, source: Greek, target: Arabic, type: B2, class: C0, status: connected_same_object_parallel, nexus: Harran-568}
+
   - {node: Old-North-Arabian, target_bridge: "Aramaic/Nabataean + Arabian epigraphy", preferred_types: [B2,B6,B10], status: connected_needs_witness_pack}
   - {node: Ancient-South-Arabian, target_bridge: "Northwest-Semitic/Ethiosemitic/Red-Sea trade", preferred_types: [B6,B10], status: connected_needs_witness_pack}
   - {node: Palaic, target_bridge: "Hittite/Luwian Anatolian comparison", preferred_types: [B10], status: connected_needs_morphology_pack}

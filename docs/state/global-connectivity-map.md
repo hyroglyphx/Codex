@@ -248,3 +248,7 @@ The [Susa statue](https://www.cabinet.ox.ac.uk/statue-darius-susa) provides a ne
 Mask the role of Aššur-šallim-aḫḫē in N27(15). A reader who assigns “lender” from the three Aramaic dockets gets this case wrong. Check the debtor against note 67 in the linked study, then check the silver transactions against notes 68–69. Record a correct identity with an incorrect role as two separate results.
 
 For a future blind comparison, reserve a fresh household before fitting rules. Both archives shown here have already informed the examples. Check alternative participants against the same records and allow an unresolved result when witnesses or dates are missing.
+
+## Ancient language chains · 19 December 2026
+
+[Four routes with passage checks](../../studies/ancient-language-chains.md) distinguish a continuous Genesis comparison from changes of document at Rosetta, Ancyra, Kandahar and Ḥarrān. [Route records](../../data/calibration/ancient-language-chains-v0.1.yaml) link to E001, E010–011, E028 and E313–318.
