@@ -1,0 +1,52 @@
+dataset: ugarit-king-lord
+version: 0.1.0
+updated: 2026-12-19
+nexus_id: RN13
+edge: E022
+parent_graph: data/calibration/ugarit-multilingual-cycle-consistency-v0.1.yaml
+status: published_transliterations_compared
+sources:
+  P332946: https://cdli.earth/artifacts/332946
+  P332950: https://oracc.museum.upenn.edu/dcclt/P332950.140
+  lexical: https://oracc.museum.upenn.edu/dcclt/cbd/uga/onebigfile.html
+  alphabetic: https://oracc.museum.upenn.edu/aemw/ugarit/cbd/uga/onebigfile.html
+  synonym: https://oracc.museum.upenn.edu/dcclt/Q000311
+  hebrew_king: https://www.sefaria.org/Deuteronomy.17.14-15
+  hebrew_owner: https://www.sefaria.org/Exodus.21.28-29
+policy:
+  columns: [sign_entry, akkadian, hurrian, ugaritic]
+  notation: "CDLI ASCII and ORACC Unicode retained per source. Brackets mark restoration or gaps. Hashes and half brackets flag damage."
+  dependency: Two catalogue records in the same lexical tradition. No claim of independent invention or identical list position.
+  scope: Selected occurrences only. The Akkadian and Hurrian evidence cannot be silently completed from another entry.
+rows:
+  - witness: P332946
+    locus: "reverse i 13'"
+    gloss: king
+    cells: ["[EN]", "szar#-ru#", "i-wi-ir-ni", "ma-al-ku"]
+  - witness: P332946
+    locus: "reverse i 14'"
+    gloss: lord
+    cells: ["[EN]", "[be]-lu", "e-wi-ri", "ba-a-lu-ma"]
+  - witness: P332950
+    locus: "obverse ii 33'"
+    gloss: lord
+    cells: ["[LU₂]", "[...]", "⸢e⸣-wi-ri", "ba-a-lu-ma"]
+  - witness: P332950
+    locus: "obverse ii 35'"
+    gloss: king
+    cells: ["[LUGAL]", "[...]", "[e-wi]-⸢ir⸣-ni", "ma-al-ku"]
+comparisons:
+  king:
+    ugaritic_lemma: mlk
+    hebrew: "מלך"
+    context: Deuteronomy 17.14–15, appointment of a king
+    hurrian: "The second onset is restored. Do not count initial i versus e as an observed disagreement."
+  lord:
+    ugaritic_lemma: bʿl
+    hebrew: "בעל"
+    context: Exodus 21.28, owner of the ox
+    hurrian: "Compatible after accounting for a damaged first sign in P332950."
+controls:
+  - "The Hebrew passages are contextual lexical comparisons, not translations of the tablets."
+  - "Q000311, Malku = Šarru I 1, also pairs ma-al-ku with šar-⸢ru⸣ in Akkadian. Spelling alone cannot identify language."
+  - "Keep the whole Ugaritic form ba-a-lu-ma in the comparison. The dictionary lemma and divine name are separate levels."

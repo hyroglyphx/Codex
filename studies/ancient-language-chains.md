@@ -28,3 +28,20 @@ Mask the noun in the command. Find its repetition in the outcome clause, then ch
 - [Ḥarrān, 568 CE](https://www.islamic-awareness.org/history/islam/inscriptions/harran) gives the builder, his father, the building and the year in Greek and Arabic. Predict these four fields. Leave the Greek writer's commemoration and the Arabic Khaybar reference unmatched.
 - [Genesis 31:47–48](https://www.sefaria.org/Genesis.31.47) gives Laban and Jacob different names for the same witness heap. This is a literary gloss. It cannot establish how freely their communities conversed.
 - [2 Kings 18:26–28](https://www.sefaria.org/II_Kings.18.26) singles out officials who say they understand Aramaic. Keep speaker, audience and direction separate. The passage supplies no reciprocal comprehension test.
+
+## Ugarit · King and lord
+
+[Four entries with damage marks and sources](../data/calibration/ugarit-king-lord-v0.1.yaml) extend E022 and RN13. The question is whether two Ugaritic spellings recur when the surrounding sign entries change.
+
+| Meaning | [RS 20.149 group](https://cdli.earth/artifacts/332946), reverse i | [RS 20.123+](https://oracc.museum.upenn.edu/dcclt/P332950.140), obverse ii | [Ugaritic lemma](https://oracc.museum.upenn.edu/dcclt/cbd/uga/onebigfile.html) |
+|---|---|---|---|
+| King | 13′ ma-al-ku | 35′ ma-al-ku | mlk |
+| Lord | 14′ ba-a-lu-ma | 33′ ba-a-lu-ma | bʿl |
+
+Among these four selected entries, pairing by relative position gives zero matching spellings out of two. Pairing by the published gloss gives two. This is a descriptive check within one scribal tradition. The paired entries occupy different sign contexts, and 34′ lies between the two selected entries on the second tablet.
+
+The first record preserves damaged Akkadian *šarru* and partly restored *bēlu*. The second lacks both Akkadian readings here. All four initial sign entries are editorial restorations. Both Ugaritic forms survive without restoration marks. Compare the column that survives before trying to supply a missing neighbor.
+
+An [Akkadian synonym list](https://oracc.museum.upenn.edu/dcclt/Q000311) also puts *ma-al-ku* beside *šarru* in its first entry. A loose fragment with *ma-al-ku* alone would leave the language open.
+
+The Hebrew comparisons test how far meaning travels. [Deuteronomy 17:14–15](https://www.sefaria.org/Deuteronomy.17.14-15) uses מלך for a king. In [Exodus 21:28](https://www.sefaria.org/Exodus.21.28-29), בעל identifies the owner of an ox. The second comparison suggests a question for new texts. What person, place or object, if any, is governed or possessed?
