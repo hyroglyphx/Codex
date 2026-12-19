@@ -1,0 +1,59 @@
+dataset: egyptian-king-kingship
+updated: 2026-12-19
+parents:
+  rosetta: data/calibration/rosetta-memphis-first-alignment.yaml
+  psalm: data/calibration/psalm-145-kingdom-v0.1.yaml
+edges: [E028, E046, E319]
+scope: Published transliterations and normalized forms. Distinguish word history, translation and comparison of roles.
+witnesses:
+  palace:
+    form: pr-ꜥꜣ
+    gloss: Great House
+    mechanism: royal estate comes to stand for its occupant
+    source: https://www.metmuseum.org/essays/kings-and-queens-of-egypt
+    lexical_reference: https://thesaurus-linguae-aegyptiae.de/lemma/850298?lang=en
+  demotic:
+    form: pr-ꜥꜣ
+    gloss: pharaoh, king
+    lemma: d2002
+    compound: pr-pr-ꜥꜣ
+    compound_gloss: palace of the king
+    source: https://thesaurus-linguae-aegyptiae.de/lemma/d2028
+  divine_succession:
+    form: nsw.yt
+    gloss: kingship
+    context: Horus continues the kingship of Shu
+    relation: comparison_of_office_only
+    source: https://thesaurus-linguae-aegyptiae.de/sentence/token/ICIBdWALMhTZF0kBnyB5ky5NELM
+  HDG13:
+    parent: RM03
+    locator: "Digital Rosetta Stone, synoptic version II, HDG 13, Demotic 5–6 and Greek 9–10"
+    source: https://ugarit.ialigner.com/text.php?id=25697
+    person: {demotic: Pr-ꜥꜣ, greek: βασιλεὺς}
+    authority: {demotic: "tꜣi=f iꜣw.t (n) Pr-ꜥꜣ", greek: "τὴν ἑαυτοῦ βασιλείαν"}
+    limit: No preserved hieroglyphic equivalent supplied for this clause.
+  HDG36:
+    parent: RM04
+    locator: "Digital Rosetta Stone, synoptic version II, HDG 36, statue clause"
+    source: https://ugarit.ialigner.com/text.php?id=25720
+    person: {hieroglyphic: nsw-bjtj, demotic: Pr-ꜥꜣ, greek: τοῦ βασιλέως}
+    limit: Same Ptolemy V, distinct titles. Greek in the genitive.
+  coptic_king:
+    sahidic: ⲣⲣⲟ
+    bohairic: ⲟⲩⲣⲟ
+    source: https://coptic-dictionary.org/?q=%E2%B2%9F%E2%B2%A9%E2%B2%A3%E2%B2%9F
+    etymology: https://en.wiktionary.org/wiki/pr-%EA%9C%A5%EA%9C%A3
+    reanalysis: https://liturgical.space/an-etymological-history-of-pharaoh/
+    limit: Initial p reinterpreted as an article is a historical explanation, not a spelling change observed on the Stone.
+  coptic_reign:
+    sahidic: ⲙⲛⲧⲣⲣⲟ
+    bohairic: ⲙⲉⲧⲟⲩⲣⲟ
+    source: https://coptic-dictionary.org/results.cgi?quick_search=kingdom
+  psalter:
+    source: https://www.saintjohnthebaptistcoptic.com/wp-content/uploads/2019/05/Rites_Book_Psalms.pdf#page=304
+    person: {locator: "Psalm 144:1, p. 304", form: ⲡⲁⲟⲩⲣⲟ, gloss: my king}
+    authority: {locator: "Psalm 144:13, p. 305", form: ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ, gloss: your kingdom}
+limits:
+  - "The Coptic base for king has an Egyptian history. No identical Demotic abstract compound is established here."
+  - "Greek basileia connects the passages semantically. The decree and psalm are separate compositions."
+  - "Hebrew MLK is aligned by translation. No shared root with pr-ꜥꜣ is proposed."

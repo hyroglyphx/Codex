@@ -61,3 +61,19 @@ The Hebrew comparisons test how far meaning travels. [Deuteronomy 17:14–15](ht
 Greek opens the route to Coptic. Follow the possessor across the line. Hebrew and Syriac attach it at the end, Greek and Latin place it in a following word, and Coptic puts ⲧⲉⲕ- before [ⲙⲉⲧⲟⲩⲣⲟ](https://coptic-dictionary.org/entry/C3141). To recover the line when numbering shifts, look for the pairing of kingdom with all ages and dominion with successive generations.
 
 The Egyptian connection has two separate histories. Greek and Egyptian share the Rosetta decree (E028). Greek and Coptic share the psalm (E319). The historical relationship between Egyptian and Coptic (E046) cannot supply an earlier Egyptian translation of the psalm.
+
+## From Coptic back to the Great House
+
+[Evidence and source locations](../data/calibration/egyptian-king-kingship-v0.1.yaml) connect the Rosetta decree to the Psalter through two different questions. Where did the Coptic word for king come from? How did each text express the authority of a king?
+
+The Egyptian expression *pr-ꜥꜣ*, Great House, came to designate the ruler through the [royal estate](https://www.metmuseum.org/essays/kings-and-queens-of-egypt). Demotic could then place another *pr* before the title. The [resulting compound](https://thesaurus-linguae-aegyptiae.de/lemma/d2028), *pr-pr-ꜥꜣ*, designates the king’s palace. The whole title now occupies the possessor position.
+
+| Witness | Ruler | Authority |
+|---|---|---|
+| [Rosetta HDG 13](https://ugarit.ialigner.com/text.php?id=25697), Demotic | Pr-ꜥꜣ | tꜣi=f iꜣw.t (n) Pr-ꜥꜣ, his office as Pharaoh |
+| Same passage, Greek | βασιλεύς | βασιλεία, here his dominion |
+| [Coptic Psalm 144](https://www.saintjohnthebaptistcoptic.com/wp-content/uploads/2019/05/Rites_Book_Psalms.pdf#page=304), vv. 1 and 13 | ⲡⲁ-ⲟⲩⲣⲟ, my king | ⲧⲉⲕ-ⲙⲉⲧ-ⲟⲩⲣⲟ, your kingdom |
+
+Hyphens show analysis. The psalm switches possessor as well as noun. Remove the possessives before comparing ⲟⲩⲣⲟ and ⲙⲉⲧⲟⲩⲣⲟ. The Sahidic pair is ⲣⲣⲟ and ⲙⲛⲧⲣⲣⲟ.
+
+Two checks prevent overextension. In [HDG 36](https://ugarit.ialigner.com/text.php?id=25720) the hieroglyphic title *nsw-bjtj* stands alongside Demotic *Pr-ꜥꜣ* for the same king. In a [text about Horus](https://thesaurus-linguae-aegyptiae.de/sentence/token/ICIBdWALMhTZF0kBnyB5ky5NELM), *nsw.yt* denotes the kingship of Shu that Horus continues. The latter is evidence for an office that outlasts its holder. Its function invites comparison with *malkhut*, while its word history remains separate.
