@@ -1,0 +1,50 @@
+dataset: psalm-145-kingdom
+updated: 2026-12-19
+scope: "First couplet only. Compare published traditions, without assigning a particular source manuscript."
+registry: registries/translation-transposition-bridges.yaml
+entry:
+  source: https://intertextual.bible/read/psalm-145.13/ktu-1.2-iv.10
+  locator: KTU 1.2 IV 10
+  relation: poetic_parallel
+  shared: enduring kingship paired with dominion
+  difference: Baal is urged to take royal power. The psalm praises an enduring reign.
+  limit: No translation edge from Ugaritic to Hebrew.
+witnesses:
+  he:
+    edition: Hebrew, Mechon Mamre
+    locator: "145:13"
+    opening: "מלכותך מלכות"
+    source: https://www.mechon-mamre.org/p/pt/pt26e5.htm
+  syr:
+    edition: Syriac Orthodox Church online Psalms
+    locator: "145:12"
+    opening: "ܡܠܟܘܬܟ ܡܠܟܘܬ"
+    source: https://syriacorthodox.church/bible/psalms/145/
+    control: "Verse 13 begins with the Lord's faithfulness in this edition."
+  gr:
+    edition: Greek Septuagint, Wroot Press
+    locator: "144:13"
+    opening: "ἡ βασιλεία σου βασιλεία"
+    source: https://bible.wrootpress.com/lxx/ps/144
+    numbering: https://ccat.sas.upenn.edu/nets/edition/24-ps-nets.pdf#page=77
+  cop:
+    edition: Coptic church Psalter, printed page 305, left column
+    locator: "144:13"
+    opening: "ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ"
+    source: https://www.saintjohnthebaptistcoptic.com/wp-content/uploads/2019/05/Rites_Book_Psalms.pdf#page=305
+    dictionary: https://coptic-dictionary.org/entry/C3141
+    scope: First possessive form only. The cited page is a modern printed witness.
+  la:
+    edition: Latin Vulgate, Scriptura
+    locator: "144:13"
+    opening: "Regnum tuum regnum"
+    source: https://scriptura.fsspx.org/en/vulgata/ps/144
+links:
+  - {edge: E010, from: he, to: gr, kind: translation_tradition}
+  - {edge: E012, from: he, to: syr, kind: passage_comparison}
+  - {edge: E013, from: gr, to: la, kind: passage_comparison}
+  - {edge: E319, from: gr, to: cop, kind: translation_tradition}
+controls:
+  - "Match by kingdom, all ages, dominion and generations. Verse numbers belong to editions."
+  - "Openings omit Hebrew and Syriac pointing and Coptic supralinear marks."
+  - "E046 is historical language continuity. E028 is a separate decree. Neither carries this psalm into pharaonic Egyptian."

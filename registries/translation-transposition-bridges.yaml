@@ -278,6 +278,7 @@ edges:
   - {id: E316, source: Septuagint-Greek, target: Old-Latin, type: B1, class: C0, status: connected, nexus: Genesis-1-3}
   - {id: E317, source: Latin, target: Greek, type: B1, class: C0, status: connected, nexus: Ancyra-Res-Gestae-1-1}
   - {id: E318, source: Greek, target: Arabic, type: B2, class: C0, status: connected_same_object_parallel, nexus: Harran-568}
+  - {id: E319, source: Septuagint-Greek, target: Coptic, type: B1, class: C0, status: connected, nexus: Psalm-144-13, note: "Greek Psalter tradition and Coptic text. See data/calibration/psalm-145-kingdom-v0.1.yaml"}
 
   - {node: Old-North-Arabian, target_bridge: "Aramaic/Nabataean + Arabian epigraphy", preferred_types: [B2,B6,B10], status: connected_needs_witness_pack}
   - {node: Ancient-South-Arabian, target_bridge: "Northwest-Semitic/Ethiosemitic/Red-Sea trade", preferred_types: [B6,B10], status: connected_needs_witness_pack}

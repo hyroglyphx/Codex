@@ -45,3 +45,19 @@ The first record preserves damaged Akkadian *šarru* and partly restored *bēlu*
 An [Akkadian synonym list](https://oracc.museum.upenn.edu/dcclt/Q000311) also puts *ma-al-ku* beside *šarru* in its first entry. A loose fragment with *ma-al-ku* alone would leave the language open.
 
 The Hebrew comparisons test how far meaning travels. [Deuteronomy 17:14–15](https://www.sefaria.org/Deuteronomy.17.14-15) uses מלך for a king. In [Exodus 21:28](https://www.sefaria.org/Exodus.21.28-29), בעל identifies the owner of an ox. The second comparison suggests a question for new texts. What person, place or object, if any, is governed or possessed?
+
+## From Ugarit to the Coptic Psalter
+
+[Five witnesses and edition-specific references](../data/calibration/psalm-145-kingdom-v0.1.yaml) follow the phrase “your kingdom.” The [Baal Cycle comparison](https://intertextual.bible/read/psalm-145.13/ktu-1.2-iv.10) supplies a poetic parallel. The same-passage comparison starts in the psalm.
+
+| Edition | Verse | Your kingdom |
+|---|---|---|
+| [Hebrew](https://www.mechon-mamre.org/p/pt/pt26e5.htm) | 145:13 | מלכותך |
+| [Syriac](https://syriacorthodox.church/bible/psalms/145/) | 145:12 | ܡܠܟܘܬܟ |
+| [Greek](https://bible.wrootpress.com/lxx/ps/144) | 144:13 | ἡ βασιλεία σου |
+| [Latin](https://scriptura.fsspx.org/en/vulgata/ps/144) | 144:13 | regnum tuum |
+| [Coptic, p. 305](https://www.saintjohnthebaptistcoptic.com/wp-content/uploads/2019/05/Rites_Book_Psalms.pdf#page=305) | 144:13 | ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ |
+
+Greek opens the route to Coptic. Follow the possessor across the line. Hebrew and Syriac attach it at the end, Greek and Latin place it in a following word, and Coptic puts ⲧⲉⲕ- before [ⲙⲉⲧⲟⲩⲣⲟ](https://coptic-dictionary.org/entry/C3141). To recover the line when numbering shifts, look for the pairing of kingdom with all ages and dominion with successive generations.
+
+The Egyptian connection has two separate histories. Greek and Egyptian share the Rosetta decree (E028). Greek and Coptic share the psalm (E319). The historical relationship between Egyptian and Coptic (E046) cannot supply an earlier Egyptian translation of the psalm.
