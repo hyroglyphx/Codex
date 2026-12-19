@@ -139,3 +139,21 @@ Mask the Egyptian column. In the first and last rows the written word βασιλ
 [Pirkei Avot 4:13](https://www.sefaria.org/Pirkei_Avot.4.13) compares the crown of kingship with those of Torah and priesthood, ranking a good name above them. [Solomon ibn Gabirol](https://www.posenlibrary.com/entry/kingly-crown-praise-god) uses *Keter Malkhut* as a devotional title. In the [sefirotic sequence](https://www.sefaria.org/topics/Nefesh) the words name the first and last positions. These are distinct uses. Their chronology alone cannot establish a line of transmission.
 
 For a separate lexical parallel, [an ORACC entry](https://oracc.museum.upenn.edu/epsd2/sux/o0037222) pairs Sumerian *saŋ ⸢aga⸣* with Akkadian *a-gu-u₂*. The damaged sign and the surrounding expression belong in the record.
+
+## Rod, staff and tribe
+
+[Hebrew and Greek comparisons with source locations](../data/calibration/rod-staff-v0.1.yaml)
+
+### What does the object establish?
+
+In [Genesis 37:32–33](https://www.mechon-mamre.org/p/pt/pt0137.htm) Jacob recognizes Joseph’s coat and infers a violent death. In [Genesis 38:18, 25–26](https://www.mechon-mamre.org/p/pt/pt0138.htm) Tamar produces Judah’s seal, cord and staff. Judah recognizes them and acknowledges his failure to give her to Shelah. Both requests use הכר נא, “please identify.” Greek preserves ἐπίγνωθι in [chapter 37](https://thekoinebible.com/text/rahlfs/genesis/37.html) and [chapter 38](https://thekoinebible.com/text/rahlfs/genesis/38.html). Separate the object’s owner from any claim about what happened to that person.
+
+In [Numbers 17](https://www.mechon-mamre.org/p/pt/pt0417.htm) each staff links a named leader to an ancestral house. The name identifies the representative. Flowering marks the selection. Keeping the rod preserves the sign. Compare [Numbers 1:4](https://www.mechon-mamre.org/p/pt/pt0401.htm), where *maṭṭeh* denotes the tribe itself.
+
+### Which word survives translation?
+
+[Psalm 23:4](https://www.mechon-mamre.org/p/pt/pt2623.htm) pairs *šēveṭ* with *mišʿenet*. [Psalm 45:7](https://www.mechon-mamre.org/p/pt/pt2645.htm) pairs the throne with *šēveṭ* qualified by equity. The same Greek noun *rhabdos* occurs in both. The setting changes what the reader pictures.
+
+In [Genesis 49](https://www.mechon-mamre.org/p/pt/pt0149.htm), follow Judah (v. 10), Dan (v. 16) and the twelve (v. 28). The [Greek](https://thekoinebible.com/text/rahlfs/genesis/49.html) moves from ruler to tribe to sons of Jacob. Try both readings of *šēveṭ* in [Ezekiel 19:11](https://www.mechon-mamre.org/p/pt/pt1219.htm) before opening the [Greek](https://thekoinebible.com/text/rahlfs/ezekiel/19.html). Its “tribe of leaders” preserves a different interpretation from the Hebrew edition’s “sceptres for them that bore rule.” The surviving texts alone do not settle why.
+
+[Assyrian investiture](https://oracc.museum.upenn.edu/riao/Q004610) puts regalia into a ruler’s hands. [Esther 5:2](https://www.mechon-mamre.org/p/pt/pt3305.htm) describes contact with the king’s scepter while he retains it. [Greek Esther](https://thekoinebible.com/text/rahlfs/esther-greek/05.html) changes who initiates contact. Track the holder, recipient, action and consequence separately.

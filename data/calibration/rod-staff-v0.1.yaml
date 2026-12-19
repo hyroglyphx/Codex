@@ -1,0 +1,37 @@
+dataset: rod-staff
+updated: 2026-12-19
+registry: registries/translation-transposition-bridges.yaml
+edge: E010
+parents:
+  - data/calibration/seat-throne-v0.1.yaml
+  - data/calibration/crown-kingship-v0.1.yaml
+  - data/calibration/house-palace-v0.1.yaml
+scope: "Selected passage alignments. Hebrew unpointed, maqaf and hyphens replaced by spaces. Greek words retain inflection. Correspondence does not imply identical underlying readings."
+rows:
+  - {"locus":"Psalm 23:4 / Greek 22:4","source":"https://www.mechon-mamre.org/p/pt/pt2623.htm","translation":"https://bible.wrootpress.com/lxx/ps/22","hebrew":"שבטך ומשענתך","greek":"ῥάβδος σου καὶ ἡ βακτηρία σου","note":"Both comfort the speaker. The verse assigns neither a separate task."}
+  - {"locus":"Psalm 45:7 / Greek 44:7","source":"https://www.mechon-mamre.org/p/pt/pt2645.htm","translation":"https://bible.wrootpress.com/lxx/ps/44","hebrew":"שבט מישר","greek":"ῥάβδος εὐθύτητος","note":"Equity qualifies the scepter of the kingdom beside the throne."}
+  - {"locus":"Genesis 49:10","source":"https://www.mechon-mamre.org/p/pt/pt0149.htm","translation":"https://thekoinebible.com/text/rahlfs/genesis/49.html","hebrew":"שבט","greek":"ἄρχων","note":"Judah. Greek names a ruler where the Hebrew is often read as a scepter."}
+  - {"locus":"Genesis 49:16","source":"https://www.mechon-mamre.org/p/pt/pt0149.htm","translation":"https://thekoinebible.com/text/rahlfs/genesis/49.html","hebrew":"שבטי ישראל","greek":"φυλὴ ἐν Ισραηλ","note":"Dan as one of the tribes. Different number in the surrounding construction."}
+  - {"locus":"Genesis 49:28","source":"https://www.mechon-mamre.org/p/pt/pt0149.htm","translation":"https://thekoinebible.com/text/rahlfs/genesis/49.html","hebrew":"שבטי ישראל","greek":"υἱοὶ Ιακωβ","note":"Twelve tribes of Israel versus twelve sons of Jacob. Clause comparison only."}
+  - {"locus":"Numbers 1:4","source":"https://www.mechon-mamre.org/p/pt/pt0401.htm","translation":"https://thekoinebible.com/text/rahlfs/numbers/01.html","hebrew":"למטה","greek":"κατὰ φυλὴν","note":"One representative for each tribe."}
+  - {"locus":"Numbers 17:23 (English 17:8)","source":"https://www.mechon-mamre.org/p/pt/pt0417.htm","translation":"https://thekoinebible.com/text/rahlfs/numbers/17.html","hebrew":"מטה אהרן","greek":"ἡ ῥάβδος Ααρων","note":"A named staff sprouts for the house of Levi."}
+  - {"locus":"Ezekiel 19:11","source":"https://www.mechon-mamre.org/p/pt/pt1219.htm","translation":"https://thekoinebible.com/text/rahlfs/ezekiel/19.html","hebrew":"מטות עז","greek":"ῥάβδος ἰσχύος","note":"Vine branches. Hebrew plural and Greek singular."}
+  - {"locus":"Ezekiel 19:11","source":"https://www.mechon-mamre.org/p/pt/pt1219.htm","translation":"https://thekoinebible.com/text/rahlfs/ezekiel/19.html","hebrew":"שבטי משלים","greek":"φυλὴν ἡγουμένων","note":"Scepters of rulers versus a tribe of leaders. Preserve the divergence."}
+  - {"locus":"Genesis 37:32","source":"https://www.mechon-mamre.org/p/pt/pt0137.htm","translation":"https://thekoinebible.com/text/rahlfs/genesis/37.html","hebrew":"הכר נא","greek":"ἐπίγνωθι","note":"Jacob recognizes the coat. The alleged cause of death goes beyond identification."}
+  - {"locus":"Genesis 38:25","source":"https://www.mechon-mamre.org/p/pt/pt0138.htm","translation":"https://thekoinebible.com/text/rahlfs/genesis/38.html","hebrew":"הכר נא","greek":"ἐπίγνωθι","note":"Tamar asks Judah to identify the owner of the pledged items."}
+  - {"locus":"Genesis 38:25","source":"https://www.mechon-mamre.org/p/pt/pt0138.htm","translation":"https://thekoinebible.com/text/rahlfs/genesis/38.html","hebrew":"והמטה","greek":"ἡ ῥάβδος","note":"The staff belongs to a set with the seal and cord."}
+  - {"locus":"Esther 5:2","source":"https://www.mechon-mamre.org/p/pt/pt3305.htm","translation":"https://thekoinebible.com/text/rahlfs/esther-greek/05.html","hebrew":"שרביט הזהב","greek":"χρυσῆν ῥάβδον","note":"Hebrew Esther touches the tip. In this Greek edition the king places it on her neck."}
+controls:
+  - source: https://oracc.museum.upenn.edu/riao/Q004610
+    locator: "i 6b through ii 1"
+    forms: [GIŠ.TUKUL, GIŠ.GIDRU, GIŠ.ši-bir-ru]
+    relation: "Assyrian investiture. The edition distinguishes sword, scepter and staff placed in the ruler's hands. The preceding shepherdship wording is partly restored. No borrowing inferred."
+  - source: https://cal.huc.edu/getlex.php?coord=81002007001&word=17
+    locator: "Comprehensive Aramaic Lexicon, šbṭ"
+    relation: "Tribe and staff senses across Aramaic varieties. Dialect restrictions apply."
+  - source: https://www.mechon-mamre.org/p/pt/pt0417.htm
+    locator: "Numbers 17:17–25"
+    relation: "One rod per ancestral house, leader's name inscribed, rods deposited, Aaron's blossoms, rods shown, Aaron's rod retained as a sign. Selection differs from transfer of kingship."
+  - source: https://www.mechon-mamre.org/p/pt/pt3304.htm
+    locator: "Esther 4:11"
+    relation: "Extending the scepter permits the unsummoned visitor to live. Access differs from succession."
