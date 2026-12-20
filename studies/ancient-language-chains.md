@@ -490,3 +490,53 @@ The following are excerpts from Charpin’s printed transliteration. Consult the
 - [Isaiah 8:7–8](https://www.mechon-mamre.org/p/pt/pt1008.htm) presents the invading Assyrian king as the river itself. The flood passes through Judah and reaches the neck. [Greek Isaiah](https://www.die-bibel.de/en/bible/LXX/ISA.8) preserves the royal river in v. 7 but v. 8 speaks of raising a head and a camp filling the land. A search for neck alone misses the parallel.
 
 These comparisons distinguish a crossing verb, a submission formula and a prophetic metaphor. They do not establish literary borrowing.
+
+
+## When the river judges · A test for ambiguous evidence
+
+**Audit, 19 December 2026.** At Mankisum the army crosses. In an ordeal a person enters the water so that River can decide a claim. In a punishment people are thrown into water after the finding. A search for movement into water retrieves all three. To tell them apart, ask what was still undecided at entry.
+
+### Check the legal alternatives
+
+Read [Martha Roth, Laws of Hammurabi](https://omnika.org/component/html5flippingbook/?filename=210_Roth_LoH.pdf&id=210&task=convert.getpdf) by section. [ORACC’s laws glossary](https://oracc.museum.upenn.edu/tcma/laws/cbd/qpn-x-divine/I.html) indexes Id as a divine name in ordeal contexts. The translation’s capital River carries information about agency.
+
+| Witness | Evidence before the act | Who acts and what follows |
+|---|---|---|
+| §2 | Unproved sorcery charge | The accused submits to River. If overwhelmed, his accuser obtains his estate. If cleared and alive, he obtains the accuser’s estate and the accuser is put to death. |
+| §129 | Couple caught together | Binding and casting into water are prescribed punishment. The husband can spare his wife, in which case the king spares the man. |
+| §131 | Husband accuses, no discovery in the act | His wife swears a divine oath and goes home. |
+| §132 | A finger is pointed concerning another man, no discovery in the act | The wife submits to River for her husband. The clause supplies no outcome or estate rule. |
+
+The difference between §§131 and 132 disappears in a summary that merely says “suspected adultery.” Preserve the source of the charge. A husband is specified in §131. The finger-pointing formula leaves the accuser unnamed in §132.
+
+### A case where the same number yields two histories
+
+Meptum’s report to Zimri-Lim, **A.457 = ARM XXVI 249**, concerns the claims of Šubram and Haya-sumu to a town and territory. Deputies took the physical risk for the rulers. Compare [Jack Sasson, pp. 330–331](https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/240/2022/10/Sasson-2022-Water-ordeals-final.pdf#page=11), [Wolfgang Heimpel, letter 26 249 and note 1](https://www.academia.edu/125767219/Letters_to_the_King_of_Mari), and [Joanna Töyräänvuori’s assessment, notes 114–119](https://biblioteca-digitala.ro/reviste/Studia-Antiqua-Archaeologica/027_Studia-Antiqua-Archaeologica_no_XXVII-2_2021.pdf#page=110). These publications discuss one letter. Count it once.
+
+| Reading of 80 a-ša | What the number qualifies | Consequence |
+|---|---|---|
+| Distance, following Durand and reflected in Sasson | The elder’s movement in the water | The performance has a measured extent. The unit conversion is disputed. |
+| Land, Heimpel | The agricultural holding covered by the elder’s statement | The claim has a measured extent. No swimming distance follows. |
+
+**Retain under both readings.** A first woman, the elder and a second woman emerge. A third woman dies. Haya-sumu’s delegation declines to expose three more women. The elder offers to relinquish the claim. Officials have a document drawn up protecting Šubram against renewed claims. The report ends by inviting the king to question the participants.
+
+**Withhold under both readings.** No fixed swimming distance can be assigned to Mari ordeals generally. No majority rule can be inferred from the three survivors and one death. The report gives us a reason to stop, the refusal to risk further lives. The record of concession explains how the matter could remain settled after the witnesses left.
+
+**Check against a second case.** In ARM XXVI 253, [Sasson, p. 333](https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/240/2022/10/Sasson-2022-Water-ordeals-final.pdf#page=13), a mother swears about alleged sorcery involving herself and her daughter and dies in the ordeal. The daughter’s fate remains unknown. Importing the estate outcome from §2 would manufacture a result for this case.
+
+### Return to earlier links
+
+- **Copies and claims.** [A.3618](https://cdn.vanderbilt.edu/vu-my/wp-content/uploads/sites/240/2019/04/14092623/Sasson-2014-casus-belli-AOAT-401.pdf#page=7) says a copy circulated. ARM XXVII 140 reports an army across the Tigris. The second witness supports the crossing, leaving the ruler’s personal participation open. In ARM XXVI 249 the report describes a separate concession document. A reference to a document does not put that document in our hands.
+- **Throne and judge.** Return to Yam in KTU 1.2 IV. The title ṯpṭ nhr, conventionally Judge River, parallels Prince Sea. [Discussion of Ugaritic ṯpṭ and Hebrew špṭ](https://www.jamesclarke.co/storage/extracts/law-religion-part1.pdf#page=3) allows a broader sense of ruling. An epithet alone cannot establish a local ordeal procedure. Keep Hebrew שפט, judge, separate from שבט, rod or tribe.
+- **Writing and erasure.** In [Numbers 5:23–24](https://www.mechon-mamre.org/p/pt/pt0405.htm) the priest writes curses and effaces them into water before the woman drinks. [Greek 5:23](https://www.die-bibel.de/en/bible/LXX/NUM.5) keeps γράψει and ἐξαλείψει, write and erase, and describes the water in terms of testing or exposure where Hebrew has bitterness. At Tell Fekheriye erasing a donor’s name to substitute another violates the inscription. Here the prescribed erasure carries out the instruction. In the Mari land case writing follows the concession. In Numbers writing precedes the test.
+
+### Reusable audit for the lattice
+
+For each new passage record the claim, the person whose interests are at stake, the person exposed to risk, the deciding authority, the event that ends the procedure and the record left behind. Track alternative readings against a single witness ID. Run the comparison once with each reading, then keep the conclusions common to both. Flag any result that depends on a disputed unit, an unreported outcome or an inferred participant.
+
+| Test | Expected result |
+|---|---|
+| Does water alone identify an ordeal? | No. §129 and Mankisum are counterexamples. |
+| Can the claimant and the person entering the water be merged? | No. ARM XXVI 249 separates rulers from deputies. |
+| Does switching the interpretation of 80 change the concession? | No. It changes the object measured. |
+| Does erasure always undo a claim? | No. Numbers 5 requires it as part of the procedure. |
