@@ -328,3 +328,43 @@ The middle position is the revealing one. Invoking someone, explaining someone a
 ### A scribe gives a reason for selection
 
 The note printed after VI,7 describes receiving many discourses and worrying that the recipients already had copies. It furnishes evidence of an editor’s concern about duplication. The voice in this note should be distinguished from the teacher who commands inscription in VI,6. One explains why a text should be preserved, the other why a text might go uncopied.
+
+
+## Who carries the word? The staff, the signet and the maker
+
+### Follow the object through the hands
+
+In [Iliad 2.100–108](https://www.poetryintranslation.com/PITBR/Greek/Iliad2.php), Hephaestus makes the sceptre. Zeus passes it to Hermes, who delivers it to Pelops. From Pelops it goes to Atreus, Thyestes and Agamemnon. At 2.185–206 Odysseus takes it from Agamemnon to turn the army back. He addresses leaders with persuasion and strikes ordinary soldiers with the sceptre. The poet gives us an inherited object, a temporary bearer and two ways to secure compliance. Homer’s Hermes here is a courier. The passage supplies no identification with the Hermetic teacher.
+
+| Handoff | Wording | Result |
+|---|---|---|
+| [Genesis 41:40–42](https://www.mechon-mamre.org/p/pt/pt0141.htm) | על פיך, literally according to your mouth. Pharaoh moves his ring from his hand to Joseph’s. | Joseph directs the people. Pharaoh reserves the throne. An English “word” here can conceal the Hebrew mouth. |
+| [2 Kings 4:29–35](https://www.mechon-mamre.org/p/pt/pt09b04.htm) and [Greek 4 Kingdoms](https://www.die-bibel.de/en/bible/LXX/2KI.4) | Elisha sends Gehazi with משענתי, my staff, τὴν βακτηρίαν μου. | At v. 31 the child gives no voice or response, קול / קשב, φωνή / ἀκρόασις. The child revives later when Elisha is present. The text leaves the cause of the first failure open. |
+
+Two lexical checks belong beside these scenes. [Gardiner S43](https://digitalmapsoftheancientworld.com/wp-content/uploads/2019/06/gardiner_signlist.pdf#page=74) depicts a walking stick and occurs in writing Egyptian md(w), staff, and the verb for speaking. A sign can supply sound without supplying the meaning of its picture. The [Akkadian glossary](https://oracc.museum.upenn.edu/saao/aebp/cbd/akk-x-neobab/A.html) gives amātu and the specific expression amat šarri, the king’s word. These are independent comparisons.
+
+### A name on a staff, a people over a heart
+
+In [Numbers 17:18](https://www.mechon-mamre.org/p/pt/pt0417.htm) Levi’s staff bears Aaron’s name. In [Exodus 28:21,29](https://www.mechon-mamre.org/p/pt/pt0228.htm) Aaron bears all twelve names. The relationship reverses when we ask what carries whom.
+
+| Stage | Source | Detail |
+|---|---|---|
+| Instructions | Exodus 28:9–12, 21, 36–38 | Two shoulder stones divide the names six and six. Twelve breastpiece stones carry a name each. A gold plate carries a dedication. All three use signet engraving as the craft model. |
+| Fabrication | [Exodus 39:6–7, 14, 30](https://www.mechon-mamre.org/p/pt/pt0239.htm) | The account repeats the technique as work completed. It does not describe stamping these stones into clay. |
+| Wearing | [Greek Exodus 28:21,29](https://www.die-bibel.de/en/bible/LXX/EXO.28) | γλυφαὶ σφραγίδων corresponds to signet engravings. Hebrew על לבו, over his heart, becomes ἐπὶ τοῦ στήθους, on the chest. The location survives while the organ changes. |
+
+### The craftsman’s vocabulary in Philo
+
+[Philo, On Flight and Finding §12](https://www.earlyjewishwritings.com/text/philo/book19.html) identifies the maker’s **λόγος** with the **σφραγίς** by which existing things receive form. [Greek text in comparison, table 12](https://openscience.ub.uni-mainz.de/server/api/core/bitstreams/fc4a785b-4a5d-4a75-b02a-2d550189af44/content#page=109). Greek Exodus gives us the same seal noun in a craft instruction. Philo uses the impression a seal can make to explain how form arises. This comparison does not require Philo to be commenting on Exodus 28 in §12.
+
+### Compare the clauses before translating “word”
+
+| Witness | Expression | Function |
+|---|---|---|
+| [Psalm 33:6](https://www.sefaria.org/Psalms.33.6?with=Targum) | בדבר יהוה | By the LORD’s word the heavens are made. Breath and mouth follow in the parallel line. |
+| [Aramaic rendering of Psalm 33:6](https://www.matsati.com/wp-content/uploads/2014/01/Tehillim-33-Part1-and-2.pdf) | במימרא in the opening text | The same compilation prints במליא in a later quotation. Retain the discrepancy pending an edition check. It is insufficient to assert an ancient manuscript variant. |
+| [Greek Psalm 32:6](https://www.die-bibel.de/en/bible/LXX/PSA.32) and [Latin](https://www.die-bibel.de/en/bible/VUL/PSA.32) | τῷ λόγῳ / verbo | The Greek heavens are established. Latin facti sunt expresses making. |
+| [John 1:1–3,14](https://www.die-bibel.de/en/bible/NA28/JHN.1), [Latin](https://www.die-bibel.de/en/bible/VUL/JHN.1), [Syriac 1:1](https://dukhrana.com/peshitta/analyze_verse.php?font=Estrangelo+Edessa&size=125%25&source=ubs&verse=John+1%3A1) | λόγος / Verbum / ܡܠܬܐ | The opening names the Word. Verse 3 speaks of creation through him and v. 14 of becoming flesh. |
+| [Quran 3:45](https://corpus.quran.com/wordbyword.jsp?chapter=3&verse=45) | بِكَلِمَةٍ مِنْهُ, a word from him | The next clause gives the name of the Messiah, Jesus son of Mary. This is a comparison of naming formulas across texts. |
+
+Two further routes keep speech and thought distinct. In [Corpus Hermeticum I.1–3](https://www.cambridge.org/core/books/abs/hermetica/corpus-hermeticum-i/A5163B0741264BF34F2555B8C2B9BE4A), Poimandres calls the pupil by name and asks what he wishes to hear, see, learn and know. Compare the prayer above where Greek logos corresponds in position to Latin ratio. [Al-Farabi’s analogy](https://plato.stanford.edu/archives/fall2024/entries/arabic-islamic-language/) compares grammar governing expressions with logic governing intelligibles. That is a philosophical comparison, separate from the Arabic vocabulary of the annunciation.
