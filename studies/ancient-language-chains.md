@@ -368,3 +368,51 @@ In [Numbers 17:18](https://www.mechon-mamre.org/p/pt/pt0417.htm) Levi’s staff 
 | [Quran 3:45](https://corpus.quran.com/wordbyword.jsp?chapter=3&verse=45) | بِكَلِمَةٍ مِنْهُ, a word from him | The next clause gives the name of the Messiah, Jesus son of Mary. This is a comparison of naming formulas across texts. |
 
 Two further routes keep speech and thought distinct. In [Corpus Hermeticum I.1–3](https://www.cambridge.org/core/books/abs/hermetica/corpus-hermeticum-i/A5163B0741264BF34F2555B8C2B9BE4A), Poimandres calls the pupil by name and asks what he wishes to hear, see, learn and know. Compare the prayer above where Greek logos corresponds in position to Latin ratio. [Al-Farabi’s analogy](https://plato.stanford.edu/archives/fall2024/entries/arabic-islamic-language/) compares grammar governing expressions with logic governing intelligibles. That is a philosophical comparison, separate from the Arabic vocabulary of the annunciation.
+
+
+## Whose image? Statue, successor, face and coin
+
+### Read the statue twice
+
+Return to [Hutton and Crouch, Appendix A, KAI 309, p. 250](https://carlylcrouch.net/wp-content/uploads/2025/12/hutton_crouch_hebai_vol7_no2_201-252.pdf#page=52). Read the Assyrian front and Old Aramaic back in the order of their aligned clauses. The direction of translation remains open.
+
+| Unit | Akkadian | Old Aramaic | Referent |
+|---|---|---|---|
+| B:1a | ṣalam | ṣlm | Image of the named ruler |
+| B:4a | qibīt pīšu | ʾmrt pmh | Utterance of his mouth, recalling the mouth in Genesis 41:40 |
+| B:5a | ṣalma šuāte | dmwtʾ zʾt | This statue |
+| B:9 | ṣalamšu | ṣlmh | His image, set up before Hadad |
+
+The Akkadian forms belong to ṣalmu. The Aramaic switches from ṣlm to dmwt and back to ṣlm for one object. Common reference here establishes overlap. It leaves open how the two terms function elsewhere. Compare the earlier name-preservation clause on this same monument.
+
+### When the image lives
+
+In [SAA 10 228, obverse 18–19, cited by Johnson, note 191](https://www.divlaw.uzh.ch/dam/jcr%3Afdbda831-078c-450f-b850-066c1e864b42/Johnson%2C%20Lawgiving%2C%20Manuscript%20Version.pdf#page=362), Adad-šumu-uṣur calls both the king and his father the image of Bēl. The father and son each represent the deity. Genesis 5 gives the father a different role, as the one his son resembles.
+
+| Passage | Hebrew | Greek | Latin |
+|---|---|---|---|
+| [Genesis 1:26](https://www.mechon-mamre.org/p/pt/pt0101.htm), humanity | בצלמנו כדמותנו, in our image, according to our likeness | [εἰκόνα / ὁμοίωσιν](https://www.die-bibel.de/en/bible/LXX/GEN.1) | [imaginem / similitudinem](https://www.die-bibel.de/en/bible/VUL/GEN.1) |
+| [Genesis 5:1](https://www.mechon-mamre.org/p/pt/pt0105.htm), humanity | בדמות אלהים, in the likeness of God | [εἰκόνα](https://www.die-bibel.de/en/bible/LXX/GEN.5) | [similitudinem](https://www.die-bibel.de/en/bible/VUL/GEN.5) |
+| Genesis 5:3, Seth | בדמותו כצלמו, in his likeness, according to his image | ἰδέαν / εἰκόνα | similitudinem / imaginem |
+
+Hebrew keeps the prepositions in place while exchanging the nouns. Greek gives three different equivalents for דמות across these rows. Latin keeps the same noun. Looking up Greek εἰκών alone would miss which Hebrew noun stands behind it in 5:1. Genesis 1:27 explicitly includes male and female in the creation statement. The Assyrian court letter concerns two kings. Direct literary dependence is unestablished.
+
+### A king makes an image and his own image changes
+
+[Daniel 3:1 and 3:19](https://www.mechon-mamre.org/p/pt/pt3403.htm) use Aramaic צלם for the gold image and for the appearance of Nebuchadnezzar’s face when the three refuse worship. [Theodotion’s Greek](https://thekoinebible.com/text/rahlfs/daniel-theodotion/03.html) distinguishes εἰκόνα from ὄψις. The repetition is audible in Aramaic. The text leaves the identity depicted by the gold image unspecified.
+
+### The coin and its reader
+
+[Mark 12:15–17](https://www.die-bibel.de/en/bible/NA28/MRK.12) asks about both εἰκών, portrait, and ἐπιγραφή, inscription. Inspect [Berlin Münzkabinett 18211337](https://ikmk.smb.museum/object?id=18211337), an illustrative denarius of Tiberius. The head and the legend TI CAESAR DIVI AVG F AVGVSTVS allow two checks on attribution. Mark identifies no surviving specimen.
+
+[Tertullian, On Idolatry 15](https://www.newadvent.org/fathers/0302.htm) supplies the interpretive step explicitly. Caesar’s image is carried by money, God’s by a human being. The two returns are the coin and oneself. Record this as reception of the saying. Mark does not state the second image comparison.
+
+### Distinguish what each term does
+
+| Witness | Expression | Relation |
+|---|---|---|
+| [Romans 5:14](https://www.die-bibel.de/en/bible/NA28/ROM.5) | τύπος | Adam as a pattern of the one to come |
+| [Hebrews 1:3](https://www.die-bibel.de/en/bible/NA28/HEB.1) and [Latin](https://www.die-bibel.de/en/bible/VUL/HEB.1) | χαρακτὴρ τῆς ὑποστάσεως / figura substantiae | The Son as imprint or expression of divine being. Compare the [range of χαρακτήρ](https://ntib.org/lexicon/greek/G5481.html) with Philo’s σφραγίς above. The tool and the impression are distinct roles in our comparison. |
+| [Quran 82:8](https://corpus.quran.com/translation.jsp?chapter=82&verse=8) | ṣūratin, form | The form in which a human is assembled. The verse leaves a divine likeness unstated. |
+
+For the next comparison, identify the maker, the bearer, the original represented and the response demanded. In Daniel the response at issue is worship. In Mark it is payment. Tertullian extends the question to whom the person belongs.
