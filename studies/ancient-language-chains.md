@@ -267,3 +267,35 @@ These witnesses support a comparison of vocabulary. They do not establish a shar
 | [Hebrews 10:16](https://www.die-bibel.de/en/bible/NA28/HEB.10) | Laws upon hearts | On mind |
 
 Two changes matter. Greek Jeremiah gives the less specific Hebrew “within them” a cognitive term. The second citation in Hebrews exchanges the two destinations. An index of words would miss the exchange. Record the verb, its object and its destination together, and mark the Hebrews passages as reuse of Jeremiah rather than two independent translations.
+
+
+## Egypt · When the listening heart becomes a witness
+
+Solomon wants a heart capable of hearing a case. In the Egyptian judgment scene, the heart is itself examined. Between these two uses, track who receives speech, who issues it and who records the result. These are comparisons across distinct works and periods. The bilingual controls come from the decree below.
+
+### Learning to hear
+
+In [Ptahhotep 534–541](https://livrepository.liverpool.ac.uk/3174534/1/501586.pdf#page=157), forms of **sḏm** make listening both an activity and the identity of the listener. Listen for the move from good hearing to good speech. [Papyrus section 16.7–9](https://en.mouseia.org/texts/ptahhotep/section-13) makes the heart responsible for whether its owner listens. The test comes afterward in what the listener does. Compare Saul’s account of whose voice he followed in 1 Samuel 15:24.
+
+For a separate lexical check on **jb**, see [TLA 96730, rḏi̯ (jb)](https://thesaurus-linguae-aegyptiae.de/lemma/96730?lang=en), turning the heart toward something. This is a dictionary example. It does not identify the Egyptian spelling behind every English rendering of “heart.”
+
+### The heart and the tongue
+
+[Memphite Theology, Shabaka Stone, §§53–55 and following](https://assets.press.princeton.edu/chapters/s9293.pdf#page=2) gives the senses an audience. Eyes, ears and nose report to the heart. The tongue announces its thought. In the account of Ptah, naming brings the gods into the story and command extends to the movements of limbs and the work of craftspeople. Compare Deuteronomy 29:3 above. There the faculties appear side by side. Here the text specifies who reports to whom.
+
+Keep **ḥkꜣ** as a distinct comparison. In [Coffin Texts 261, University of Chicago discussion](https://isac.uchicago.edu/sites/default/files/uploads/shared/N_and_N/nn252.pdf#page=19), the reciter speaks in the person of Heka, divine magic. Ask whose identity the recitation confers before equating a ritual utterance with a creator's command.
+
+### Evidence and verdict
+
+In [Ani’s judgment scene](https://smarthistory.org/reframing-art-history/ancient-egyptian-religious-life-and-afterlife/), Anubis oversees the balance, the feather of **mꜣꜥt** supplies the standard of truth and order, and Thoth records the verdict. A separate object, [Manhata’s heart-shaped amulet at the Met](https://www.metmuseum.org/art/collection/search/547646), takes the place usually occupied by a scarab. The museum explains the purpose of Spell 30B. The deceased asks the heart to refrain from testifying against its owner. The scene and petition give two different roles to the heart, something weighed and someone addressed.
+
+### Rosetta Stone · Which equivalents actually occur?
+
+| Digital Rosetta Stone passage | Egyptian | Greek | Comparison |
+|---|---|---|---|
+| [HDG 20](https://ugarit.ialigner.com/text.php?id=25704), justice for people | Demotic pꜣ hp | τὸ δίκαιον | What the king administers. The hieroglyphic column has a gap here. This row cannot supply a translation of mꜣꜥt. |
+| Same clause, divine model | Ḏḥw.tj, Thoth | Ἑρμῆς, Hermes | Both versions invoke a god as the model for royal justice. |
+| Same clause, epithet | pꜣ-ꜥꜣ pꜣ-ꜥꜣ | ὁ μέγας καὶ μέγας | Two expressions of greatness on each side. Count the repetitions before comparing later titles. |
+| [HDG 36](https://ugarit.ialigner.com/text.php?id=25720), naming a royal image | Hieroglyphic kꜣ.tw rn=f, Demotic mtw=w ḏd n=f | ἣ προσονομασθήσεται | The noun **rn**, name, appears within an act Greek conveys by a verb. |
+
+The strongest connection back to kingship runs through Thoth. He records a judgment in the funerary scene and supplies the king’s example in the decree. Only the decree gives a direct Egyptian–Greek name pairing. A separate witness is needed to connect its doubled epithet to the triple title Trismegistus.
