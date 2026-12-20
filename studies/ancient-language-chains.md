@@ -217,3 +217,53 @@ The phrase that authorizes Samuel to grant kingship returns in Saul’s account 
 ### Check against the two languages at Ugarit
 
 The [Ugaritic glossary](https://oracc.museum.upenn.edu/aemw/ugarit/cbd/uga/SH.html) lists five instances of šmʿ under “hear.” The [Akkadian glossary for Ugarit](https://oracc.museum.upenn.edu/aemw/ugarit/cbd/akk-x-mbperi/x000003230.html) distinguishes hearing from obeying under šemû, assigning five of 36 occurrences to obedience. These are corpus-specific lexical comparisons. Neither entry establishes a shared coronation formula. For each new passage record the speaker, listener, audible evidence and resulting action separately.
+
+
+## From the ear to the heart
+
+What faculty does Solomon ask for? Follow the verbs that accompany the noun. In 1 Kings 3:9 the king needs to hear a case, distinguish good from evil and judge his people.
+
+| Witness | Expression | What the wording brings out |
+|---|---|---|
+| [Hebrew 1 Kings 3:9](https://www.mechon-mamre.org/p/pt/pt09a03.htm) | לב שמע, lēḇ šōmēaʿ | A heart listening. The participle continues Samuel’s verb שמע. |
+| [Greek 3 Kingdoms 3:9](https://www.die-bibel.de/en/bible/LXX/1KI.3) | καρδίαν ἀκούειν | A heart to hear. The next infinitive adds judging or distinguishing. |
+| [Latin 1 Kings 3:9](https://www.die-bibel.de/en/bible/VUL/1KI.3) | cor docile | A teachable heart. The next clauses retain judging and discerning. |
+
+The case of the two women in verses 16–28 tests this request. Both make claims the king cannot verify by hearing them repeated. His proposed division of the child elicits a response that distinguishes the claimants.
+
+### Greek καρδία connects two source languages
+
+[Aramaic Daniel 2:30](https://www.mechon-mamre.org/p/pt/pt3402.htm) has רעיוני לבבך, the thoughts of your heart. [Theodotion’s Greek](https://thekoinebible.com/text/rahlfs/daniel-theodotion/02.html) has διαλογισμοὺς τῆς καρδίας σου. Solomon seeks to understand other people’s claims. Daniel explains how a king comes to know his own thoughts. The two Greek renderings give independent points of comparison for Hebrew לב and Aramaic לבב.
+
+### What can the heart do?
+
+[Deuteronomy 29:3](https://www.mechon-mamre.org/p/pt/pt0529.htm) (29:4 in many English editions) separates three capacities. [Greek 29:3](https://www.die-bibel.de/en/bible/LXX/DEU.29) retains the distribution.
+
+| Faculty | Hebrew | Greek |
+|---|---|---|
+| Heart to know | לב לדעת | καρδίαν εἰδέναι |
+| Eyes to see | עינים לראות | ὀφθαλμοὺς βλέπειν |
+| Ears to hear | אזנים לשמע | ὦτα ἀκούειν |
+
+Solomon’s phrase joins the first organ to the third action. Compare [Quran 22:46](https://corpus.quran.com/wordbyword.jsp?chapter=22&verse=46), where hearts (qulūb) reason and ears hear (yasmaʿūna). Blindness is then attributed to hearts. This is a functional comparison across texts. The Arabic consonantal comparison with l-b-b belongs under [albāb, understanding, e.g. 2:179](https://corpus.quran.com/qurandictionary.jsp?q=lbb). Keep q-l-b and l-b-b separate.
+
+### Before the biblical translations
+
+| Evidence | Reading | What it supports |
+|---|---|---|
+| [Sumerian lexical entry](https://oracc.museum.upenn.edu/epsd2/emesal/cbd/sux-x-emesal/SH.html) | šag, heart, with Akkadian libbu | Lexical equivalence across languages |
+| [Middle Assyrian at Ugarit](https://oracc.museum.upenn.edu/aemw/ugarit/cbd/akk-x-midass/L.html) | ŠA₃-ia read libbiya, my heart | The written sign and the spoken stem can differ |
+| [Schniedewind and Hunt, Ugaritic primer](https://e-learning.tsu.ge/pluginfile.php/5817/mod_resource/content/0/Ugaritic_language_-_William_M._Schneidewind.pdf#page=181) | lb, heart | Ugaritic consonantal spelling. The supplied vowels are a reconstruction. |
+
+These witnesses support a comparison of vocabulary. They do not establish a shared royal formula.
+
+### What gets written where?
+
+| Passage in linked edition | What is given or placed | Where it is written |
+|---|---|---|
+| [Hebrew Jeremiah 31:32](https://www.mechon-mamre.org/p/pt/pt1131.htm), often 31:33 | My instruction, within them (בקרבם) | On their heart (על לבם) |
+| [Greek Jeremiah 38:33](https://thekoinebible.com/text/rahlfs/jeremiah/38.html) | My laws, into their mind (διάνοια) | On their hearts (καρδία) |
+| [Hebrews 8:10](https://www.die-bibel.de/en/bible/NA28/HEB.8) | Laws into mind | On hearts |
+| [Hebrews 10:16](https://www.die-bibel.de/en/bible/NA28/HEB.10) | Laws upon hearts | On mind |
+
+Two changes matter. Greek Jeremiah gives the less specific Hebrew “within them” a cognitive term. The second citation in Hebrews exchanges the two destinations. An index of words would miss the exchange. Record the verb, its object and its destination together, and mark the Hebrews passages as reuse of Jeremiah rather than two independent translations.
