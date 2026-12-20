@@ -199,3 +199,21 @@ The sharpest distinction at [Tell Fekheriye](https://carlylcrouch.net/wp-content
 In Numbers 6 the priests place the divine name on Israel. Align the words before looking up the verse number. The Hebrew clause follows the blessing at 6:27 and the linked Greek text places it before the blessing at 6:23. Neither specifies a forehead. Revelation 7 and 14 supply an internal comparison where the location and the number of people recur. Only the latter passage identifies the written names.
 
 A useful next question comes from [1 Kings 8:29](https://www.mechon-mamre.org/p/pt/pt09a08.htm). If the name is at the house, where is the prayer heard? Track the location of the name, the direction of prayer and the place of hearing separately in verses 27–30.
+
+
+## Whose voice does the king hear?
+
+[Hannah’s explanation](https://www.mechon-mamre.org/p/pt/pt08a01.htm) in 1 Samuel 1:20 turns on שאל, “ask.” Keep that wordplay separate from [the proposed derivation of Samuel from šēm and El](https://classic.net.bible.org/passage.php?passage=1Sa+1%3A20). The following comparison holds whichever etymology one adopts.
+
+| Passage | Listener | What the listener does |
+|---|---|---|
+| [1 Samuel 8:9, 22](https://www.mechon-mamre.org/p/pt/pt08a08.htm) | Samuel | Twice God tells him שמע בקולם, “heed their voice.” He must warn the people and grant them a king. |
+| [15:1, 13–14](https://www.mechon-mamre.org/p/pt/pt08a15.htm) | Saul, then Samuel | Samuel recalls Saul’s anointing and tells him to heed God’s voice. Saul claims compliance. Samuel hears the livestock that should have been destroyed. |
+| [15:19–24, 28](https://www.mechon-mamre.org/p/pt/pt08a15.htm) | Saul | Saul first claims he heeded God. Then he admits ואשמע בקולם, “I heeded their voice,” out of fear of the people. Samuel announces the transfer of the kingdom. |
+| [16:12–13](https://www.mechon-mamre.org/p/pt/pt08a16.htm) | Samuel | On receiving the command, Samuel anoints David. |
+
+The phrase that authorizes Samuel to grant kingship returns in Saul’s account of losing it. Between the two uses, the animals give the reader something audible to test Saul’s claim against. Hebrew קול can designate both a speaking voice and an animal sound. The issue is whose instruction governs each act.
+
+### Check against the two languages at Ugarit
+
+The [Ugaritic glossary](https://oracc.museum.upenn.edu/aemw/ugarit/cbd/uga/SH.html) lists five instances of šmʿ under “hear.” The [Akkadian glossary for Ugarit](https://oracc.museum.upenn.edu/aemw/ugarit/cbd/akk-x-mbperi/x000003230.html) distinguishes hearing from obeying under šemû, assigning five of 36 occurrences to obedience. These are corpus-specific lexical comparisons. Neither entry establishes a shared coronation formula. For each new passage record the speaker, listener, audible evidence and resulting action separately.
