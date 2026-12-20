@@ -540,3 +540,50 @@ For each new passage record the claim, the person whose interests are at stake, 
 | Can the claimant and the person entering the water be merged? | No. ARM XXVI 249 separates rulers from deputies. |
 | Does switching the interpretation of 80 change the concession? | No. It changes the object measured. |
 | Does erasure always undo a claim? | No. Numbers 5 requires it as part of the procedure. |
+
+
+## Daniel 5 · Can a total identify the inscription?
+
+In the Mari dispute the number 80 survives while its referent changes. Daniel poses the reverse problem. We can recognize plausible units while their number and order vary across witnesses. Preserve the order before adding anything.
+
+### The hand and the balance
+
+In [Aramaic Daniel 5:23–28](https://www.mechon-mamre.org/p/pt/pt3405.htm), the king’s breath is in God’s hand in v. 23. A hand is sent to write in v. 24. Verse 25 gives four written tokens, מנא מנא תקל ופרסין. Verses 26–28 interpret three headings, מנא, תקל and פרס. The shift to a singular final heading makes the sound play with Persia especially clear.
+
+| Heading | Proposed weight | Who or what undergoes the action? |
+|---|---|---|
+| Mene | Mina | God numbers the kingdom and brings it to an end. |
+| Tekel | Shekel | The king himself is weighed and found deficient. |
+| Peres | Half, often taken as half a mina | The kingdom is divided and given to Media and Persia. Compare פרס, the heading, פריסת, divided, and ופרס, and Persia. |
+
+The change of subject matters. The kingdom frames the king’s personal evaluation. The [Theodotion text](https://thekoinebible.com/text/rahlfs/daniel-theodotion/05.html) uses feminine ὑστεροῦσα in v. 27, which fits βασιλεία, kingdom. The [Latin](https://vulgate.org/ot/daniel_5.htm) has inventus es, addressing the man. A translation can preserve the balance while changing what appears on it.
+
+### The lexicon and the order
+
+[WiBiLex, §§2–3](https://www.die-bibel.de/ressourcen/wibilex/altes-testament/mene-tekel-uparsin) compares Sumerian mana, Akkadian manû and Hebrew מנה for the mina, and Akkadian šiqlu, Hebrew שקל and Aramaic תקל for the shekel. It also compares Akkadian parāsu, to separate. For the interaction of weight names and verbal interpretation see [Wordplay in Ancient Near Eastern Texts](https://www.sbl-site.org/wp-content/uploads/2024/12/9780884144762_OA.pdf#page=224).
+
+| Witness | Sequence | Test under one half-mina for a singular Peres |
+|---|---|---|
+| Masoretic Aramaic 5:25 | Mene, Mene, Tekel, u-Parsin | A repeated first term and plural final form need separate decisions. |
+| Old Greek summary prologue, reported in WiBiLex §2 | μανη φαρες θεκελ | Mina, half-mina, shekel. Strictly descending at both standards. The prologue supplies its own interpretation. There is no matching Old Greek v. 25. |
+| Theodotion 5:25 | μανη θεκελ φαρες | Mina, shekel, half-mina. Falls then rises. |
+| Latin 5:25, linked edition | mane thecel fares | Same ordering as Theodotion. |
+
+### Test the unit and the count independently
+
+[Hebrew Ezekiel 45:12](https://www.mechon-mamre.org/p/pt/pt1245.htm) gives 20 + 25 + 15 = 60 shekels. [Greek Ezekiel 45:12](https://www.die-bibel.de/en/bible/LXX/EZK.45) explicitly gives 50. The [Met’s Old Babylonian weight entry](https://www.metmuseum.org/art/collection/search/327369) independently describes the 60-shekel system. These are comparison standards. Daniel specifies neither a conversion nor a command to sum.
+
+Let U be shekels per mina, M the number of full minas counted and H the number of half-minas counted. Keep one shekel for Tekel. The conditional total in shekels is **U × (M + H/2) + 1**.
+
+| M | H | U = 50 | U = 60 |
+|---:|---:|---:|---:|
+| 1 | 1 | 76 | 91 |
+| 1 | 2 | 101 | 121 |
+| 2 | 1 | 126 | 151 |
+| 2 | 2 | 151 | 181 |
+
+These four rows are sensitivity tests, not four attested inscriptions. Counting the repeated Mene twice assumes both tokens denote quantities. One interpretation takes a repetition as a confirmation of counting. Treating Parsin as exactly two halves follows a proposed dual reading. The plural alone fixes no precise count. The two-mina, one-half row deliberately mixes assumptions as a control.
+
+**Two checks for future work.** First, 151 occurs for both (M,H,U) = (2,1,60) and (2,2,50). A matching sum cannot recover which assumptions produced it. Second, the Old Greek prologue and Theodotion give identical sums at a fixed standard under the first row, yet only the former descends. Keep a separate record of token order, grammatical number, unit, operation and grammatical subject. The descending sequence is an observation about that reading, not evidence of translator intent.
+
+**What survives.** The Aramaic explanation moves from kingdom to king to kingdom. The final root associates the act of division with a recipient. No unique weight total, timetable or allocation of historical reigns follows from the wording.
