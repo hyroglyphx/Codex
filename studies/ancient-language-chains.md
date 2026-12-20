@@ -299,3 +299,32 @@ In [Ani’s judgment scene](https://smarthistory.org/reframing-art-history/ancie
 | [HDG 36](https://ugarit.ialigner.com/text.php?id=25720), naming a royal image | Hieroglyphic kꜣ.tw rn=f, Demotic mtw=w ḏd n=f | ἣ προσονομασθήσεται | The noun **rn**, name, appears within an act Greek conveys by a verb. |
 
 The strongest connection back to kingship runs through Thoth. He records a judgment in the funerary scene and supplies the king’s example in the decree. Only the decree gives a direct Egyptian–Greek name pairing. A separate witness is needed to connect its doubled epithet to the triple title Trismegistus.
+
+
+## When a divine title becomes a teacher’s name
+
+[Christian H. Bull, The Tradition of Hermes Trismegistus, §§2.1–2.2](https://attfinnasanningen.se/dokument_offentligt/books/mystery_school/hermetic_philosofy/the%20tradition%20of%20hermes%20trismegistus%20-%20christian%20h%20bull.pdf#page=51) supplies a check on the sequence suggested above. Compare what each source asks its audience to do with the name.
+
+| Witness | Form or role | Evidentiary limit |
+|---|---|---|
+| Flinders-Petrie papyrus, third century BCE | Thoth receives five expressions of greatness in Bull’s account following Ritner. | A higher count already occurs before the Rosetta decree. |
+| Rosetta decree, 196 BCE, HDG 20 | Twice great. The king administers justice like the god. | A parallel clause in a single decree. |
+| Archive of Hor, Saqqara, second century BCE | Demotic Ḏḥwty pꜣ ꜥꜣ pꜣ ꜥꜣ pꜣ ꜥꜣ. Greek μέγιστος καὶ μέγιστος θεός μεγάλος Ἑρμῆς. | Separate ostraca in one archive. Greek uses two superlatives and a positive adjective. See Bull notes 6–7 citing Ray, The Archive of Ḥor, p. 15, and Skeat and Turner, JEA 54, pp. 202–204. |
+| Thrasyllus, Pinax, early first century CE, reported in Bull §2.2 | Hermes Trismegistus is cited on how to name and assess the twelve divisions of a natal chart. | Evidence for attribution of technical teaching. It does not date all texts bearing his name. |
+| [Nag Hammadi VI,6, Discourse on the Eighth and Ninth](https://newensign.com/wp-content/uploads/2020/06/The-Discourse-on-the-Eighth-and-Ninth.pdf) | A pupil addresses Hermes as father and Trismegistus. The teacher instructs him to inscribe the teaching for a temple at Diospolis. | The surviving witness is Coptic. The dialogue describes hieroglyphic writing on stone. That instruction alone cannot establish an earlier stone exemplar. |
+
+### One prayer across three settings
+
+[Dylan M. Burns, discussion of the Asclepius](https://pure.uva.nl/ws/files/74932605/Burns_Middle_Platonic_Fate_in_the_Asclepius_Nock_volume_offprint_.pdf#page=7) identifies the prayer in Greek PGM III.591–609, Coptic Nag Hammadi VI,7 and Latin Asclepius 41. The Coptic prayer follows the Discourse as a separate work. Compare each gift with the action it enables. This aligns parallel versions without assuming any surviving copy was translated from another surviving copy.
+
+| Position | [Greek PGM III, around line 597](https://theemeraldtablet.com/books/preisendanz-pgm-1928/p-iii/) | [Coptic VI,7 in English translation](https://kg.vkk.nl/lcis/scriptures/gnostic/naghammadi/texts/prayerofthanksgiving.html) | [Latin Asclepius 41](https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AlatinLit%3Astoa0030p.stoa001.nd-dlc-lat1%3A1.41/) |
+|---|---|---|---|
+| 1 | νοῦν, to apprehend | Mind, to understand | sensu, to know |
+| 2 | λόγον, to invoke (ἐπικαλέσωμεν) | Speech, to expound | ratione, to trace by conjectures (suspicionibus indagemus) |
+| 3 | γνῶσιν, to recognize | Knowledge, to know | intellegentia in the list, then cognitione, to rejoice in knowing |
+
+The middle position is the revealing one. Invoking someone, explaining someone and reasoning toward knowledge of someone are different acts. Preserve the accompanying verb when indexing logos and ratio. The Latin text also changes its third noun between the list and explanation. The Coptic column records a translator’s interpretation, pending a check of the original wording.
+
+### A scribe gives a reason for selection
+
+The note printed after VI,7 describes receiving many discourses and worrying that the recipients already had copies. It furnishes evidence of an editor’s concern about duplication. The voice in this note should be distinguished from the teacher who commands inscription in VI,6. One explains why a text should be preserved, the other why a text might go uncopied.
