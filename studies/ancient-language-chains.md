@@ -416,3 +416,42 @@ Hebrew keeps the prepositions in place while exchanging the nouns. Greek gives t
 | [Quran 82:8](https://corpus.quran.com/translation.jsp?chapter=82&verse=8) | ṣūratin, form | The form in which a human is assembled. The verse leaves a divine likeness unstated. |
 
 For the next comparison, identify the maker, the bearer, the original represented and the response demanded. In Daniel the response at issue is worship. In Mark it is payment. Tertullian extends the question to whom the person belongs.
+
+
+## What changes when the image receives breath?
+
+### The rods return after the bones
+
+Read [Ezekiel 37](https://www.mechon-mamre.org/p/pt/pt1237.htm) through verse 24. The prophet performs two acts in succession. Each brings separated parts together. The text explains both.
+
+| Verses | What is brought together | What remains to happen |
+|---|---|---|
+| 4–8 | Bones join, then sinews, flesh and skin cover them. | The bodies have no breath. |
+| 9–14 | The prophet addresses the breath. It enters and the multitude stands. | Verse 11 identifies the bones as the whole house of Israel. Verse 14 promises God’s spirit and settlement in the land. |
+| 16–20 | The prophet writes for Judah and Joseph on separate sticks and joins them. | Compare “your hand” in v. 17 with “my hand” in v. 19. The prophet holds the inscribed pieces in view in v. 20. |
+| 21–24 | Two kingdoms become one nation. | One king and one shepherd govern the reunited people. |
+
+The [Greek Ezekiel 37:16–17](https://www.die-bibel.de/en/bible/LXX/EZK.37) uses ῥάβδος for Hebrew עץ, wood or stick. [Greek Numbers 17:17–18](https://www.die-bibel.de/en/bible/LXX/NUM.17) uses the same noun for [Hebrew מטה](https://www.mechon-mamre.org/p/pt/pt0417.htm). A Greek search connects two Hebrew terms. In Numbers separate names allow the selection of one staff. In Ezekiel separate inscriptions make the joining of two groups intelligible.
+
+### Track the action separately from the substance
+
+| Witness | Action and recipient | Result |
+|---|---|---|
+| [Genesis 2:7](https://www.mechon-mamre.org/p/pt/pt0102.htm) | God breathes נשמת חיים into the human’s nostrils. | The human becomes נפש חיה, a living being. |
+| [Greek Genesis 2:7](https://www.die-bibel.de/en/bible/LXX/GEN.2) and [Latin](https://www.die-bibel.de/en/bible/VUL/GEN.2) | ἐνεφύσησεν, breathed into the face. The gift is πνοὴν ζωῆς / spiraculum vitae. | ψυχὴν ζῶσαν / animam viventem. Keep what is given distinct from what the human becomes. |
+| [Onkelos Genesis 2:7](https://www.sefaria.org/Onkelos_Genesis.2.7) | The Aramaic retains נשמתא דחיי, breath of life. | לרוח ממללא, a speaking spirit. The translation makes speech explicit. |
+| Ezekiel 37:9 | רוח carries the senses wind and breath. Greek ἐμφύσησον is an imperative of the verb in Greek Genesis 2:7. | The slain live. |
+| [John 20:21–22](https://www.die-bibel.de/en/bible/NA28/JHN.20) | After sending the disciples, Jesus breathes, ἐνεφύσησεν, the same form as in Greek Genesis. | He tells them to receive πνεῦμα ἅγιον, Holy Spirit. |
+| [Quran 15:29](https://corpus.quran.com/wordbyword.jsp?chapter=15&verse=29) and [3:49](https://corpus.quran.com/wordbyword.jsp?chapter=3&verse=49) | Compare nafakhtu and fa-anfukhu, forms of n-f-kh. The first mentions rūḥī, my spirit. In the second Jesus breathes into a clay bird form. | The second becomes a bird by God’s permission. The shared verb permits comparison while the agents and recipients differ. |
+
+### Opening a mouth and testing what it can do
+
+[Sumerian zi](https://oracc.museum.upenn.edu/epsd2/cbd/sux/o0042682.html) has life, throat and breath senses. [Akkadian napištu](https://oracc.museum.upenn.edu/adsd/cbd/akk/x000003800.html) can be written with ZI, here ZI-ti₃-ku-nu. [Egyptian ṯꜣw](https://thesaurus-linguae-aegyptiae.de/sentence/token/IBUBdW7cpRoqxUzuqtU0bC6MyB8) covers air, wind and breath. These lexical entries do not establish the wording of a particular ritual.
+
+- **Mesopotamia.** Distinguish mīs pî, washing the mouth, from pīt pî, opening it. [An incantation quoted in the ritual literature](https://cris.unibo.it/retrieve/79691de9-e512-4d19-b66c-eda8cb696fd4/683-162-PB.pdf#page=32) identifies the capacities at issue through incense, food and water. Do not infer speech from the name of the rite alone.
+- **Egypt.** [UCL’s account](https://www.ucl.ac.uk/museums-static/digitalegypt/religion/wpr.html) describes ritual implements touching mouth and eyes on statues and coffins to enable a spirit to eat, drink, breathe and see.
+- **Biblical critique.** [Psalm 135:15–18](https://www.mechon-mamre.org/p/pt/pt26d5.htm) and [Greek 134:15–18](https://www.die-bibel.de/en/bible/LXX/PSA.134) deny speech and breath to crafted idols. In [Daniel 5:23](https://www.mechon-mamre.org/p/pt/pt3405.htm) the king praises gods unable to perceive while his own breath, נשמתך, is in God’s hand.
+- **Hermetic dialogue.** [Nag Hammadi VI,8, English translation](https://www.studylight.org/historical-writings/nag-hammadi/asclepius.html) reverses the direction of likeness. God forms the inner human in his image, then humans fashion gods in theirs. Hermes appeals to breath, prophecy, sickness and healing. Compare the [Latin Asclepius passage](https://wrap.warwick.ac.uk/id/eprint/4522/1/WRAP_THESIS_Mitchell_2000.pdf#page=20), statuas animatas sensu et spiritu plenas. These are claims made in the dialogue.
+- **Revelation.** In [13:14–17](https://www.die-bibel.de/en/bible/NA28/REV.13), people make the image and the second beast receives permission to give it πνεῦμα. The image speaks and causes those refusing worship to be killed. [Latin 13:15](https://www.die-bibel.de/en/bible/VUL/REV.13) has spiritum imagini. The following verses turn to a mark, χάραγμα, governing access to trade. Compare the different wording of [7:3](https://www.die-bibel.de/en/bible/NA28/REV.7), σφραγίσωμεν, let us seal.
+
+The sources disagree about what images can do and what response they deserve. In Revelation the image’s ability to speak makes its demands dangerous. The narrative separates the ability to issue a command from the right to be obeyed. This is a comparison of actions across texts, without a proposed chain of ritual borrowing.
