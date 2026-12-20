@@ -455,3 +455,38 @@ The [Greek Ezekiel 37:16–17](https://www.die-bibel.de/en/bible/LXX/EZK.37) use
 - **Revelation.** In [13:14–17](https://www.die-bibel.de/en/bible/NA28/REV.13), people make the image and the second beast receives permission to give it πνεῦμα. The image speaks and causes those refusing worship to be killed. [Latin 13:15](https://www.die-bibel.de/en/bible/VUL/REV.13) has spiritum imagini. The following verses turn to a mark, χάραγμα, governing access to trade. Compare the different wording of [7:3](https://www.die-bibel.de/en/bible/NA28/REV.7), σφραγίσωμεν, let us seal.
 
 The sources disagree about what images can do and what response they deserve. In Revelation the image’s ability to speak makes its demands dangerous. The narrative separates the ability to issue a command from the right to be obeyed. This is a comparison of actions across texts, without a proposed chain of ritual borrowing.
+
+
+## At Mankisum · A threat, a copy and a crossing
+
+The midpoint of HamuraBee.txt preserves a useful lead. Search for “The cities of Eshnunna that you hold”. The closest English parallel is [Marc Van De Mieroop, King Hammurabi of Babylon, ch. 2, pp. 18–19 and notes 4–8](https://www.academia.edu/44650748/King_Hammurabi_of_Babylon). The transcript joins quotations that have different archival references.
+
+### Who is speaking?
+
+The Elamite ruler Siwe-palar-huppak, styled sukkal in this report, addresses Hammurabi of Babylon. Yasîm-Dagan, commander of Mari troops at Ešnunna, reports the ultimatum to Zimri-Lim. He says a copy reached him, Atamrum and military commanders. The surviving chain matters. The first-person speaker threatening invasion is embedded in someone else’s report.
+
+| Question | Witness | What it establishes |
+|---|---|---|
+| What was threatened? | [A.3618, reverse 19′–31′, Charpin 1999, p. 122 n. 37](https://www.digitorient.com/wp/wp-content/uploads/2006/10/CHARPIN%201999%20CDOG%202.pdf#page=12) and [Sasson 2014, n. 13](https://cdn.vanderbilt.edu/vu-my/wp-content/uploads/sites/240/2019/04/14092623/Sasson-2014-casus-belli-AOAT-401.pdf#page=7) | Release the cities of Ešnunna and submit personally, or face raids and a crossing at Mankisum. |
+| Where is the demand for troops against Larsa? | ARM XXVI/2 362, lines 5–10, reply 12–14, cited by Van De Mieroop | A different archival witness. The transcript’s “later on in the same letter” overstates what the citations establish about the original communications. |
+| Who compared messages? | ARM XXVI/2 362, lines 25–37 | Yarim-Addu reports that Rīm-Sîn and Hammurabi exchanged the tablets each had received. Keep this exchange distinct from the copy reported by Yasîm-Dagan. |
+| Did the army cross? | [Wolfgang Heimpel, Letters to the King of Mari, discussion of ARM XXVII 140, pp. 101–102](https://www.academia.edu/125767219/Letters_to_the_King_of_Mari) | Zimri-Addu reports the Elamite army across the Tigris at Mankisum and encamped. The ruler’s personal presence remains unverified. The precise site is uncertain. |
+
+### Read the threat at word level
+
+The following are excerpts from Charpin’s printed transliteration. Consult the page for line breaks, editorial marks and restorations.
+
+| A.3618 | Form | What changes in translation |
+|---|---|---|
+| 22′–23′ | ki-ša-ad-ka / a-na ni-ri-ia šu-ri-ib | Your neck, my yoke. The cities are released, the addressee submits. The video’s English shifts the yoke onto the cities. |
+| 24′ | iš-tu ma-an-ki-… | Charpin and Sasson read movement from Mankisum. Van De Mieroop has movement toward it. Both locate the intended crossing there. |
+| 25′–26′ | i-ib-bi-ra-am / e-eb-bi-ir-ma | The army crosses, then the ruler says he himself will cross. The two forms of [ebēru, to cross](https://www.abualsoof.com/INP/Upload/pdf/Dictionary_of_Akkadian_language.pdf#page=46) change the subject. The Tigris is identified by the historical context. |
+| 28′ | me-ḫe-er ṭup-pi-im | The copy of the tablet explains how the reporter knows the threat. |
+
+### Three comparisons to keep separate
+
+- [Joshua 1:2](https://www.mechon-mamre.org/p/pt/pt0601.htm) has עֲבֹר, cross, and [Greek διάβηθι](https://www.die-bibel.de/en/bible/LXX/JOS.1). The successor and the people are to cross together.
+- [Jeremiah 27:12](https://www.mechon-mamre.org/p/pt/pt1127.htm) asks Judah’s king and his people to bring their necks under Babylon’s yoke. The reversal is political. Babylon now occupies the position Elam claimed over Hammurabi.
+- [Isaiah 8:7–8](https://www.mechon-mamre.org/p/pt/pt1008.htm) presents the invading Assyrian king as the river itself. The flood passes through Judah and reaches the neck. [Greek Isaiah](https://www.die-bibel.de/en/bible/LXX/ISA.8) preserves the royal river in v. 7 but v. 8 speaks of raising a head and a camp filling the land. A search for neck alone misses the parallel.
+
+These comparisons distinguish a crossing verb, a submission formula and a prophetic metaphor. They do not establish literary borrowing.
