@@ -699,3 +699,75 @@ return {rows,coverage,raw,collapsed,dropA8: [summary(noA8.concat(b)),test(noA8,b
 ```
 
 </details>
+
+
+## Linear A · What follows a label when the list changes order?
+
+Hagia Triada, selected accounting texts. Conventional readings serve as identifiers. These are retrospective tests on published transcriptions. The arithmetic checks the proposed grouping. It cannot establish spoken forms or the direction of a transfer.
+
+### HT 9 · Match by sign before comparing quantity
+
+[Face a](https://lineara.eu/documents/HT-9a/) and [face b](https://lineara.eu/documents/HT-9b/) each have seven numbered entries. The table omits AB on shared sign numbers and keeps A-only numbers explicit. AROM is retained as an adjacent sign without deciding whether it belongs to the label.
+
+| Sign group | Conventional label | a position and quantity | b position and quantity |
+|---|---|---|---|
+| 03-45 | PA-DE | 1 → 5 + X | 1 → 3 |
+| A306-69 | *306-TU | 2 → 10 | 3 → 8 |
+| 07-06-10 | DI-NA-U | 3 → 4 | 7 → 4 |
+| 78-50 | QE-PU | 4 → 2 | 5 → 2 |
+| A324-07-60 | *324-DI-RA | 5 → 2 + J | 4 → 2 |
+| 59-28 + 123 | TA-I + AROM | 6 → 2 + J | 6 → 2 |
+| 08-26 | A-RU | 7 → 4 + E | absent |
+| 08-41 | A-SI | absent | 2 → 3 |
+
+Six matches by sequence, only two by row position. DI-NA-U moves from third to last while keeping 4. QE-PU keeps 2. The two entries carrying an extra J on a both have 2 on b. This is an internal parallel list. Different headings leave the units and transaction types open. Neither the two unmatched labels nor the two sides can be treated as translations. A repeated label need not identify a particular person.
+
+### Does KU-RO (AB81-02) count entries or sum quantities?
+
+| Selected block | Quantities | Written result | Discriminates? |
+|---|---|---|---|
+| [HT 88](https://lineara.eu/documents/HT-88/), lines 3–5 | six ones | 6 | No |
+| [HT 94b](https://lineara.eu/documents/HT-94b/), lines 1–3 | five ones | 5 | No |
+| [HT 117a](https://lineara.eu/documents/HT-117a/), lines 1–6 | ten ones | 10 | No |
+| HT 9b, lines 2–6 | 3 + 3 + 8 + 2 + 2 + 2 + 4 | 24 | Yes |
+| [HT 85a](https://lineara.eu/documents/HT-85a/), lines 2–6 | 12 + 12 + 6 + 24 + 5 + 3 + 4 | 66 with uncertainty in the total line | Yes, conditional on reading |
+
+The first three blocks include KI-RO in their headings. Earlier quantities on HT 88 and subsequent entries on HT 94b and HT 117a fall outside these blocks. The two seven-entry lists distinguish summation from row count. The three unit lists help locate boundaries. Calling KI-RO a deficit requires a separate test. [Ruth Palmer, 1995](https://electronicsandbooks.com/edt/manual/Magazine/A/Aegaeum%20US/Aegaeum%2012%20%281995%29.%20Politeia.%20Society%20and%20State%20in%20the%20Aegean%20Bronze%20Age/Palmer.pdf#page=4) discusses the limits of comparison with Mycenaean Greek o-pe-ro.
+
+### A larger scope on HT 122
+
+[Face a, line 8](https://lineara.eu/documents/HT-122a/) ends KU-RO 31, KU-DA 1. [Face b, lines 5–6](https://lineara.eu/documents/HT-122b/) ends KU-RO 65, PO-TO-KU-RO 97. Taking the damaged lists' written subtotals as inputs gives 96. Including the separate unit produces 97, as [previously observed](https://www.geography.tsu.ge/index.php/linguistics/article/download/11364/11664/21519#page=10). This supports a grand total here. The subtotal inputs remain unverified and KU-DA remains untranslated.
+
+### Preserve the residual before assigning fractions
+
+- [HT 13, Mnamon](https://mnamon.sns.it/index.php?id=19&lang=en&page=Esempi) records 5[ ] J[ ], 56, 27 J, 18, 19, 5 against 130 J. Counting both input Js gives written minus computed = −J. Setting aside the damaged first J for sensitivity gives zero for every J. Neither reading determines a positive value.
+- HT 9a displays A732 (X) after 5 and J E after 31. With X independent, the residual is 2 − J − X. Taking X as the same additive J + E cluster gives 2 − 2J − E. Under that assumption the final 31 requires 2J + E = 2. Using 30 before the reported added stroke requires 2J + E = 1. At E = ½ these imply J = ¾ and ¼ respectively. [Facchetti, Again on Linear A Metrograms J and E](https://www.academia.edu/2627486/_AGAIN_ON_LINEAR_A_METROGRAMS_J_AND_E_Giulio_Facchetti_in_Kadmos_51_2013) discusses both alternatives. The stroke and treatment of the compound sign matter to the inference.
+
+### Next test
+
+Look for the same sign group in independently identified assessed, delivered and outstanding quantities with compatible units. Predict the third from the first two before inspecting it. Compare against shuffled labels within the same account. Keep both faces together when withholding a tablet. HT 9 demonstrates the matching method but supplies no independent identification of those three roles.
+
+<details><summary>Reproduce the arithmetic and sign matches in JavaScript</summary>
+
+Each test reports tablet, sum agreement and count agreement. Positions are one-based with zero for absent. Inputs are manually transcribed above.
+
+```js
+(() => {
+  const lists = [
+    ["88", Array(6).fill(1), 6], ["94b", Array(5).fill(1), 5],
+    ["117a", Array(10).fill(1), 10], ["9b",[3,3,8,2,2,2,4],24],
+    ["85a",[12,12,6,24,5,3,4],66]
+  ];
+  const sum = a => a.reduce((x,y)=>x+y,0);
+  const A = ["03-45","A306-69","07-06-10","78-50","A324-07-60","59-28-123","08-26"];
+  const B = ["03-45","08-41","A306-69","A324-07-60","78-50","59-28-123","07-06-10"];
+  // residual vectors use [whole units, J, E, X] where X denotes A732
+  const residual = (total, rows) => total.map((v,i)=>v-sum(rows.map(r=>r[i]||0)));
+  return {tests:lists.map(([id,a,t])=>[id,sum(a)===t,a.length===t]),
+    positions:A.map(x=>B.indexOf(x)+1), ht122:[97-31-65,97-31-65-1],
+    ht13:residual([130,1,0,0],[[5,1],[56],[27,1],[18],[19],[5]]),
+    ht9a:residual([31,1,1,0],[[5,0,0,1],[10],[4],[2],[2,1],[2,1],[4,0,1]])};
+})()
+```
+
+</details>
