@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use material from this repository, please cite the relevant research record and commit."
+title: "Codex"
+authors:
+  - family-names: Tate
+    given-names: Michael David
+repository-code: "https://github.com/hyroglyphx/Codex"
+url: "https://miketatemath.org/"
+type: software
