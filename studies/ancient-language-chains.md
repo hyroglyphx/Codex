@@ -587,3 +587,115 @@ These four rows are sensitivity tests, not four attested inscriptions. Counting 
 **Two checks for future work.** First, 151 occurs for both (M,H,U) = (2,1,60) and (2,2,50). A matching sum cannot recover which assumptions produced it. Second, the Old Greek prologue and Theodotion give identical sums at a fixed standard under the first row, yet only the former descends. Keep a separate record of token order, grammatical number, unit, operation and grammatical subject. The descending sequence is an observation about that reading, not evidence of translator intent.
 
 **What survives.** The Aramaic explanation moves from kingdom to king to kingdom. The final root associates the act of division with a recipient. No unique weight total, timetable or allocation of historical reigns follows from the wording.
+
+
+## Aegean scripts · What can we test before reading the signs?
+
+The Learn Hittite transcript suggests a way to extend the [multilingual anchor study](multilingual-anchor-density-decipherment-entropy.md) to inscriptions lacking a translation. Keep physical impressions, editorial sign numbers, adjacent pairs, hypothetical sounds and proposed meanings in separate fields. A shared sequence licenses a comparison before it licenses a gloss.
+
+### What Davis tested
+
+Brent Davis compares [five regions of Linear A](https://doi.org/10.1017/9781009562331.008), [the Phaistos Disc](https://doi.org/10.1017/9781009562331.009) and [Cretan Hieroglyphic](https://doi.org/10.1017/9781009562331.010). He reports support for a common language. His Cypriot Greek comparison against Linear B provides a known same-language test across scripts. The video’s 841 and 1,527 distinct pairs for 50 shared signs remain transcript figures here. The two inventory sizes cannot recover the overlap without the intersection.
+
+In [Davis’s December 2026 article](https://doi.org/10.1017/S0068245426100446), distinguish testing preselected graphic counterparts from searching for a mapping that maximizes overlap. The latter measures how well the text can be made to fit. The experiment below checks sampling within the Disc only. It does not reproduce his Linear A alignment or assign sounds.
+
+### Disc audit · face A versus face B
+
+Input is the [Evans-number transcription, Numerical section](https://en.wikipedia.org/wiki/Phaistos_Disc#Numerical), a secondary source. Follow the printed order. Use the radial divisions as group boundaries without assuming they are words. Omit oblique strokes and winding markers. Count no pair touching the unreadable slot at the end of A8. The 242 positions include 241 readable signs.
+
+| Face | Groups | Readable signs | Sign types | Adjacent pairs | Distinct ordered pairs |
+|---|---:|---:|---:|---:|---:|
+| A | 31 | 122 | 35 | 91 | 54 |
+| B | 30 | 119 | 34 | 89 | 72 |
+| Combined | 61 | 241 | 45 | 180 | 115 |
+
+The 115 distinct pairs match Davis’s count. The two faces have 24 signs and 11 pairs in common. The complete group 29-45-07 occurs on both. For a mapping learned only on A, 49 of B’s 72 distinct pairs use signs seen on A. Of those 49, 38 are new combinations. In reverse, 33 of A’s 54 are eligible and 22 are new. These 38 and 22 are the useful prediction targets if whole groups or longer shared formulas are also screened for leakage. No claim of independent inscriptions follows.
+
+### Repetition changes the comparison
+
+Pool intact groups, shuffle and split them back into the original group counts. Count distinct ordered pairs common to both pseudo-faces. Repeat 10,000 times per row. Then repeat after counting any exact group once per face. A loses six group occurrences, B loses one. This changes the comparison distribution even though it preserves every observed pair type.
+
+| Input | Group counts | Observed shared pairs | Shuffle median | Shuffles at or below observed |
+|---|---|---:|---:|---:|
+| All | 31 / 30 | 11 | 22 | 56 / 10,000 |
+| Once per face | 25 / 29 | 11 | 14 | 1,718 / 10,000 |
+| Omit A8 entirely | 30 / 30 | 11 | 22 | 67 / 10,000 |
+| Omit A8 and collapse repeats | 24 / 29 | 11 | 14 | 2,287 / 10,000 |
+
+A shuffle can scatter repeated groups between faces when the actual text concentrates them on one face. This makes the observed overlap look unusually low under the first comparison. Group counts are fixed, sign totals and local frequencies are not. These frequencies describe sensitivity to the assumption that groups can change places. They are not probabilities of language identity. Reversing both faces also preserves the shared-pair count exactly, so this statistic cannot settle reading direction.
+
+### The libation formula · a second independent check on method
+
+[Rose Thomas, Kadmos 2020, pp. 10–13 and appendix pp. 19–20](https://www.finnishsyntax.co.uk/wp-content/uploads/sites/3/2022/01/Reflections_on_Morphology_in_the_Language_of_the_Linear_A_Libation_Formula.pdf) supplies the missing examples behind the transcript’s discussion. Use her readings as hypotheses. Below, dots beneath signs flag uncertain readings and brackets mark missing material.
+
+| Object | Selected sequence | What can be tested |
+|---|---|---|
+| KO Za1 | u-na-ka-na-si · i-pi-na-ma | Reference sequence. |
+| PK Za10 | …]-si · i-pi-na-mi-na | The longer second form can follow visible -si. The preceding stem is lost. |
+| PK Za11 | u-na-ru-ka-na-ti · i-pi-ṇa-mi-ṇa | Thomas proposes two dedicants. A second name, title or origin cannot be distinguished by counting groups alone. |
+| PK Za12 | u-na-ru-ka-[…]-ja-si | The proposed reading combines ru with a different ending. The gap prevents a complete segmentation. |
+
+Two simple rules fail as unconditional descriptions of these printed readings. The longer i-pi form does not always follow -ti. Visible ru does not guarantee final -ti in the proposed reconstruction. These observations help separate the variables. They do not by themselves identify a verb, prove plural agreement, or distinguish dual from plural. A label inferred from the same ending being tested cannot serve as an independent count of dedicants.
+
+### Next test
+
+Freeze a proposed sign correspondence on one training sample. Keep exact repeats and related formula families together. Score previously unseen combinations of known signs separately from unknown signs. Give randomized controls the same mapping search budget. Reverse the split. Calibrate on Cypriot Greek versus Linear B before interpreting Disc results. For morphology, withhold a whole sanctuary and require an independent clue to participant number. Carry alternate readings of SY Za2 (OLIV versus re) through both analyses whenever they affect the proposed segmentation.
+
+<details>
+<summary>Reproduce the face comparison in JavaScript</summary>
+
+Paste the expression into a JavaScript console. The face rows follow the first table, then the two collapsed faces. Coverage reports eligible and shared pair counts. Shuffle arrays report sorted positions 250, 5000 and 9750 (zero-based), followed by the count at or below 11. The generator advances continuously across rows.
+
+```js
+(() => {
+// Evans IDs. Split only at radial boundaries. A8 has an unreadable last slot.
+const faces = [
+  "0212130118 244012 294507 292934 0212044033 27450712 274408 02120618?? 312635 0212411935 01414007 0212322338 3911 022725102318 2801 02123126 02122727353721 3323 02123126 022725102318 2801 02123126 02122714321827 06181719 312612 02121301 231935 100338 02122727353721 1301 100338",
+  "0212224007 27450735 02372305 222527 33242012 16231843 13013933 1507130118 22374225 07244035 02263640 27253801 2924242035 161418 293301 0635323933 02092701 29360708 290813 294507 2229360708 27342325 071835 074507 07231824 2229360708 0930391807 0206352307 29342325 4507"
+].map(line => line.split(" ").map(group => group.match(/../g)));
+const unique = g => [...new Map(g.map(w => [w.join(""),w])).values()];
+const signs = g => new Set(g.flat().filter(x => x !== "??"));
+const pairs = g => g.flatMap(w => w.slice(1).map((x,i) => w[i]+x))
+  .filter(x => !x.includes("?"));
+const types = g => new Set(pairs(g));
+function summary(g) {
+  return [g.length, g.flat().filter(x=>x!=="??").length, signs(g).size,
+          pairs(g).length, types(g).size];
+}
+function test(train, target) {
+  const known = signs(train), seen = types(train);
+  const eligible = [...types(target)].filter(p =>
+    known.has(p.slice(0,2)) && known.has(p.slice(2)));
+  return [eligible.length, eligible.filter(p=>seen.has(p)).length];
+}
+const [a,b] = faces;
+const rows = [a,b,a.concat(b),unique(a),unique(b)].map(summary);
+const coverage = [test(a,b),test(b,a)];
+let state = 20261222;
+function draw(n) {
+  state = (Math.imul(1664525,state) + 1013904223) >>> 0;
+  return Math.floor(n*state/4294967296);
+}
+function baseline(x,y) {
+  const groups = x.concat(y).map(g => [...types([g])]);
+  const scores = [];
+  for (let k=0;k<10000;k++) {
+    const g = groups.slice();
+    for(let j=g.length-1;j>0;j--) {
+      const i = draw(j+1);
+      [g[i],g[j]] = [g[j],g[i]];
+    }
+    const left = new Set(g.slice(0,x.length).flat());
+    const right = new Set(g.slice(x.length).flat());
+    scores.push([...left].filter(p=>right.has(p)).length);
+  }
+  scores.sort((m,n)=>m-n);
+  return [scores[250],scores[5000],scores[9750],scores.filter(n=>n<=11).length];
+}
+const raw = baseline(a,b), collapsed = baseline(unique(a),unique(b));
+const noA8 = a.filter((_,i)=>i!==7);
+return {rows,coverage,raw,collapsed,dropA8: [summary(noA8.concat(b)),test(noA8,b),baseline(noA8,b),baseline(unique(noA8),unique(b))]};
+})()
+```
+
+</details>
