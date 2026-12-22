@@ -1,9 +1,17 @@
 cff-version: 1.2.0
-message: "If you use material from this repository, please cite the relevant research record and commit."
-title: "Codex"
+message: "If you use material from this repository, please cite the relevant research record, file path, and commit."
+title: "Codex: Mathematical Research Records of Michael David Tate"
+abstract: "Research records and computational investigations in modular arithmetic, number theory, harmonic systems, and the history of mathematics, associated with MikeTateMath.org and ModularMath.org. Repository inclusion does not imply peer review."
 authors:
   - family-names: Tate
     given-names: Michael David
+    website: "https://miketatemath.org/"
 repository-code: "https://github.com/hyroglyphx/Codex"
 url: "https://miketatemath.org/"
-type: software
+keywords:
+  - mathematics
+  - modular arithmetic
+  - number theory
+  - history of mathematics
+  - mathematical education
+type: dataset
